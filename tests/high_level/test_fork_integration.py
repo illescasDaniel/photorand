@@ -76,3 +76,22 @@ def test_secure_fork_calls_os_adapter_in_child(monkeypatch: pytest.MonkeyPatch):
 	)
 	expected = hashlib.shake_256(material).digest(8)
 	assert receive_child(pid, read_fd) == expected
+
+
+def test_secure_fork_with_held_nonce_lock_does_not_deadlock():
+	import photorand.high_level.engine as engine_module
+
+	engine = PhotoRandEngine(FixedSeed())
+	held = engine_module.__dict__["_read_counter_lock"]
+	held.acquire()
+	try:
+		read_fd, write_fd = os.pipe()
+		pid = os.fork()
+		if pid == 0:
+			os.close(read_fd)
+			os.write(write_fd, engine.next_bytes(8))
+			os._exit(0)
+		os.close(write_fd)
+		assert len(receive_child(pid, read_fd)) == 8
+	finally:
+		held.release()

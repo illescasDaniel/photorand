@@ -170,7 +170,8 @@ Constants live in `src/photorand/contracts.py`: `MIN_DIFFERING_FRACTION = 0.30`,
 Not in general. A healthy OS generator (`os.urandom`, `secrets`) is already computationally indistinguishable from uniform; no extra input makes it measurably better, and statistical tests cannot show a difference. The defensible claim is narrower:
 
 - **Never worse.** `PhotoRandEngine` always includes 32 fresh OS bytes, so with a public photo it is as strong as the OS.
-- **Survives an OS RNG failure.** If the OS returns predictable bytes (cloned VM snapshots, early-boot pools, broken RNG libraries such as the 2008 Debian OpenSSL bug), a private RAW still contributes the bound of section 6 and output stays unpredictable.
+- **Survives an OS RNG failure.** If the OS bytes are predictable to the attacker for any reason (a broken or backdoored kernel generator, for example), a private RAW still contributes the bound of section 6 and output stays unpredictable. This needs a fresh, private photo that passed the two-shot health check; without `health_reference` nothing is measured or credited.
+- **Such failures are rare on current platforms.** Since Python 3.6 (PEP 524) `os.urandom` blocks on Linux until the kernel generator is seeded, which removes the early-boot case for Python. Historical incidents (weak keys from freshly booted headless devices; randomness reused after a virtual machine is reset to a snapshot) are why "hedging" with an extra secret input is studied at all. Against a VM reset the per-read nonce keeps outputs distinct, but whoever holds the snapshot also holds the digest.
 - **Not protected:** an attacker who controls the OS or the Python process, or who has the RAW file.
 
 The fixed XOR mask used before 2026-12-08 did not have the second property: the same mask was applied to every read, so it cancelled between any two outputs.

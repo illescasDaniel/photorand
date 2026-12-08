@@ -31,7 +31,7 @@ Each nonempty read obtains 32 fresh OS bytes; empty reads return empty and do no
 **Why a hash combiner.** Modelling SHAKE256 as a random oracle, the output is unpredictable to anyone who lacks at least one of the two secret inputs:
 
 - OS healthy, photo public: `fresh` carries 256 unknown bits, as with `secrets`.
-- OS predictable (a failure such as a cloned VM, an early-boot pool or a broken RNG library), photo private: C carries the whole-frame entropy measured in [DOC-001](whole-frame-entropy.md). The nonce keeps reads distinct even if the OS returns the same bytes every time.
+- OS predictable to the attacker, photo private: C carries the whole-frame entropy measured in [DOC-001](whole-frame-entropy.md), which is credited only for a fresh photo that passed the two-shot health check. The nonce keeps reads distinct even if the OS returns the same bytes every time.
 - Both known: output is reproducible. Nothing can help here.
 
 The v2.0 draft XORed a fixed mask SHAKE256(C) into `os.urandom(n)`. That gave exactly uniform output when the OS was healthy, but the mask was the same on every read, so two outputs XORed to the XOR of the OS bytes and the photo cancelled out. With a predictable OS one observed output revealed the mask. The combiner replaces it; the price is that the healthy-OS case now rests on SHAKE256 being a good hash, the same assumption every CSPRNG makes.

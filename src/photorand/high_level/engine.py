@@ -20,6 +20,16 @@ _read_counter = itertools.count()
 _read_counter_lock = threading.Lock()
 
 
+def _reset_lock_in_child() -> None:
+	# A lock held by another thread at fork time would deadlock the child; the pid keeps nonces distinct.
+	global _read_counter_lock
+	_read_counter_lock = threading.Lock()
+
+
+if hasattr(os, "register_at_fork"):
+	os.register_at_fork(after_in_child=_reset_lock_in_child)
+
+
 def read_nonce() -> bytes:
 	"""Unique per read within a process; separates reads even if the OS repeats bytes."""
 	with _read_counter_lock:

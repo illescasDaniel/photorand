@@ -6,7 +6,7 @@ PhotoRand combines a camera-derived digest with fresh operating-system randomnes
 
 | Interface | Behavior | Security boundary |
 |---|---|---|
-| `PhotoRandEngine` | SHAKE256 of the camera digest, 32 fresh `os.urandom` bytes and a per-read nonce, on every read | Unpredictable while either the OS bytes or the RAW stays secret; equals OS security when the photo is public |
+| `PhotoRandEngine` | SHAKE256 of the camera digest, 32 fresh `os.urandom` bytes and a per-read nonce, on every read | Unpredictable while either the OS bytes or the RAW stays secret (camera side credited only with a passed `health_reference` check); equals OS security when the photo is public |
 | `DeterministicPhotoRandEngine` | Versioned camera-derived IETF ChaCha20 stream | Known input reproduces every byte; research only |
 | `PhotoRandSeed` | Assessed RAW → whole frame, full bit depth → SHA3-512; optional two-shot health check | Deterministic 64-byte digest; unpredictable only while the RAW stays private. See the [entropy budget](docs/entropy-extraction.md) |
 
