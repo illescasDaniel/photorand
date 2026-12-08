@@ -1,0 +1,142 @@
+[
+  {
+    "condition": "compressed_dark_ISO800_T1-60",
+    "frame": "compressed_dark_ISO800_T1-60_B01_F0001.ARW",
+    "frames_used": 8,
+    "region": {
+      "rows": [
+        2000,
+        2250
+      ],
+      "cols": [
+        1000,
+        5000
+      ]
+    },
+    "samples": 1000000,
+    "residual_min": -52,
+    "residual_max": 47,
+    "distinct_symbols": 73,
+    "bits_per_symbol": 7,
+    "lossless": true,
+    "file": "data/whole-frame-90b-20261208/data/compressed_dark_ISO800_T1-60.bin",
+    "sha256": "f181c773ebbfdb6317e980e007aeef2ad558209bf204ee845f7aae34302d6179",
+    "assessment": {
+      "ea_iid": {
+        "returncode": 0,
+        "seconds": 98.1,
+        "log": "data/whole-frame-90b-20261208/results/compressed_dark_ISO800_T1-60_ea_iid.txt"
+      },
+      "ea_non_iid": {
+        "returncode": 0,
+        "seconds": 9.9,
+        "log": "data/whole-frame-90b-20261208/results/compressed_dark_ISO800_T1-60_ea_non_iid.txt"
+      }
+    }
+  },
+  {
+    "condition": "nr_on_10s_ISO800_T10",
+    "frame": "nr_on_10s_ISO800_T10_B01_F0001.ARW",
+    "frames_used": 8,
+    "region": {
+      "rows": [
+        2000,
+        2250
+      ],
+      "cols": [
+        1000,
+        5000
+      ]
+    },
+    "samples": 1000000,
+    "residual_min": -36,
+    "residual_max": 48,
+    "distinct_symbols": 64,
+    "bits_per_symbol": 7,
+    "lossless": true,
+    "file": "data/whole-frame-90b-20261208/data/nr_on_10s_ISO800_T10.bin",
+    "sha256": "64cc8d248339db9da5ed48300be9d05336cfd2cb4d8c8f69416b9be1f7496045",
+    "assessment": {
+      "ea_iid": {
+        "returncode": 0,
+        "seconds": 98.3,
+        "log": "data/whole-frame-90b-20261208/results/nr_on_10s_ISO800_T10_ea_iid.txt"
+      },
+      "ea_non_iid": {
+        "returncode": 0,
+        "seconds": 7.6,
+        "log": "data/whole-frame-90b-20261208/results/nr_on_10s_ISO800_T10_ea_non_iid.txt"
+      }
+    }
+  },
+  {
+    "condition": "exposure_dark_ISO100_T1",
+    "frame": "exposure_dark_ISO100_T1_B01_F0001.ARW",
+    "frames_used": 8,
+    "region": {
+      "rows": [
+        2000,
+        2250
+      ],
+      "cols": [
+        1000,
+        5000
+      ]
+    },
+    "samples": 1000000,
+    "residual_min": -18,
+    "residual_max": 18,
+    "distinct_symbols": 34,
+    "bits_per_symbol": 6,
+    "lossless": true,
+    "file": "data/whole-frame-90b-20261208/data/exposure_dark_ISO100_T1.bin",
+    "sha256": "008d9cc64f52353a62f95b27249d92dde43441edd5616acfcd2e482dc9d95fcd",
+    "assessment": {
+      "ea_iid": {
+        "returncode": 0,
+        "seconds": 111.0,
+        "log": "data/whole-frame-90b-20261208/results/exposure_dark_ISO100_T1_ea_iid.txt"
+      },
+      "ea_non_iid": {
+        "returncode": 0,
+        "seconds": 9.0,
+        "log": "data/whole-frame-90b-20261208/results/exposure_dark_ISO100_T1_ea_non_iid.txt"
+      }
+    }
+  },
+  {
+    "condition": "essential_dark_ISO100_T1-60",
+    "frame": "essential_dark_ISO100_T1-60_B01_F0001.ARW",
+    "frames_used": 8,
+    "region": {
+      "rows": [
+        2000,
+        2250
+      ],
+      "cols": [
+        1000,
+        5000
+      ]
+    },
+    "samples": 1000000,
+    "residual_min": -15,
+    "residual_max": 17,
+    "distinct_symbols": 33,
+    "bits_per_symbol": 6,
+    "lossless": true,
+    "file": "data/whole-frame-90b-20261208/data/essential_dark_ISO100_T1-60.bin",
+    "sha256": "676a340ed74a61639412d6831073adb7a0b5a167a3bc4499b78426a4bc91b79d",
+    "assessment": {
+      "ea_iid": {
+        "returncode": 0,
+        "seconds": 112.9,
+        "log": "data/whole-frame-90b-20261208/results/essential_dark_ISO100_T1-60_ea_iid.txt"
+      },
+      "ea_non_iid": {
+        "returncode": 0,
+        "seconds": 7.6,
+        "log": "data/whole-frame-90b-20261208/results/essential_dark_ISO100_T1-60_ea_non_iid.txt"
+      }
+    }
+  }
+]

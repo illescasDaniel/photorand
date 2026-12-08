@@ -1,12 +1,12 @@
 ---
 id: DOC-001
 title: Whole-frame camera entropy: method, evidence and limits
-summary: Collision-entropy lower bound for a whole RAW frame (Sony a7C, 237 dark frames, 19 modes), independence checks, assumptions, health check thresholds and open work
+summary: Collision-entropy lower bound for a whole RAW frame (Sony a7C, 237 dark frames, 19 modes), a first NIST SP 800-90B non-IID check on four conditions, independence checks, assumptions, health check thresholds and open work
 type: explanation
 status: current
 updated: 2026-12-08
 verified: 2026-12-08 b734618
-covers: [src/photorand/low_level/sample.py, src/photorand/low_level/assess.py, src/photorand/contracts.py, src/photorand/high_level/seed.py, research/photorand-validation/scripts/whole_frame_entropy.py, research/photorand-validation/scripts/health_check_replay.py]
+covers: [src/photorand/low_level/sample.py, src/photorand/low_level/assess.py, src/photorand/contracts.py, src/photorand/high_level/seed.py, research/photorand-validation/scripts/whole_frame_entropy.py, research/photorand-validation/scripts/health_check_replay.py, research/photorand-validation/scripts/whole_frame_90b.py]
 related: []
 supersedes: [DOC-014, DOC-015, DOC-016, DOC-017, DOC-018, DOC-019, DOC-020, DOC-021, DOC-022]
 superseded_by:
@@ -21,7 +21,8 @@ Short operational summary: [entropy-extraction.md](entropy-extraction.md). Earli
 
 PhotoRand derives a 64-byte digest from one RAW photograph. The question was whether that digest can be defended as unpredictable.
 
-- **Claim.** A RAW frame from the measured camera, taken privately, contains at least 1,800 bits of min-entropy after a 10,000× safety discount, in every tested mode. SHA3-512 of the whole frame therefore yields a 512-bit digest an attacker cannot predict, under the assumptions in section 6.
+- **Claim.** A RAW frame from the measured camera, taken privately, contains at least 1,800 bits of min-entropy after a 10,000× safety discount, in every tested mode, by the collision bound (section 6.1). SHA3-512 of the whole frame therefore yields a 512-bit digest an attacker cannot predict, under the assumptions in section 6.
+- **NIST check.** A first SP 800-90B non-IID estimate on four conditions gives about 780 bits per frame at ISO 100, which is still above 512 but below the 1,800 figure. Compressed RAW and long-exposure NR come out higher. See section 6.4.
 - **Method.** Compare two consecutive shots at identical settings. The share of pixels that repeat exactly bounds the collision entropy of the frame, which bounds its min-entropy.
 - **Change in direction.** Earlier work sampled one pixel in 4,096 and kept four low bits. That discarded almost all the data and created dependence between the kept bits. Hashing every pixel at full bit depth removes both problems.
 - **Not claimed.** "True" or quantum randomness, certification, or security when the RAW file is known to the attacker.
@@ -138,6 +139,31 @@ A 2.4% linear dependence and a 1.2% shared row component cost a few percent of t
 
 The shipped health check was run on the first two frames of each condition through the real `PhotoRandSeed(first, health_reference=second)` path. All 19 pass, crediting between 1,832 and 9,495 bits, in about 0.26 s per pair including decoding and hashing. Results: [health-replay.json](../research/photorand-validation/results/whole-frame-20261208/health-replay.json).
 
+### 6.4 SP 800-90B non-IID estimates (spatial stream)
+
+The NIST tools `ea_iid` and `ea_non_iid` (the cached SP800-90B_EntropyAssessment build) were run on one 1,000,000-value stream per condition. Construction in `scripts/whole_frame_90b.py`:
+
+- **Frame and region:** frame 1 of the first eight in each condition, rows 2000–2250 and columns 1000–5000.
+- **Fixed pattern:** residual = frame minus the integer mean of the other seven frames. The tools would otherwise count per-pixel offsets as entropy. The residual carries about one-seventh extra noise variance, so the literal estimates are slightly optimistic (about 0.1 bit).
+- **Mapping:** offset by the minimum, which is lossless here. Symbols take 6 or 7 bits.
+
+| Condition | Symbol bits | Distinct values | 90B non-IID (bits/pixel) | Literal H_original | Doc bound, section 6.1 |
+|---|---:|---:|---:|---:|---:|
+| Compressed RAW, ISO 800, 1/60 s | 7 | 73 | 1.48 | 1.79 | 0.753 |
+| Long-exposure NR, ISO 800, 10 s | 7 | 64 | 2.75 | 3.28 | 1.000 |
+| ISO 100, 1 s | 6 | 34 | 0.319 | 1.44 | 0.878 |
+| ISO 100, 1/60 s | 6 | 33 | 0.322 | 1.47 | 0.908 |
+
+Reading the table:
+
+- **The bitstring step sets the ISO 100 figure.** The 90B non-IID value is the smaller of the literal estimate and a bitstring estimate times the symbol width. At ISO 100 the bitstring Compression estimate binds, at about 6 × 0.054.
+- **Control.** The ISO 100, 1/60 s values with pixels shuffled (same distribution, no spatial order) give 0.330. The low figure therefore comes from the bitstring step on a 33-value alphabet, not from pixel order. Shuffled literal H_original is 1.501 against 1.467 for real data, about 2% and in line with the dependence cost in 6.2.
+- **IID track not used.** All four IID permutation tests fail on the real streams and pass on the shuffled control. The failure shows pixel-order structure, consistent with the row banding in 6.2.
+- **Ranking differs by method.** Under the collision bound compressed RAW is the weakest mode. Under the 90B non-IID estimate ISO 100 is the weakest.
+- **Per frame.** At ISO 100, 0.322 × 24,337,152 ÷ 10,000 ≈ 784 bits after the discount. That clears 512, and the 576 bits that assumption 6 requires, but not the 1,800 bits claimed from section 6.1.
+
+Limits: one frame and one 250-row region per condition; four of the 19 conditions; spatial stream only; no temporal stream and no restart test (which needs about 1,000 cold starts). This is not a formal SP 800-90B validation. Runtimes were about 100 s per IID run and 8 s per non-IID run. Logs and manifest: [whole-frame-90b-20261208](../research/photorand-validation/results/whole-frame-90b-20261208/).
+
 ## 7. Assumptions and threat model
 
 The claim holds against an attacker who knows the camera model, the settings, the scene, the sensor's fixed pattern and every earlier frame, and who does not have the frame itself.
@@ -147,7 +173,7 @@ The claim holds against an attacker who knows the camera model, the settings, th
 3. **Pixels are approximately independent**, measured in section 6.2, with the 10,000× discount as margin.
 4. **Frames are independent in time**, measured in section 6.2.
 5. **The decoder is honest.** LibRaw returns the stored values. Camera-side processing before storage is part of the measured source.
-6. **SHA3-512 behaves as a good conditioner.** With at least 1,800 bits of input min-entropy against a 512-bit output, the usual requirement for a full-entropy output (input entropy of at least the output length plus 64 bits, as in NIST SP 800-90C) is met with margin.
+6. **SHA3-512 behaves as a good conditioner.** With at least 1,800 bits of input min-entropy against a 512-bit output, the usual requirement for a full-entropy output (input entropy of at least the output length plus 64 bits, as in NIST SP 800-90C) is met with margin. Under the 90B non-IID estimate at ISO 100 (section 6.4), about 784 bits remain, which still meets the 576-bit requirement (512 + 64).
 
 ## 8. The construction
 
@@ -188,7 +214,7 @@ The fixed XOR mask used before 2026-12-08 did not have the second property: the 
 - **Dark frames only.** Illuminated scenes add photon shot noise, which should increase entropy, and clipped highlights, which carry none. Neither is measured. Fully clipped regions would lower the differing share and be caught by the health check.
 - **The health check cannot tell noise from a changed scene.** Two different photographs pass it. It is a failure detector, not an entropy meter for arbitrary pairs.
 - **Independence is tested linearly and locally.** Eight-neighbour linear prediction and banding statistics do not exclude every nonlinear or long-range dependence. The discount is the answer to that, not a proof.
-- **No formal SP 800-90B assessment.** The 90B estimators expect a sequential sample stream and restart tests. The earlier runs on the legacy sampler were undersized and failed the IID permutation tests; they have not been repeated on whole-frame data. With 24 million values per frame this is now feasible.
+- **SP 800-90B only partly done.** Section 6.4 gives a non-IID estimate on a spatial stream for four conditions. Not done: the restart test (about 1,000 cold starts), temporal streams, other conditions, and an IID track that passes on the real data. The earlier runs on the legacy sampler were undersized and are not comparable.
 - **Without a reference shot nothing is measured.** The digest is still computed, and the assessment carries a warning that no entropy is credited.
 - **Eight frames per condition** were analyzed, not all 237.
 
@@ -196,7 +222,7 @@ Suggested next steps, in order of value for a paper:
 
 1. A second session from a cold start and one on a warm sensor, about ten frames each, to show the bound is not session-specific.
 2. A second camera and one phone that stores genuine single-frame RAW.
-3. Run the SP 800-90B non-IID estimators on a per-pixel temporal stream and on a spatial stream of full values, and report them next to the collision bound.
+3. Extend the SP 800-90B non-IID run (section 6.4) to all conditions and to a per-pixel temporal stream, and run the restart test on cold-start captures, reported next to the collision bound.
 4. An illuminated flat-field series to confirm that light adds rather than removes entropy.
 5. Extend the dependence checks: mutual information between neighbours on quantized noise, and a nonlinear predictor of the kind used in the predictability study, applied to whole values.
 
@@ -212,6 +238,12 @@ From the repository root, with the private RAW frames in `research/photorand-val
 PYTHONPATH=src .venv/bin/python research/photorand-validation/scripts/health_check_replay.py research/photorand-validation/data/dark-20261208/raw research/photorand-validation/results/whole-frame-20261208/health-replay.json
 ```
 
+SP 800-90B non-IID and IID runs (section 6.4). The NIST binaries must be built first in `research/photorand-validation/cache/SP800-90B_EntropyAssessment/cpp`:
+
+```bash
+.venv/bin/python research/photorand-validation/scripts/whole_frame_90b.py research/photorand-validation/data/dark-20261208/raw research/photorand-validation/data/whole-frame-90b-20261208 --assess
+```
+
 Without the private frames, the method can be run on any two RAW shots taken at identical settings:
 
 ```bash
@@ -225,6 +257,7 @@ photorand extract hex --from first.ARW --health-reference second.ARW
 | Constants and result types | `src/photorand/contracts.py` (`HealthCheck`, `SourceAssessment`) |
 | Tests | `tests/low_level/test_health.py`, `test_sample.py`, `test_assessment.py` |
 | Analysis script and results | `research/photorand-validation/scripts/whole_frame_entropy.py`, `results/whole-frame-20261208/summary.json` |
+| SP 800-90B script and results | `research/photorand-validation/scripts/whole_frame_90b.py`, `results/whole-frame-90b-20261208/` |
 | Local quality gate | `scripts/quality/checks.sh` |
 
 ## 11. How this relates to the earlier reports
@@ -236,7 +269,7 @@ The reports under `research/photorand-validation` describe the legacy stride-64,
 | No positive entropy bound for the camera | Superseded for the measured a7C modes by section 6 |
 | Upper bits of the sampled nibble are predictable | Explained in section 3; not applicable to whole values |
 | Compressed and NR modes fix low bit planes | Still true; both modes pass the whole-frame bound |
-| NIST runs undersized, IID tests fail | Still true for the legacy sampler; not yet repeated on whole frames |
+| NIST runs undersized, IID tests fail | Still true for the legacy sampler. Whole-frame non-IID run on four conditions done (section 6.4); IID still fails on the real pixel order |
 | A known RAW reproduces all output | Still true, and stated as assumption 1 |
 | Predictable synthetic input produces random-looking output | Still true; the reason output statistics are not used as evidence |
 | One-LSB candidate, illuminated 24-photo pilot | No longer needed for this claim |
