@@ -1,3 +1,16 @@
+---
+id: DOC-009
+title: Sony a7C dark capture campaign
+summary: Acquisition record of the 2026-12-08 lens-cap campaign: 244 RAWs, 19 conditions, settings, manifest, audit and preservation limits
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: [research/photorand-validation/scripts/capture_dark.py, research/photorand-validation/scripts/audit_dark.py]
+related: []
+supersedes:
+superseded_by:
+---
 # Sony a7C controlled dark-frame study
 
 2026-12-08. Local, uncommitted `codex/security-hardening` checkout, PhotoRand 2.0.0. This supplements the frozen [original report](REPORT.md); it does not replace its unfavorable results. Production code was not changed to improve these measurements.

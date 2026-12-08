@@ -1,3 +1,16 @@
+---
+id: DOC-013
+title: v2 code review record
+summary: Verbatim independent re-grade and scorecard of the v2 security hardening
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by:
+---
 ## Verdict: PASS
 Pre-checks: 0 hard failure(s), 0 warning(s)
 

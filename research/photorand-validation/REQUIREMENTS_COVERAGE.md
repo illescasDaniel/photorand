@@ -1,4 +1,19 @@
+---
+id: DOC-016
+title: Original requirements coverage
+summary: Map of the 16 original research requests to evidence for the legacy sampler
+type: reference
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # Requirements coverage and unresolved experiments
+
+> **Superseded on 2026-12-08 by DOC-001.** This document describes the legacy stride-64, four-low-bit sampler. Its conclusions about camera entropy are replaced by the whole-frame analysis ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 This maps the original 16-section research request to concrete evidence. **Completed** means the stated review, diagnostic or deliverable exists; it does not mean PhotoRand is secure. **Limited** means useful evidence exists but cannot establish the broader claim. **Blocked** identifies an unavailable controlled dataset or measurement and a precise resolution. Production revision `896043ca8bcd2204582c4fae673ba9e030f00e02` was characterized without production changes, commit or push. NAS paths under `/mnt` were read only.
 

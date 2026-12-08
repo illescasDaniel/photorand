@@ -1,3 +1,16 @@
+---
+id: DOC-011
+title: Experiment notes
+summary: Provenance and command log of the original validation experiments
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by:
+---
 # Experiments on actual PhotoRand code
 
 ## What was measured, and how closely does it match production?

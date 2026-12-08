@@ -1,4 +1,19 @@
+---
+id: DOC-020
+title: Original capture protocol
+summary: Planned 96 Sony + 32 phone RAW captures for the legacy-sampler study
+type: how-to
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # Additional photography protocol
+
+> **Superseded on 2026-12-08 by DOC-001.** This plan was written for the legacy sampler and was not carried out. Current method and open work are in ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 This is a proposed acquisition plan, not completed experimental evidence. It targets the existing production pipeline first: full decoded sensor array, origin `(0,0)`, stride 64 on both axes, four LSBs, one nibble stored per byte, SHA3-512. Analyze prehash samples before experimenting with alternatives. No proposed number of photographs guarantees security or certification.
 

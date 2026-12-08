@@ -1,4 +1,19 @@
+---
+id: DOC-018
+title: Predictability of saved grid samples
+summary: Bit-level prediction of the four-LSB grid samples (bit 3 at 97%), with synthetic controls
+type: explanation
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # Predictability of saved PhotoRand samples
+
+> **Superseded on 2026-12-08 by DOC-001.** This document describes the legacy stride-64, four-low-bit sampler. Its conclusions about camera entropy are replaced by the whole-frame analysis ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 Follow-up: the [camera security assessment](CAMERA_SECURITY_ASSESSMENT.md) extends the comparison through eight bits, verifies actual-code known-RAW replay and defines the remaining source-model requirements. The earlier experiment below is preserved as its own evidence.
 

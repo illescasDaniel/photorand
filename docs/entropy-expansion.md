@@ -1,3 +1,16 @@
+---
+id: DOC-003
+title: Random generation contracts
+summary: Exact byte derivations of PhotoRandEngine (camera digest + OS randomness) and DeterministicPhotoRandEngine (ChaCha20), budgets, fork and failure behaviour
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: [src/photorand/high_level/engine.py, src/photorand/low_level/csprng.py, src/photorand/high_level/_values.py]
+related: []
+supersedes: [DOC-023]
+superseded_by:
+---
 # Random generation contracts
 
 Version 2 separates OS-backed values from reproducible camera-only expansion. The [historical report](../research/photorand-validation/IMPLEMENTATION_REVIEW.md) describes the version-1 counter, salt, replay and fork defects; those results have not been rewritten.

@@ -1,4 +1,19 @@
+---
+id: DOC-023
+title: v1 implementation review
+summary: Review of the v1 code: counter/salt/replay/fork defects, biased charsets, overwrite and float bugs (fixed in v2)
+type: explanation
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-003
+---
 # PhotoRand implementation and security review
+
+> **Superseded on 2026-12-08 by DOC-003.** This review describes the v1 code. The defects it lists were fixed in v2; the current generation contracts are in ([DOC-003](../../docs/entropy-expansion.md)). Kept unchanged below as historical evidence.
 
 Reviewed revision: `896043ca8bcd2204582c4fae673ba9e030f00e02` (version1.1.0), 2026-12-05. Production source, original tests, examples and existing documentation were read before writing research tests. Production behavior was preserved. All experimental inputs in this document's new behavior tests are **synthetic**, except where an original test explicitly loads a repository RAW. No synthetic result demonstrates physical entropy.
 

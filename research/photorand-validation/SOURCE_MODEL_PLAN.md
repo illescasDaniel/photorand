@@ -1,4 +1,19 @@
+---
+id: DOC-019
+title: Source-model feasibility plan
+summary: Proposed 24-photo illuminated pilot for a block min-entropy bound; not run
+type: explanation
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # Source-model feasibility plan
+
+> **Superseded on 2026-12-08 by DOC-001.** This plan was written for the legacy sampler and was not carried out. Current method and open work are in ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 2026-12-08. Proposed follow-up to the [camera security assessment](CAMERA_SECURITY_ASSESSMENT.md). This is a reviewable experimental plan, not an active acquisition job. **No new photos have been taken or scheduled.**
 

@@ -1,4 +1,19 @@
+---
+id: DOC-022
+title: Original threat model (v1)
+summary: Threat model written for v1, before OS mixing and the whole-frame extractor
+type: explanation
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # PhotoRand threat model
+
+> **Superseded on 2026-12-08 by DOC-001.** This document describes the legacy stride-64, four-low-bit sampler. Its conclusions about camera entropy are replaced by the whole-frame analysis ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 Scope: revision`896043ca8bcd2204582c4fae673ba9e030f00e02`, reviewed2026-12-05. See [implementation review](IMPLEMENTATION_REVIEW.md) for precise source locations and reproduced tests. The security objective is unpredictable secret material for an attacker, which differs from visually complicated images, empirical marginal entropy, or statistically balanced output.
 

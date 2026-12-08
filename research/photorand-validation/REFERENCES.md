@@ -1,3 +1,16 @@
+---
+id: DOC-008
+title: Primary references
+summary: Numbered primary sources (R1-R21): papers, NIST standards, LavaRand patent, Cloudflare posts, Python secrets
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by:
+---
 # References
 
 Verified on 2026-12-05. These are primary sources, standards, author manuscripts, or maintainers' documentation. References describe their systems; none validates PhotoRand. Drafts are distinguished from final publications. Local experimental results are cited separately in the report.

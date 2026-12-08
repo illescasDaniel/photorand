@@ -1,3 +1,16 @@
+---
+id: DOC-002
+title: Camera frame extraction
+summary: Short operational summary of whole-frame SHA3-512 extraction, the two-shot health check and the per-mode entropy budget table
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: [src/photorand/low_level/sample.py, src/photorand/low_level/assess.py, src/photorand/low_level/ingest.py, src/photorand/high_level/seed.py]
+related: []
+supersedes:
+superseded_by:
+---
 # Camera frame extraction
 
 PhotoRand hashes the **whole decoded RAW frame** with SHA3-512: every pixel, at full bit depth. An optional two-shot health check measures how much the frame differs from a second shot and refuses sources that change too little. The claim is an entropy budget under stated assumptions, not a certification and not "true randomness".

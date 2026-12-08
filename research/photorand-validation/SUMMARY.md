@@ -1,4 +1,19 @@
+---
+id: DOC-014
+title: Validation summary (legacy sampler)
+summary: Original findings for the stride-64 four-LSB sampler: no entropy bound, predictable-input and replay failures
+type: explanation
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # PhotoRand validation: findings and next actions
+
+> **Superseded on 2026-12-08 by DOC-001.** This document describes the legacy stride-64, four-low-bit sampler. Its conclusions about camera entropy are replaced by the whole-frame analysis ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 **PhotoRand is a useful camera-entropy experiment, but the inspected implementation is not established as a standalone cryptographic entropy source.** We verified the real production pipeline, analyzed the samples before hashing and reproduced security-relevant failure behavior. Production code was preserved; no commit or push was made by this investigation. The full [report](REPORT.md), [reproduction guide](README.md) and [verification record](VERIFICATION.md) provide the evidence.
 

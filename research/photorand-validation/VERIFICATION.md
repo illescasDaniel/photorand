@@ -1,3 +1,16 @@
+---
+id: DOC-012
+title: Original study verification record
+summary: Independent re-check of the original study's arithmetic and production identity
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by:
+---
 # Independent evidence verification
 
 Reviewed 2026-12-06 against production revision `896043ca8bcd2204582c4fae673ba9e030f00e02`. This was a bounded review of saved evidence, not a new entropy study. Production files were not edited; `/mnt` was read only. The new isolated checks are [test_evidence_verification.py](tests/test_evidence_verification.py).

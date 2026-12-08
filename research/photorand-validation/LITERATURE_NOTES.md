@@ -1,3 +1,16 @@
+---
+id: DOC-007
+title: Camera RNG literature notes
+summary: Sensor noise physics, prior camera RNG papers, LavaRand and Cloudflare, NIST SP 800-90A/B/C and how each applies to PhotoRand
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by:
+---
 # Sensor entropy, standards and prior systems
 
 ## What physical mechanism could supply entropy?

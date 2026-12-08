@@ -1,3 +1,16 @@
+---
+id: DOC-006
+title: Published article claim audit
+summary: Claim-by-claim audit of the original PhotoRand article (true randomness, uniformity, backtracking, starvation, fairness)
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by:
+---
 # Article and repository claim audit
 
 Audit date: 2026-12-05. Tested production revision: `896043ca8bcd2204582c4fae673ba9e030f00e02`. The live article was retrieved successfully by direct HTTP despite failure of the web text tool. Its user-authored text is preserved in [article-body.txt](sources/article-body.txt); [retrieval metadata](sources/article-retrieval.json) records the HTML hash. The page displays “Mar 1”; a year is not inferred.

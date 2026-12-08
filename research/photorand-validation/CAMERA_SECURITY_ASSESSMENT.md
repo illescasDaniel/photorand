@@ -1,4 +1,19 @@
+---
+id: DOC-017
+title: Camera-only security assessment (bit widths)
+summary: 1-8 bit extraction-width comparison on the grid sampler and known-RAW replay
+type: explanation
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # Camera-only security assessment and extraction widths
+
+> **Superseded on 2026-12-08 by DOC-001.** This document describes the legacy stride-64, four-low-bit sampler. Its conclusions about camera entropy are replaced by the whole-frame analysis ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 2026-12-08. Current uncommitted PhotoRand v2 source snapshot, using only the completed Sony a7C dark study. All 237 study RAWs are retained. The campaign remains at 244 saved files including seven excluded pilots. No new photos, camera operations, production changes, NAS writes, deletion, publishing or commits were performed in this phase.
 

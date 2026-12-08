@@ -1,3 +1,16 @@
+---
+id: DOC-001
+title: Whole-frame camera entropy: method, evidence and limits
+summary: Collision-entropy lower bound for a whole RAW frame (Sony a7C, 237 dark frames, 19 modes), independence checks, assumptions, health check thresholds and open work
+type: explanation
+status: current
+updated: 2026-12-08
+verified:
+covers: [src/photorand/low_level/sample.py, src/photorand/low_level/assess.py, src/photorand/contracts.py, src/photorand/high_level/seed.py, research/photorand-validation/scripts/whole_frame_entropy.py, research/photorand-validation/scripts/health_check_replay.py]
+related: []
+supersedes: [DOC-014, DOC-015, DOC-016, DOC-017, DOC-018, DOC-019, DOC-020, DOC-021, DOC-022]
+superseded_by:
+---
 # Whole-frame camera entropy: method, evidence and limits
 
 Status: 2026-12-08, branch `develop`, PhotoRand 2.0.0 (unpublished). This is the reference document for the current extractor. It is written so that a new contributor, another agent or a paper draft can start from it without reading the earlier reports.

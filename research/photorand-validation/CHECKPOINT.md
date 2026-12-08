@@ -1,4 +1,20 @@
+---
+id: DOC-021
+title: Original validation checkpoint
+summary: 2026-12-06 status snapshot of the original study
+type: reference
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # Validation checkpoint
+
+> **Superseded on 2026-12-08 by DOC-001.** This document describes the legacy stride-64, four-low-bit sampler. Its conclusions about camera entropy are replaced by the whole-frame analysis ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
+
 Updated: 2026-12-06
 
 > Historical baseline checkpoint. Active follow-up is on `codex/security-hardening`; see [HARDENING.md](../../HARDENING.md). Production changes after this study are documented there.

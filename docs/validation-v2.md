@@ -1,4 +1,19 @@
+---
+id: DOC-005
+title: Version-2 validation record
+summary: 2026-12-06 software gate matrix (Python 3.11-3.15, cryptography minimum), dependency audit result and the legacy-sampler camera findings
+type: reference
+status: current
+updated: 2026-12-08
+verified:
+covers: [pyproject.toml, scripts/quality/checks.sh]
+related: []
+supersedes:
+superseded_by:
+---
 # Version-2 validation record
+
+> **Partly superseded (2026-12-08).** The software gate matrix below is the 2026-12-06 record for that snapshot. The camera paragraphs under "Reproduction and remaining physical work" describe the legacy stride-64, four-low-bit sampler; the current extractor hashes the whole frame and its entropy bound is in [DOC-001](whole-frame-entropy.md).
 
 2026-12-06, `codex/security-hardening`, uncommitted local version 2.0.0. The exact source/configuration SHA256 values and package versions are in the [matrix manifest](../research/photorand-validation/results/v2_python_matrix.json). These results describe the actual implementation, not evidence transferred from a different camera method or paper.
 
@@ -35,7 +50,7 @@ Install this checkout with `python -m pip install -e '.[dev]'` in a fresh virtua
 
 The original [report](../research/photorand-validation/REPORT.md), unfavorable output p-value and prehash/NIST limitations are unchanged. The [2026-12-08 controlled dark study](../research/photorand-validation/DARK_CAPTURE_REPORT.md) adds 237 Sony a7C study frames plus seven retained pilots, within the user's 250-photo ceiling. Every study pool/digest matches the actual production path. All eight compressed-mode default pools have a constant lowest bit; all eight uncompressed long-exposure-NR-on pools have two constant low bits and EXIF reports12 bits/sample. Assessed representative ingestion warns about these planes; acceptance is not source validation.
 
-The controlled 24-frame sequence provides143,640 default symbols: official NIST diagnostics are undersized and IID permutation tests fail. No positive adversary-conditional camera entropy bound exists. The camera settings are restored and the USB session closed; no further captures are scheduled. Later lit-scene/phone, independent-session, thermal and source-model work from the [protocol](../research/photorand-validation/CAPTURE_PROTOCOL.md) would require a separately agreed photo budget. The original paper's different extractor does not validate this grid64/four-LSB profile. Software hardening and dark-frame variation do not substitute for a calibrated source model.
+The controlled 24-frame sequence provides143,640 default symbols: official NIST diagnostics are undersized and IID permutation tests fail. No positive adversary-conditional camera entropy bound existed for that grid sampler; the whole-frame bound in [DOC-001](whole-frame-entropy.md) replaces this conclusion. The camera settings are restored and the USB session closed; no further captures are scheduled. Later lit-scene/phone, independent-session, thermal and source-model work from the [protocol](../research/photorand-validation/CAPTURE_PROTOCOL.md) would require a separately agreed photo budget. The original paper's different extractor does not validate this grid64/four-LSB profile. Software hardening and dark-frame variation do not substitute for a calibrated source model.
 
 The subsequent [saved-sample prediction study](../research/photorand-validation/PREDICTABILITY_REPORT.md) freshly verifies all237 grids and separates chronological training, validation and test frames. In its primary ISO800 test, selected bit0 prediction is50.30%; conditional bit3 prediction reaches97.46% after disclosing lower bits and the previous frame. Reproducible synthetic controls demonstrate why predictor failure cannot establish entropy. Eleven new analysis checks pass; production source/configuration still matches the six-gate snapshot. A one-LSB experimental candidate is frozen for later independent validation; production defaults and the OS security dependency are unchanged.
 

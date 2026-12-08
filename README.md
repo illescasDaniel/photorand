@@ -10,7 +10,7 @@ PhotoRand combines a camera-derived digest with fresh operating-system randomnes
 | `DeterministicPhotoRandEngine` | Versioned camera-derived IETF ChaCha20 stream | Known input reproduces every byte; research only |
 | `PhotoRandSeed` | Assessed RAW → whole frame, full bit depth → SHA3-512; optional two-shot health check | Deterministic 64-byte digest; unpredictable only while the RAW stays private. See the [entropy budget](docs/entropy-extraction.md) |
 
-For ordinary keys, passwords and tokens without a camera, Python [`secrets`](https://docs.python.org/3/library/secrets.html) is simpler. PhotoRand does not claim to improve a healthy OS random source or repair a compromised OS/process. See [security guidance](SECURITY.md) and the [original validation report](research/photorand-validation/REPORT.md).
+For ordinary keys, passwords and tokens without a camera, Python [`secrets`](https://docs.python.org/3/library/secrets.html) is simpler. PhotoRand does not claim to improve a healthy OS random source or repair a compromised OS/process. See [security guidance](SECURITY.md), the [whole-frame entropy analysis](docs/whole-frame-entropy.md) and the [docs index](docs/INDEX.md). The [original validation report](research/photorand-validation/REPORT.md) describes the legacy sampler and is kept as history.
 
 ## Quick start
 

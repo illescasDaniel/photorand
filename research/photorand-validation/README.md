@@ -1,3 +1,16 @@
+---
+id: DOC-010
+title: Research reproduction guide
+summary: How to rerun the validation scripts, environment, private-data layout and provenance caveats
+type: how-to
+status: current
+updated: 2026-12-08
+verified:
+covers: [research/photorand-validation/scripts/]
+related: []
+supersedes:
+superseded_by:
+---
 # PhotoRand validation research
 
 **Latest security assessment:** the [1/2/4/6/8-bit study](CAMERA_SECURITY_ASSESSMENT.md) compares all 19 conditions and verifies 237 exact camera-digest and 19 deterministic-stream replays. More retained bits preserve additional variation at high ISO, but no positive conditional entropy bound has been established. The [source-model feasibility plan](SOURCE_MODEL_PLAN.md) describes the next physical question and a proposed 24-photo pilot requiring a new budget; no additional captures are authorized or scheduled.

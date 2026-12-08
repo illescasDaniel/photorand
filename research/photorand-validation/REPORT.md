@@ -1,4 +1,19 @@
+---
+id: DOC-015
+title: Validation report (legacy sampler)
+summary: Full original report and ten research answers for the stride-64 four-LSB sampler
+type: explanation
+status: superseded
+updated: 2026-12-08
+verified:
+covers: []
+related: []
+supersedes:
+superseded_by: DOC-001
+---
 # PhotoRand exposes limits behind random-looking output
+
+> **Superseded on 2026-12-08 by DOC-001.** This document describes the legacy stride-64, four-low-bit sampler. Its conclusions about camera entropy are replaced by the whole-frame analysis ([DOC-001](../../docs/whole-frame-entropy.md)). Kept unchanged below as historical evidence.
 
 **The inspected code works as a deterministic RAW-to-seed pipeline, but the available evidence does not establish a positive cryptographic lower bound on its source entropy.** Many photographs have almost uniform four-LSB histograms; others show substantial bias and predictable storage components. The exact production sampler accepts wholly predictable synthetic sources and turns them into seeds and streams that can look statistically ordinary. Its ChaCha20 wiring matches a published vector, and its bounded integer rejection logic is sound under a uniform-input assumption. Those results do not establish the secrecy of a camera-derived key. The current implementation also lacks reseeding, key evolution, source health gates and protection against cloned state, so the article's prediction- and backtracking-resistance claims do not hold after state compromise. PhotoRand is useful now as an educational and experimental platform; ordinary application secrets should use the operating system's random generator.
 
