@@ -5,7 +5,7 @@ summary: Exact byte derivations of PhotoRandEngine (SHAKE256 combiner of camera 
 type: reference
 status: current
 updated: 2026-12-08
-verified: 2026-12-08 52b3e92
+verified: 2026-12-08 b734618
 covers: [src/photorand/high_level/engine.py, src/photorand/low_level/csprng.py, src/photorand/high_level/_values.py]
 related: []
 supersedes: [DOC-023]

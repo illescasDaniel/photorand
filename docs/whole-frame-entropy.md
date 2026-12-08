@@ -5,7 +5,7 @@ summary: Collision-entropy lower bound for a whole RAW frame (Sony a7C, 237 dark
 type: explanation
 status: current
 updated: 2026-12-08
-verified: 2026-12-08 52b3e92
+verified: 2026-12-08 b734618
 covers: [src/photorand/low_level/sample.py, src/photorand/low_level/assess.py, src/photorand/contracts.py, src/photorand/high_level/seed.py, research/photorand-validation/scripts/whole_frame_entropy.py, research/photorand-validation/scripts/health_check_replay.py]
 related: []
 supersedes: [DOC-014, DOC-015, DOC-016, DOC-017, DOC-018, DOC-019, DOC-020, DOC-021, DOC-022]
