@@ -28,7 +28,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y shellcheck shfmt
           python -m venv .venv
-          .venv/bin/python -m pip install --upgrade pip
+          .venv/bin/python -m pip install --upgrade pip 'setuptools>=84.1.0'
           .venv/bin/python -m pip install -e '.[dev]'
           if [[ "$CRYPTOGRAPHY_VERSION" != latest ]]; then
             .venv/bin/python -m pip install "cryptography==$CRYPTOGRAPHY_VERSION"
