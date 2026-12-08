@@ -161,9 +161,19 @@ RAW file ── LibRaw ──> full sensor array (all pixels, margins included, 
 
 - **Serialization** (`whole_frame_pool`): the header binds the profile string `photorand/raw-full-frame-v2`, the integer type and the array shape, so arrays of different shape with equal bytes cannot collide. Values follow in C order, little-endian.
 - **Health check** (`compare_frames`, `require_healthy`): counts differing pixels between the frame and a reference shot, computes the bound of section 5.1 with the per-pixel estimate capped at 4 bits, divides by 10,000, and refuses the source when fewer than 30% of pixels differ or fewer than 512 bits are credited. The reference must be a different file with the same sensor layout. Only the primary frame is hashed.
-- **Use of the digest**: `PhotoRandEngine` XORs a mask derived from the digest into fresh operating-system randomness on every read, so its output is at least as strong as the OS source. `DeterministicPhotoRandEngine` expands the digest with ChaCha20 for reproducible research and is as secret as the photograph.
+- **Use of the digest**: `PhotoRandEngine` hashes the digest together with 32 fresh operating-system bytes and a per-read nonce on every read ([DOC-003](entropy-expansion.md)). The output is unpredictable while either the OS bytes or the photograph stay secret, so it is never weaker than the OS source and survives an OS RNG failure while the RAW is private. `DeterministicPhotoRandEngine` expands the digest with ChaCha20 for reproducible research and is as secret as the photograph.
 
 Constants live in `src/photorand/contracts.py`: `MIN_DIFFERING_FRACTION = 0.30`, `ENTROPY_SAFETY_DISCOUNT = 10_000`, `REQUIRED_SOURCE_BITS = 512`, `MAX_ESTIMATED_BITS_PER_PIXEL = 4.0`.
+
+### Is camera randomness better than the operating system's?
+
+Not in general. A healthy OS generator (`os.urandom`, `secrets`) is already computationally indistinguishable from uniform; no extra input makes it measurably better, and statistical tests cannot show a difference. The defensible claim is narrower:
+
+- **Never worse.** `PhotoRandEngine` always includes 32 fresh OS bytes, so with a public photo it is as strong as the OS.
+- **Survives an OS RNG failure.** If the OS returns predictable bytes (cloned VM snapshots, early-boot pools, broken RNG libraries such as the 2008 Debian OpenSSL bug), a private RAW still contributes the bound of section 6 and output stays unpredictable.
+- **Not protected:** an attacker who controls the OS or the Python process, or who has the RAW file.
+
+The fixed XOR mask used before 2026-12-08 did not have the second property: the same mask was applied to every read, so it cancelled between any two outputs.
 
 ### Why these thresholds
 

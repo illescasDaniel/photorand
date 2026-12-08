@@ -1,7 +1,7 @@
 ---
 id: DOC-003
 title: Random generation contracts
-summary: Exact byte derivations of PhotoRandEngine (camera digest + OS randomness) and DeterministicPhotoRandEngine (ChaCha20), budgets, fork and failure behaviour
+summary: Exact byte derivations of PhotoRandEngine (SHAKE256 combiner of camera digest, OS bytes and nonce; why not XOR) and DeterministicPhotoRandEngine (ChaCha20), budgets, fork and failure behaviour
 type: reference
 status: current
 updated: 2026-12-08
@@ -17,15 +17,26 @@ Version 2 separates OS-backed values from reproducible camera-only expansion. Th
 
 ## Secure default
 
-For the 64-byte camera context C, fixed at construction, and request length n:
+For the 64-byte camera digest C, fixed at construction, and request length n > 0:
 
 ```text
-mask = SHAKE256(b"PhotoRand/v2/secure-mask\0" || uint64_be(len(C)) || C).digest(n)
-fresh = os.urandom(n)
-output = fresh XOR mask
+fresh  = os.urandom(32)                                  # new on every read
+nonce  = uint64_be(counter) || uint64_be(pid) || uint96_be(time_ns)   # process-wide counter, unique per read
+frame(x) = uint64_be(len(x)) || x
+output = SHAKE256(b"PhotoRand/v2/secure-combiner\0" || frame(C) || frame(fresh) || frame(nonce)).digest(n)
 ```
 
-Mask computation precedes OS acquisition. Each nonempty byte call obtains exactly n fresh OS bytes; empty calls return empty. Mask or OS errors, wrong lengths and wrong types fail closed. No clock/PID input, cached secret seed, cipher state or fallback is used. Known-mask XOR preserves the independent OS security assumption; it does not establish camera entropy or repair a compromised OS. Secure split/whole requests need not produce matching prefixes.
+Each nonempty read obtains 32 fresh OS bytes; empty reads return empty and do not call the OS. OS errors, wrong lengths and wrong types fail closed; there is no camera-only fallback. The instance keeps only the digest: no OS seed, key or keystream. A child process after `fork` has a different pid and calls the OS again.
+
+**Why a hash combiner.** Modelling SHAKE256 as a random oracle, the output is unpredictable to anyone who lacks at least one of the two secret inputs:
+
+- OS healthy, photo public: `fresh` carries 256 unknown bits, as with `secrets`.
+- OS predictable (a failure such as a cloned VM, an early-boot pool or a broken RNG library), photo private: C carries the whole-frame entropy measured in [DOC-001](whole-frame-entropy.md). The nonce keeps reads distinct even if the OS returns the same bytes every time.
+- Both known: output is reproducible. Nothing can help here.
+
+The v2.0 draft XORed a fixed mask SHAKE256(C) into `os.urandom(n)`. That gave exactly uniform output when the OS was healthy, but the mask was the same on every read, so two outputs XORed to the XOR of the OS bytes and the photo cancelled out. With a predictable OS one observed output revealed the mask. The combiner replaces it; the price is that the healthy-OS case now rests on SHAKE256 being a good hash, the same assumption every CSPRNG makes.
+
+Not claimed: protection against an attacker who controls the OS or the Python process, erasure of output buffers, or certification. This is the "robustness" goal studied for generators with input by Dodis et al. (ACM CCS 2013, "Security Analysis of Pseudo-Random Number Generators with Input: /dev/random is not Robust"); PhotoRand does not implement or prove their model.
 
 ## Deterministic research mode
 

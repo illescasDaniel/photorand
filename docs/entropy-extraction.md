@@ -58,6 +58,6 @@ The assumptions, and what the data says about each:
 - The health check cannot tell sensor noise from a changed scene. Two different photographs pass it. It detects dead, replayed and synthetic sources; the per-pixel estimate is capped at 4 bits so a changed scene earns no more than the noisiest measured mode.
 - Without a health reference no entropy is credited, and the assessment says so.
 - The thresholds are not calibrated NIST SP 800-90B health tests, and the earlier undersized NIST runs on the legacy sampler remain as recorded.
-- `PhotoRandEngine` still XORs fresh OS randomness into every output. Camera entropy is defence in depth there, not a replacement.
+- `PhotoRandEngine` hashes the digest with fresh OS randomness on every read ([DOC-003](entropy-expansion.md)). Camera entropy is defence in depth against an OS RNG failure, not a replacement for it.
 
 `sample_entropy_grid` (stride 64, four low bits, profile `photorand/raw-full-grid64-lsb4-v1`) remains as a legacy research function. Digests from that profile are not reproduced by the current default.

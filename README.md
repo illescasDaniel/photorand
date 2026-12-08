@@ -6,7 +6,7 @@ PhotoRand combines a camera-derived digest with fresh operating-system randomnes
 
 | Interface | Behavior | Security boundary |
 |---|---|---|
-| `PhotoRandEngine` | Fresh `os.urandom` bytes XOR a fixed, domain-separated camera mask on every nonempty read | Inherits OS security under independent camera input; no camera entropy credit |
+| `PhotoRandEngine` | SHAKE256 of the camera digest, 32 fresh `os.urandom` bytes and a per-read nonce, on every read | Unpredictable while either the OS bytes or the RAW stays secret; equals OS security when the photo is public |
 | `DeterministicPhotoRandEngine` | Versioned camera-derived IETF ChaCha20 stream | Known input reproduces every byte; research only |
 | `PhotoRandSeed` | Assessed RAW → whole frame, full bit depth → SHA3-512; optional two-shot health check | Deterministic 64-byte digest; unpredictable only while the RAW stays private. See the [entropy budget](docs/entropy-extraction.md) |
 
@@ -36,7 +36,7 @@ research = DeterministicPhotoRandEngine(camera)  # reproducible; unsafe for secr
 replayable = research.next_bytes(128)
 ```
 
-The secure engine snapshots the digest before obtaining OS bytes; no OS key or keystream is retained on the instance. Its security argument is the known-mask XOR bijection under an independent secure OS service, not a physical-camera proof or certification. Output buffers and a live compromised Python process remain outside that guarantee.
+The secure engine snapshots the digest before obtaining OS bytes; no OS key or keystream is retained on the instance. Its security argument is a hash combiner: an attacker must know both the OS bytes and the photograph to predict output ([details](docs/entropy-expansion.md)). It is not a certification. Output buffers and a live compromised Python process remain outside that guarantee.
 
 ## CLI
 

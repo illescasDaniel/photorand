@@ -15,22 +15,66 @@ class FixedSeed(PhotoRandSeed):
 		self._raw_seed = value
 
 
-def test_secure_known_context_uses_fresh_os_each_call(monkeypatch: pytest.MonkeyPatch):
-	# Given a public, fixed camera digest and controlled independent OS outputs.
-	seed = FixedSeed()
-	engine = PhotoRandEngine(seed)
+DOMAIN = b"PhotoRand/v2/secure-combiner\0"
+KNOWN_ANSWER = "cb67fefba8ba0d07087b665292fb67a03ec7ee0dc06a8cf1e15bdbfe5f03e197"
+
+
+def framed(value: bytes) -> bytes:
+	return len(value).to_bytes(8, "big") + value
+
+
+def combine(digest: bytes, fresh: bytes, nonce: bytes, n: int) -> bytes:
+	return hashlib.shake_256(DOMAIN + framed(digest) + framed(fresh) + framed(nonce)).digest(n)
+
+
+def test_secure_known_answer_vector(monkeypatch: pytest.MonkeyPatch):
+	# Given a fixed digest, fixed OS bytes and a fixed nonce, the combiner output is frozen.
+	monkeypatch.setattr("photorand.high_level.engine.os.urandom", lambda n: b"\x01" * n)
+	monkeypatch.setattr("photorand.high_level.engine.read_nonce", lambda: bytes(28))
+	output = PhotoRandEngine(FixedSeed()).next_bytes(32)
+	assert output == combine(bytes(range(64)), b"\x01" * 32, bytes(28), 32)
+	assert output.hex() == KNOWN_ANSWER
+
+
+def test_secure_uses_fresh_os_each_call_and_keeps_no_state(monkeypatch: pytest.MonkeyPatch):
+	engine = PhotoRandEngine(FixedSeed())
 	os_bytes = Mock(side_effect=[b"a" * 32, b"b" * 32])
 	monkeypatch.setattr("photorand.high_level.engine.os.urandom", os_bytes)
-	mask = hashlib.shake_256(b"PhotoRand/v2/secure-mask\0" + (64).to_bytes(8, "big") + seed.to_bytes()).digest(32)
-	# When two reads are made, Then each uses a fresh service call and exact XOR.
-	assert engine.next_bytes(32) == bytes(a ^ b for a, b in zip(mask, b"a" * 32, strict=True))
-	assert engine.next_bytes(32) == bytes(a ^ b for a, b in zip(mask, b"b" * 32, strict=True))
+	first, second = engine.next_bytes(32), engine.next_bytes(32)
+	assert first != second
 	assert os_bytes.call_count == 2
+	assert [call.args for call in os_bytes.call_args_list] == [(32,), (32,)]
 	assert not hasattr(engine, "_encryptor") and not hasattr(engine, "_stream")
 	assert b"a" * 32 not in vars(engine).values()
 
 
-@pytest.mark.parametrize("bad", [b"", b"short", bytearray(32), None])
+def test_broken_os_reads_still_differ_and_do_not_cancel(monkeypatch: pytest.MonkeyPatch):
+	# Given an OS source that returns the same predictable bytes every time.
+	monkeypatch.setattr("photorand.high_level.engine.os.urandom", lambda n: bytes(n))
+	engine = PhotoRandEngine(FixedSeed())
+	first, second = engine.next_bytes(64), engine.next_bytes(64)
+	# Then reads differ, and their XOR is not the (zero) XOR of the OS bytes, as a fixed mask would give.
+	assert first != second
+	assert bytes(a ^ b for a, b in zip(first, second, strict=True)) != bytes(64)
+
+
+def test_broken_os_output_depends_on_the_photo(monkeypatch: pytest.MonkeyPatch):
+	monkeypatch.setattr("photorand.high_level.engine.os.urandom", lambda n: bytes(n))
+	monkeypatch.setattr("photorand.high_level.engine.read_nonce", lambda: bytes(28))
+	one = PhotoRandEngine(FixedSeed(bytes(64))).next_bytes(32)
+	other = PhotoRandEngine(FixedSeed(bytes(63) + b"\x01")).next_bytes(32)
+	assert one != other
+
+
+def testread_nonce_is_unique_within_a_process():
+	from photorand.high_level.engine import read_nonce
+
+	nonces = {read_nonce() for _ in range(1000)}
+	assert len(nonces) == 1000
+	assert all(len(nonce) == 28 for nonce in nonces)
+
+
+@pytest.mark.parametrize("bad", [b"", b"short", bytearray(32), None, b"x" * 31])
 def test_bad_os_result_fails_closed_and_can_retry(bad: object, monkeypatch: pytest.MonkeyPatch):
 	engine = PhotoRandEngine(FixedSeed())
 	service = Mock(side_effect=[bad, b"x" * 32])
@@ -47,20 +91,17 @@ def test_os_exception_has_no_fallback(monkeypatch: pytest.MonkeyPatch):
 		engine.next_bytes(32)
 
 
-def test_mask_precedes_os_and_context_is_snapshotted(monkeypatch: pytest.MonkeyPatch):
+def test_context_is_snapshotted_and_hash_failure_fails_closed(monkeypatch: pytest.MonkeyPatch):
 	seed = FixedSeed()
 	engine = PhotoRandEngine(seed)
-	service = Mock(return_value=b"x")
-	monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
-	expected = hashlib.shake_256(b"PhotoRand/v2/secure-mask\0" + (64).to_bytes(8, "big") + seed.to_bytes()).digest(1)[
-		0
-	] ^ ord("x")
+	monkeypatch.setattr("photorand.high_level.engine.os.urandom", lambda n: b"x" * n)
+	monkeypatch.setattr("photorand.high_level.engine.read_nonce", lambda: bytes(28))
+	expected = combine(bytes(range(64)), b"x" * 32, bytes(28), 1)
 	monkeypatch.setattr(seed, "to_bytes", lambda: b"z" * 64)
-	assert engine.next_bytes(1) == bytes([expected])
-	monkeypatch.setattr("photorand.high_level.engine.hashlib.shake_256", Mock(side_effect=ValueError("mask")))
+	assert engine.next_bytes(1) == expected
+	monkeypatch.setattr("photorand.high_level.engine.hashlib.shake_256", Mock(side_effect=ValueError("hash")))
 	with pytest.raises(RandomnessError):
 		engine.next_bytes(1)
-	assert service.call_count == 1
 
 
 def test_zero_and_invalid_reads_never_call_os(monkeypatch: pytest.MonkeyPatch):

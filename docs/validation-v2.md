@@ -34,6 +34,8 @@ All three shipped examples executed successfully; logs are in `results/v2_*_exam
 
 ## Security argument and its limits
 
+> **Superseded (2026-12-08).** The secure engine now uses a hash combiner instead of the XOR mask described below; see [DOC-003](entropy-expansion.md).
+
 For independently fixed camera context C, the mask M(C,n) is public and fixed before obtaining OS bytes O. The mapping O → O XOR M is a bijection. Thus uniform independent O gives uniform output, and a secure OS CSPRNG transfers its computational security under that independence assumption. Known camera input cannot cancel secret current OS bytes that were obtained afterward. This is a construction argument with explicit trusted dependencies, not a proof of camera entropy or certification.
 
 Exact-XOR, ordering, wrong-result/error and immutable-context tests check the implementation against that argument. The secure instance retains no OS seed/cipher stream. The claim excludes malicious application code, compromised OS/processes and retained output buffers; Python does not guarantee erasure. Deterministic output remains replayable and unsafe for secrets. Independent RFC8439 reference and frozen full-domain vectors verify its derivation/variant; budget, rejected-byte accounting, thread and real-fork tests verify its lifecycle protections.

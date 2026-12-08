@@ -14,7 +14,7 @@ The OS-backed implementation is present. Six local full gates pass (178 tests,92
 |---|---|
 | C1 biased alphabet aliases | Explicit named alphabets and unique custom positions; exhaustive real-converter/CLI index tests |
 | C2 destructive output | Early collision checks, exclusive destination creation, owner permissions, race/link/write-failure regressions |
-| C3 source/freshness/compromise | Fresh OS input for every nonempty secure byte call, fixed camera mask, no camera-only fallback or retained OS cipher state; separate deterministic class; failure/snapshot/fork tests |
+| C3 source/freshness/compromise | Fresh OS input for every nonempty secure byte call, hash combiner with the camera digest (amended 2026-12-08, see docs/entropy-expansion.md), no camera-only fallback or retained OS cipher state; separate deterministic class; failure/snapshot/fork tests |
 | C4 cipher variant/budget | Full-digest versioned SHAKE derivation, cryptography >=50.0.2 IETF counter zero, 256 GiB limit, lock/PID checks and permanent backend-failure handling; independent RFC/reference and boundary tests |
 | C5 float bounds | Shared finite validation, overflow-safe interpolation, endpoint/adjacent/extreme tests; equal-bound compatibility |
 | C6 validation/resources | Explicit types/lengths/strides, bounded byte/string/digit/alphabet/count/output/source sizes, capped rejection sampling and impossible seed-range rejection |

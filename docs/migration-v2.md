@@ -17,7 +17,7 @@ Version 2.0.0 is a breaking change. It is on the `develop` branch and has not be
 
 | v1 caller/assumption | v2 behavior |
 |---|---|
-| `PhotoRandEngine(source)` | Fresh OS-backed output with a camera supplement; no reproducible secure stream |
+| `PhotoRandEngine(source)` | SHAKE256 combiner of the camera digest and fresh OS bytes per read; no reproducible secure stream |
 | `PhotoRandEngine(source, salt=False)` | Raises a migration error; use `DeterministicPhotoRandEngine(source)` for replay |
 | `salt=True` or explicit `salt=None` | Raises; time/PID salting is removed |
 | `expand_entropy_chacha20(seed, n)` | Versioned deterministic derivation using exactly 64 digest bytes; different stream from v1 |

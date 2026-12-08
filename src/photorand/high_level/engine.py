@@ -1,7 +1,10 @@
 """Fresh OS-backed generation and explicitly named reproducible research mode."""
 
 import hashlib
+import itertools
 import os
+import threading
+import time
 
 from .._validation import nonnegative_int
 from ..contracts import MAX_BYTES, ByteStream, RandomnessError
@@ -11,7 +14,21 @@ from .seed import PhotoRandSeed
 
 
 _REMOVED = object()
-SECURE_DOMAIN = b"PhotoRand/v2/secure-mask\0"
+SECURE_DOMAIN = b"PhotoRand/v2/secure-combiner\0"
+OS_SEED_BYTES = 32
+_read_counter = itertools.count()
+_read_counter_lock = threading.Lock()
+
+
+def read_nonce() -> bytes:
+	"""Unique per read within a process; separates reads even if the OS repeats bytes."""
+	with _read_counter_lock:
+		count = next(_read_counter)
+	return count.to_bytes(8, "big") + os.getpid().to_bytes(8, "big") + time.time_ns().to_bytes(12, "big")
+
+
+def _frame(value: bytes) -> bytes:
+	return len(value).to_bytes(8, "big") + value
 
 
 def _source(source: PhotoRandSeed | str) -> tuple[PhotoRandSeed, bytes]:
@@ -28,9 +45,12 @@ def _source(source: PhotoRandSeed | str) -> tuple[PhotoRandSeed, bytes]:
 
 
 class PhotoRandEngine(RandomValueMethods):
-	"""OS-backed output with an independently fixed, public camera mask.
+	"""Hash combiner of the camera digest and fresh OS randomness.
 
-	Security inherits the OS randomness assumption; no camera entropy is credited.
+	Every read hashes the 64-byte camera digest, 32 fresh OS bytes and a unique
+	per-read nonce with SHAKE256. Output stays unpredictable while either the OS
+	bytes or the RAW photograph remain secret (SHAKE256 modelled as a random
+	oracle). OS errors fail closed; there is no camera-only fallback.
 	For ordinary application secrets without a camera, use Python secrets directly.
 	"""
 
@@ -46,15 +66,15 @@ class PhotoRandEngine(RandomValueMethods):
 		if n == 0:
 			return b""
 		try:
-			mask = hashlib.shake_256(
-				SECURE_DOMAIN + len(self._camera_digest).to_bytes(8, "big") + self._camera_digest
-			).digest(n)
-			if not isinstance(mask, bytes) or len(mask) != n:
-				raise ValueError("invalid camera mask length/type")
-			fresh = os.urandom(n)
-			if not isinstance(fresh, bytes) or len(fresh) != n:
+			digest = self._camera_digest
+			fresh = os.urandom(OS_SEED_BYTES)
+			if not isinstance(fresh, bytes) or len(fresh) != OS_SEED_BYTES:
 				raise ValueError("invalid OS random result length/type")
-			return bytes(a ^ b for a, b in zip(fresh, mask, strict=True))
+			material = SECURE_DOMAIN + _frame(digest) + _frame(fresh) + _frame(read_nonce())
+			output = hashlib.shake_256(material).digest(n)
+			if not isinstance(output, bytes) or len(output) != n:
+				raise ValueError("invalid combiner output length/type")
+			return output
 		except Exception as error:
 			raise RandomnessError("OS-backed generation failed; no camera-only fallback") from error
 

@@ -6,7 +6,7 @@ run `docs_index.py check` to list docs whose covered code changed after they wer
 ## General
 - DOC-001 [Whole-frame camera entropy: method, evidence and limits](whole-frame-entropy.md) explanation: Collision-entropy lower bound for a whole RAW frame (Sony a7C, 237 dark frames, 19 modes), independence checks, assumptions, health check thresholds and open work
 - DOC-002 [Camera frame extraction](entropy-extraction.md) reference: Short operational summary of whole-frame SHA3-512 extraction, the two-shot health check and the per-mode entropy budget table
-- DOC-003 [Random generation contracts](entropy-expansion.md) reference: Exact byte derivations of PhotoRandEngine (camera digest + OS randomness) and DeterministicPhotoRandEngine (ChaCha20), budgets, fork and failure behaviour
+- DOC-003 [Random generation contracts](entropy-expansion.md) reference: Exact byte derivations of PhotoRandEngine (SHAKE256 combiner of camera digest, OS bytes and nonce; why not XOR) and DeterministicPhotoRandEngine (ChaCha20), budgets, fork and failure behaviour
 - DOC-004 [Migrating from PhotoRand 1 to 2](migration-v2.md) how-to: v1 to v2 breaking changes: removed salt, new digest profile, deterministic engine, health reference, CLI output and limits
 - DOC-005 [Version-2 validation record](validation-v2.md) reference: 2026-12-06 software gate matrix (Python 3.11-3.15, cryptography minimum), dependency audit result and the legacy-sampler camera findings
 

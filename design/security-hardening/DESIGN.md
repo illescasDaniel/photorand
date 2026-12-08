@@ -1,5 +1,7 @@
 # PhotoRand security hardening — system design
 
+> **Amended 2026-12-08.** The secure engine's fixed XOR mask was replaced by a SHAKE256 combiner of the camera digest, fresh OS bytes and a per-read nonce, because a fixed mask cancels between reads. Current contract: [docs/entropy-expansion.md](../../docs/entropy-expansion.md).
+
 - **Status:** approved 2026-12-06; implementation and verification in progress.
 - **Branch:** `codex/security-hardening`.
 - **Baseline:** [full validation report](../../research/photorand-validation/REPORT.md), production revision `896043ca8bcd2204582c4fae673ba9e030f00e02`.

@@ -59,6 +59,7 @@ def test_secure_fork_calls_os_adapter_in_child(monkeypatch: pytest.MonkeyPatch):
 	seed = FixedSeed()
 	engine = PhotoRandEngine(seed)
 	monkeypatch.setattr("photorand.high_level.engine.os.urandom", lambda n: os.getpid().to_bytes(n, "big"))
+	monkeypatch.setattr("photorand.high_level.engine.read_nonce", lambda: bytes(28))
 	read_fd, write_fd = os.pipe()
 	pid = os.fork()
 	if pid == 0:
@@ -66,6 +67,12 @@ def test_secure_fork_calls_os_adapter_in_child(monkeypatch: pytest.MonkeyPatch):
 		os.write(write_fd, engine.next_bytes(8))
 		os._exit(0)
 	os.close(write_fd)
-	mask = hashlib.shake_256(b"PhotoRand/v2/secure-mask\0" + (64).to_bytes(8, "big") + seed.to_bytes()).digest(8)
-	expected = bytes(a ^ b for a, b in zip(mask, pid.to_bytes(8, "big"), strict=True))
+	framed = lambda value: len(value).to_bytes(8, "big") + value  # noqa: E731
+	material = (
+		b"PhotoRand/v2/secure-combiner\0"
+		+ framed(seed.to_bytes())
+		+ framed(pid.to_bytes(32, "big"))
+		+ framed(bytes(28))
+	)
+	expected = hashlib.shake_256(material).digest(8)
 	assert receive_child(pid, read_fd) == expected

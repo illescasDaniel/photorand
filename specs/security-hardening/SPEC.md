@@ -1,5 +1,7 @@
 # PhotoRand 2 secure generation
 
+> **Amended 2026-12-08.** The secure engine's fixed XOR mask was replaced by a SHAKE256 combiner of the camera digest, fresh OS bytes and a per-read nonce, because a fixed mask cancels between reads. Current contract: [docs/entropy-expansion.md](../../docs/entropy-expansion.md).
+
 ## Metadata
 
 - **Feature:** OS-backed generation with a camera supplement; explicit reproducible research mode; assessed RAW ingestion and bounded output.
