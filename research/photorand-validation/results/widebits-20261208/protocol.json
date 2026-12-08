@@ -1,0 +1,50 @@
+{
+  "locked_utc": "2026-12-08T15:18:49.416928+00:00",
+  "status": "Post-hoc extension of an already analyzed dataset. Models/widths frozen before this run, not preregistered or independent confirmation.",
+  "widths": [
+    1,
+    2,
+    4,
+    6,
+    8
+  ],
+  "bit_targets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "groups": "All19 original condition groups; keep221 uncompressed NR-off frames distinct from16 processing controls. No mode pooling.",
+  "partition": "Same chronological train/validation/test splits as the previous study:118/59/60 frames total. Primary temporal24 uses12/6/6.",
+  "models": [
+    "global",
+    "pixel",
+    "previous_byte",
+    "previous_two_bytes",
+    "left_above_bytes",
+    "tree_depth3",
+    "tree_depth6"
+  ],
+  "context": "Earlier full8-bit samples only: previous frame, previous2 frames, and earlier left/above row-major positions. Sparse tables back off to training prior for unobserved contexts.",
+  "features": "Original26 causal features plus bits4..7 of previous/left/above values. All fitted statistics and quantile edges use train only.",
+  "tree_depths": [
+    3,
+    6
+  ],
+  "tree_min_leaf": 256,
+  "tree_bins": 8,
+  "tree_prior_strength": 16,
+  "pixel_prior_strength": 4,
+  "context_prior_strength": 32,
+  "global_dirichlet_per_class": 0.5,
+  "selection": "Lowest validation probabilistic log loss; fixed model-order tie break. Score the frozen model on later test frames. Retain all candidates and per-frame results. Do not select a winning width from final-test scores.",
+  "bit_chain": "Additionally predict each bit given only lower current bits and previous full byte. Beta(.5,.5) tables, selection on validation loss; enumerate candidate symbols1/2/4/6/8 for normalized undisclosed joint predictions.",
+  "controls": "Constant, deterministic cycle, public-seed uniform8-bit codes. Record exact known-process replay, not physical entropy.",
+  "security_target": "Assess whether present evidence supports standalone secret generation. Exact-RAW disclosure and source control are separate decisive failures; secret honest-camera source needs a block conditional min-entropy bound under explicit side-information assumptions. No positive bound inferred from predictor failure.",
+  "source_budget": "The current143640-symbol temporal stream stays below1M symbols at every width; more bits do not supply missing source observations or physical restarts. No repeated undersized NIST runs planned.",
+  "access": "Saved local RAWs/caches only. Never access camera or write /mnt, never delete files or images. No production changes."
+}

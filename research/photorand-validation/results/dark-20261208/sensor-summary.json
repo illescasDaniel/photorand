@@ -1,0 +1,738 @@
+[
+  {
+    "module": "temporal_24",
+    "iso": "800",
+    "shutterspeed": "1/60",
+    "frames": 24,
+    "shape": [
+      4024,
+      6048
+    ],
+    "percentiles": [
+      0,
+      1,
+      25,
+      50,
+      75,
+      99,
+      99.9,
+      100
+    ],
+    "mean_percentiles": [
+      0.0,
+      511.0,
+      511.91666666666663,
+      512.1666666666666,
+      512.4166666666667,
+      513.2499999999999,
+      514.875,
+      954.9583333333334
+    ],
+    "variance_percentiles": [
+      0.0,
+      0.956521739130428,
+      1.7391304347826115,
+      2.2318840579710386,
+      2.927536231884059,
+      30.78079710144916,
+      127.23913043478268,
+      883.9112318840586
+    ],
+    "observed_constant_pixels": 171,
+    "brightest_temporal_mean_positions": [
+      {
+        "row": 2952,
+        "column": 6039,
+        "temporal_mean_raw_code": 954.9583333333334,
+        "temporal_variance_raw_codes2": 532.5634057971016
+      },
+      {
+        "row": 1744,
+        "column": 6033,
+        "temporal_mean_raw_code": 563.6250000000001,
+        "temporal_variance_raw_codes2": 75.72282608695642
+      },
+      {
+        "row": 1835,
+        "column": 1332,
+        "temporal_mean_raw_code": 555.6250000000001,
+        "temporal_variance_raw_codes2": 24.853260869565243
+      },
+      {
+        "row": 3756,
+        "column": 1069,
+        "temporal_mean_raw_code": 549.2916666666666,
+        "temporal_variance_raw_codes2": 34.389492753623166
+      },
+      {
+        "row": 979,
+        "column": 6032,
+        "temporal_mean_raw_code": 546.2083333333334,
+        "temporal_variance_raw_codes2": 52.43297101449266
+      },
+      {
+        "row": 3511,
+        "column": 660,
+        "temporal_mean_raw_code": 545.5833333333334,
+        "temporal_variance_raw_codes2": 27.905797101449252
+      },
+      {
+        "row": 3652,
+        "column": 5129,
+        "temporal_mean_raw_code": 542.9166666666667,
+        "temporal_variance_raw_codes2": 59.90579710144926
+      },
+      {
+        "row": 3190,
+        "column": 365,
+        "temporal_mean_raw_code": 542.0416666666667,
+        "temporal_variance_raw_codes2": 42.30253623188388
+      },
+      {
+        "row": 3415,
+        "column": 1848,
+        "temporal_mean_raw_code": 541.9583333333333,
+        "temporal_variance_raw_codes2": 31.954710144927493
+      },
+      {
+        "row": 3891,
+        "column": 2689,
+        "temporal_mean_raw_code": 540.8333333333334,
+        "temporal_variance_raw_codes2": 32.05797101449266
+      },
+      {
+        "row": 2935,
+        "column": 455,
+        "temporal_mean_raw_code": 539.9166666666667,
+        "temporal_variance_raw_codes2": 70.5144927536226
+      },
+      {
+        "row": 2355,
+        "column": 5441,
+        "temporal_mean_raw_code": 539.1666666666666,
+        "temporal_variance_raw_codes2": 61.53623188405817
+      },
+      {
+        "row": 3523,
+        "column": 1388,
+        "temporal_mean_raw_code": 537.7916666666667,
+        "temporal_variance_raw_codes2": 53.302536231884105
+      },
+      {
+        "row": 3883,
+        "column": 2683,
+        "temporal_mean_raw_code": 537.25,
+        "temporal_variance_raw_codes2": 24.195652173913018
+      },
+      {
+        "row": 2028,
+        "column": 2974,
+        "temporal_mean_raw_code": 537.2083333333334,
+        "temporal_variance_raw_codes2": 33.737318840579626
+      },
+      {
+        "row": 2126,
+        "column": 3516,
+        "temporal_mean_raw_code": 537.1249999999999,
+        "temporal_variance_raw_codes2": 34.72282608695649
+      },
+      {
+        "row": 3297,
+        "column": 3395,
+        "temporal_mean_raw_code": 537.0416666666667,
+        "temporal_variance_raw_codes2": 56.91123188405775
+      },
+      {
+        "row": 2552,
+        "column": 5545,
+        "temporal_mean_raw_code": 536.7916666666666,
+        "temporal_variance_raw_codes2": 62.86775362318829
+      },
+      {
+        "row": 3911,
+        "column": 3569,
+        "temporal_mean_raw_code": 536.6666666666667,
+        "temporal_variance_raw_codes2": 32.666666666666664
+      },
+      {
+        "row": 2668,
+        "column": 1842,
+        "temporal_mean_raw_code": 536.6666666666666,
+        "temporal_variance_raw_codes2": 31.53623188405787
+      }
+    ],
+    "phase_variance_medians": {
+      "00": 2.3025362318840474,
+      "01": 2.2826086956521734,
+      "10": 2.2608695652174355,
+      "11": 2.079710144927526
+    },
+    "source_hashes": [
+      "17c77fefda0d8fa50a904854c59eacadc68cd2b5a49904dfc13ba34158b961f5",
+      "b92f9e925250f3853c9904495cf9f6b91bf694a6eda51aa6c818a05183b61b76",
+      "7c4b573cce468cc7a7a1b366f109077768e1993010fc7c6f0d20e2a94cb0917d",
+      "724dd51e7eff38c83abe0f4c9766e01a1c17c3be8a21db02a0da4ace591bfd83",
+      "bcb32bea7f72dc35243ed8107cd70a5c2ef7c2e61cc5e6d29d8e8c9afc5e81b4",
+      "30ab572b5d02a581682d86131078a8eecafc54d08aacfb6bd715b2441891d30f",
+      "fc73c9817249d8bd362ecae4d8412f99dc22d0dbfdba248e7831bc9ddd589592",
+      "c254d1d61dd233d4514feeeba6c9eb8ae012589555cea682b133c9abad11bec9",
+      "f9d3cf589c215f2d2b8fb8a4b6c9d7e3098804288b1202b752867c18406de77e",
+      "d0c795cc6d2f5fd357a5a9ff0372326d94a041a30344fc4ec94367487ef4c6a7",
+      "1c2ac968354e7b306bd84a8d5c7303604e93ad3531ca7a69811d46d0b9b0fa4e",
+      "7553ca941b7cb4f2a7c319fa9c6bf43fe730a85e699b97469f1bd2447cb24b9e",
+      "07729b152d7a7fc7a2dcd82cdfc09207fb50f168d83879ecc42c42bafb0435b0",
+      "5b9c4daa83013d75295ca34f2b152d69aa6a875c9fd8d5382812b00f650df032",
+      "5c00691680bd21b72ceed4d33a9319ab6b60d518bd5a4727a9061109e5399e7f",
+      "ddde6f525353ae885d50f1377d4332ca57aeaafa13781f77a061a74e84204cc2",
+      "f8710f1d05efb969ebe2f47b2ca1cab975f8940687282ce0793d787f3abc6fce",
+      "f72bff86cfb03c5d60143d0b4a7275a7e95951e419b22c47c526f2e98460b870",
+      "f38df1bf4975c95f7448cef032dfb94bf0ffb3f85b4cf2e5f645253f61109deb",
+      "e2c10b39e46e401b5edaa52ff2ca83e15efa4256c85d1b90725017b24eba034a",
+      "f8d28a4c31455f93bab9762e114fc42604befbd846c479ceb4b4acc2899ca591",
+      "5d7b8ee05af2a0f8146b2fb321896af903a4ecc58e42d846bca80fd00e16b880",
+      "a554345c4317870fa45ce2a6a0e3aa51a7cfe5eecfd4f956e54c7af511367110",
+      "a6b080d43b497e14275090fd6eb5b886100fa4a429282009f79b8a336619213f"
+    ],
+    "note": "Decoded RAW-code units, not calibrated electrons or direct ADC output. Persistent bright positions are candidates, not identified hardware defects. Pixels/timepoints are not assumed independent; sensor temperature unknown."
+  },
+  {
+    "module": "exposure_dark",
+    "iso": "100",
+    "shutterspeed": "10",
+    "frames": 8,
+    "shape": [
+      4024,
+      6048
+    ],
+    "percentiles": [
+      0,
+      1,
+      25,
+      50,
+      75,
+      99,
+      99.9,
+      100
+    ],
+    "mean_percentiles": [
+      0.0,
+      511.375,
+      512.0,
+      512.25,
+      512.5,
+      513.375,
+      514.25,
+      580.5
+    ],
+    "variance_percentiles": [
+      0.0,
+      0.2142857142857,
+      0.5714285714285714,
+      0.8571428571428571,
+      1.2678571428571448,
+      2.7857142857142696,
+      4.410714285714302,
+      1052.214285714286
+    ],
+    "observed_constant_pixels": 12852,
+    "brightest_temporal_mean_positions": [
+      {
+        "row": 369,
+        "column": 297,
+        "temporal_mean_raw_code": 580.5,
+        "temporal_variance_raw_codes2": 3.4285714285714186
+      },
+      {
+        "row": 369,
+        "column": 299,
+        "temporal_mean_raw_code": 580.0,
+        "temporal_variance_raw_codes2": 4.2857142857142945
+      },
+      {
+        "row": 1065,
+        "column": 3857,
+        "temporal_mean_raw_code": 576.6250000000001,
+        "temporal_variance_raw_codes2": 8.839285714285966
+      },
+      {
+        "row": 1065,
+        "column": 3855,
+        "temporal_mean_raw_code": 576.6250000000001,
+        "temporal_variance_raw_codes2": 8.839285714285966
+      },
+      {
+        "row": 663,
+        "column": 5705,
+        "temporal_mean_raw_code": 558.625,
+        "temporal_variance_raw_codes2": 5.125000000000061
+      },
+      {
+        "row": 663,
+        "column": 5703,
+        "temporal_mean_raw_code": 558.625,
+        "temporal_variance_raw_codes2": 5.125000000000061
+      },
+      {
+        "row": 3405,
+        "column": 5057,
+        "temporal_mean_raw_code": 552.0,
+        "temporal_variance_raw_codes2": 1.9999999999999374
+      },
+      {
+        "row": 3405,
+        "column": 5059,
+        "temporal_mean_raw_code": 552.0,
+        "temporal_variance_raw_codes2": 1.9999999999999374
+      },
+      {
+        "row": 861,
+        "column": 3873,
+        "temporal_mean_raw_code": 551.25,
+        "temporal_variance_raw_codes2": 3.3571428571428976
+      },
+      {
+        "row": 861,
+        "column": 3875,
+        "temporal_mean_raw_code": 551.25,
+        "temporal_variance_raw_codes2": 3.3571428571428976
+      },
+      {
+        "row": 129,
+        "column": 685,
+        "temporal_mean_raw_code": 547.375,
+        "temporal_variance_raw_codes2": 7.982142857142812
+      },
+      {
+        "row": 129,
+        "column": 683,
+        "temporal_mean_raw_code": 547.375,
+        "temporal_variance_raw_codes2": 7.982142857142812
+      },
+      {
+        "row": 3909,
+        "column": 937,
+        "temporal_mean_raw_code": 546.625,
+        "temporal_variance_raw_codes2": 6.839285714285784
+      },
+      {
+        "row": 3909,
+        "column": 935,
+        "temporal_mean_raw_code": 546.625,
+        "temporal_variance_raw_codes2": 6.839285714285784
+      },
+      {
+        "row": 1269,
+        "column": 3035,
+        "temporal_mean_raw_code": 546.0,
+        "temporal_variance_raw_codes2": 2.571428571428501
+      },
+      {
+        "row": 1269,
+        "column": 3037,
+        "temporal_mean_raw_code": 546.0,
+        "temporal_variance_raw_codes2": 2.571428571428501
+      },
+      {
+        "row": 1269,
+        "column": 945,
+        "temporal_mean_raw_code": 545.0000000000001,
+        "temporal_variance_raw_codes2": 4.857142857142885
+      },
+      {
+        "row": 1269,
+        "column": 947,
+        "temporal_mean_raw_code": 545.0000000000001,
+        "temporal_variance_raw_codes2": 4.857142857142885
+      },
+      {
+        "row": 183,
+        "column": 1729,
+        "temporal_mean_raw_code": 544.75,
+        "temporal_variance_raw_codes2": 1.6428571428571388
+      },
+      {
+        "row": 183,
+        "column": 1731,
+        "temporal_mean_raw_code": 544.75,
+        "temporal_variance_raw_codes2": 1.6428571428571388
+      }
+    ],
+    "phase_variance_medians": {
+      "00": 0.8571428571428571,
+      "01": 0.8571428571428978,
+      "10": 0.8571428571428693,
+      "11": 0.8392857142857301
+    },
+    "source_hashes": [
+      "e09756ee34b98d8b569551cf04323a5c945488dc85c7d64eb00dfb07119ab05f",
+      "e7968e36be4c0fde45ca875690379464b59449860746ca623739ea7019c49a42",
+      "37ba4fe421010e64a189c7009e6b2851c6d211c4863794e3f07439197c78fcba",
+      "96b1d6a1407075bfc17dca372735158891accc46aef731c1027676feea6c64ca",
+      "b63fc0ef4d1af70d2c1b69f2c873584aa8231e4b19334df8cd91fd1901b1685c",
+      "8ff44ad6639acb32f37bd1045ec2f06ed353490d3002c1964e8411c605cc1fdc",
+      "dbb1eb72bb2a157d638c455cf61c0dd36a338de3a9a0da017bc5f126bdc8277d",
+      "d52ed596f89c02139f1f061a1799528e8cba741fed30b38dfca32ee9a73cb347"
+    ],
+    "note": "Decoded RAW-code units, not calibrated electrons or direct ADC output. Persistent bright positions are candidates, not identified hardware defects. Pixels/timepoints are not assumed independent; sensor temperature unknown."
+  },
+  {
+    "module": "exposure_dark",
+    "iso": "800",
+    "shutterspeed": "10",
+    "frames": 8,
+    "shape": [
+      4024,
+      6048
+    ],
+    "percentiles": [
+      0,
+      1,
+      25,
+      50,
+      75,
+      99,
+      99.9,
+      100
+    ],
+    "mean_percentiles": [
+      0.0,
+      509.5,
+      511.25,
+      511.875,
+      512.625,
+      516.5,
+      522.875,
+      1026.5
+    ],
+    "variance_percentiles": [
+      0.0,
+      1.3571428571428368,
+      4.500000000000012,
+      6.785714285714284,
+      9.839285714285726,
+      23.14285714285708,
+      40.85714285714287,
+      263906.5535714286
+    ],
+    "observed_constant_pixels": 183,
+    "brightest_temporal_mean_positions": [
+      {
+        "row": 369,
+        "column": 297,
+        "temporal_mean_raw_code": 1026.5,
+        "temporal_variance_raw_codes2": 426.28571428571576
+      },
+      {
+        "row": 369,
+        "column": 299,
+        "temporal_mean_raw_code": 1026.2500000000002,
+        "temporal_variance_raw_codes2": 439.928571428575
+      },
+      {
+        "row": 1065,
+        "column": 3857,
+        "temporal_mean_raw_code": 1001.0,
+        "temporal_variance_raw_codes2": 179.71428571428496
+      },
+      {
+        "row": 1065,
+        "column": 3855,
+        "temporal_mean_raw_code": 1000.8750000000001,
+        "temporal_variance_raw_codes2": 172.12500000000128
+      },
+      {
+        "row": 663,
+        "column": 5705,
+        "temporal_mean_raw_code": 866.0000000000001,
+        "temporal_variance_raw_codes2": 351.42857142857264
+      },
+      {
+        "row": 663,
+        "column": 5703,
+        "temporal_mean_raw_code": 865.8750000000001,
+        "temporal_variance_raw_codes2": 351.2678571428588
+      },
+      {
+        "row": 3405,
+        "column": 5059,
+        "temporal_mean_raw_code": 822.2500000000001,
+        "temporal_variance_raw_codes2": 170.2142857142869
+      },
+      {
+        "row": 3405,
+        "column": 5057,
+        "temporal_mean_raw_code": 822.125,
+        "temporal_variance_raw_codes2": 168.69642857142858
+      },
+      {
+        "row": 861,
+        "column": 3873,
+        "temporal_mean_raw_code": 815.75,
+        "temporal_variance_raw_codes2": 302.2142857142853
+      },
+      {
+        "row": 861,
+        "column": 3875,
+        "temporal_mean_raw_code": 815.75,
+        "temporal_variance_raw_codes2": 302.2142857142853
+      },
+      {
+        "row": 1269,
+        "column": 3037,
+        "temporal_mean_raw_code": 774.75,
+        "temporal_variance_raw_codes2": 246.78571428571422
+      },
+      {
+        "row": 1269,
+        "column": 3035,
+        "temporal_mean_raw_code": 774.75,
+        "temporal_variance_raw_codes2": 246.78571428571422
+      },
+      {
+        "row": 129,
+        "column": 683,
+        "temporal_mean_raw_code": 774.2499999999999,
+        "temporal_variance_raw_codes2": 274.4999999999988
+      },
+      {
+        "row": 129,
+        "column": 685,
+        "temporal_mean_raw_code": 774.2499999999999,
+        "temporal_variance_raw_codes2": 274.4999999999988
+      },
+      {
+        "row": 3909,
+        "column": 935,
+        "temporal_mean_raw_code": 773.5,
+        "temporal_variance_raw_codes2": 186.85714285714192
+      },
+      {
+        "row": 3909,
+        "column": 937,
+        "temporal_mean_raw_code": 773.5,
+        "temporal_variance_raw_codes2": 186.85714285714192
+      },
+      {
+        "row": 183,
+        "column": 1731,
+        "temporal_mean_raw_code": 758.0,
+        "temporal_variance_raw_codes2": 49.71428571428578
+      },
+      {
+        "row": 183,
+        "column": 1729,
+        "temporal_mean_raw_code": 758.0,
+        "temporal_variance_raw_codes2": 49.71428571428578
+      },
+      {
+        "row": 2259,
+        "column": 1639,
+        "temporal_mean_raw_code": 756.625,
+        "temporal_variance_raw_codes2": 177.12499999999972
+      },
+      {
+        "row": 2259,
+        "column": 1637,
+        "temporal_mean_raw_code": 756.625,
+        "temporal_variance_raw_codes2": 177.12499999999972
+      }
+    ],
+    "phase_variance_medians": {
+      "00": 7.071428571428582,
+      "01": 6.982142857142852,
+      "10": 6.982142857142888,
+      "11": 5.999999999999984
+    },
+    "source_hashes": [
+      "b0b29f2e82ae7d9f6ff119c2c99eb23edaa56c06829aacc91996ca92f1185b74",
+      "0fa0a78160548bc14f56cc0d7c2273d3a18f6106f3aa4fcbc3f9aafa56d15769",
+      "925fbd3cf8c76f0fc83ff4144e5832b634d2663a2d454a7fd7064fa79633a0c9",
+      "9a76d30f6c18a9fa5c9fb39dfbe32dae37f3476cc013159c9a9fa349ff085aff",
+      "a920aca448bc02c21ceb22f885d7635f42b763c4ab113096d89d741219712e6e",
+      "8fa8cfdd0cb213a749fc7105304a89cca86cba7349f20ce7a7e57f6b28c200ab",
+      "9e7fd06ed3e420607891afa6aba2cb16fe51f39cd9d429dfa21e054b9861de6a",
+      "37f374b48e66785aad88c28ada5fc86f9d9d73561267a35774f9c4260492e8eb"
+    ],
+    "note": "Decoded RAW-code units, not calibrated electrons or direct ADC output. Persistent bright positions are candidates, not identified hardware defects. Pixels/timepoints are not assumed independent; sensor temperature unknown."
+  },
+  {
+    "module": "nr_on_10s",
+    "iso": "800",
+    "shutterspeed": "10",
+    "frames": 8,
+    "shape": [
+      4024,
+      6048
+    ],
+    "percentiles": [
+      0,
+      1,
+      25,
+      50,
+      75,
+      99,
+      99.9,
+      100
+    ],
+    "mean_percentiles": [
+      448.0,
+      508.49999999999994,
+      511.0,
+      512.0,
+      513.0,
+      516.0,
+      517.0,
+      736.5
+    ],
+    "variance_percentiles": [
+      0.0,
+      3.4285714285714763,
+      12.571428571428587,
+      18.285714285714175,
+      27.142857142857014,
+      58.28571428571429,
+      91.1428571428571,
+      394285.7142857144
+    ],
+    "observed_constant_pixels": 7376,
+    "brightest_temporal_mean_positions": [
+      {
+        "row": 2999,
+        "column": 1750,
+        "temporal_mean_raw_code": 736.5,
+        "temporal_variance_raw_codes2": 393007.7142857144
+      },
+      {
+        "row": 3000,
+        "column": 1751,
+        "temporal_mean_raw_code": 734.0,
+        "temporal_variance_raw_codes2": 394285.7142857144
+      },
+      {
+        "row": 1083,
+        "column": 4889,
+        "temporal_mean_raw_code": 637.0,
+        "temporal_variance_raw_codes2": 175582.8571428572
+      },
+      {
+        "row": 1083,
+        "column": 4891,
+        "temporal_mean_raw_code": 634.5,
+        "temporal_variance_raw_codes2": 172370.0
+      },
+      {
+        "row": 1211,
+        "column": 5946,
+        "temporal_mean_raw_code": 631.0000000000001,
+        "temporal_variance_raw_codes2": 111139.42857142857
+      },
+      {
+        "row": 1210,
+        "column": 5945,
+        "temporal_mean_raw_code": 630.0,
+        "temporal_variance_raw_codes2": 107136.0
+      },
+      {
+        "row": 381,
+        "column": 6047,
+        "temporal_mean_raw_code": 591.0,
+        "temporal_variance_raw_codes2": 3.4285714285714315
+      },
+      {
+        "row": 933,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.9999999999999,
+        "temporal_variance_raw_codes2": 3.4285714285714675
+      },
+      {
+        "row": 3129,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.5,
+        "temporal_variance_raw_codes2": 4.285714285714229
+      },
+      {
+        "row": 441,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.0,
+        "temporal_variance_raw_codes2": 4.571428571428539
+      },
+      {
+        "row": 915,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.0,
+        "temporal_variance_raw_codes2": 4.571428571428571
+      },
+      {
+        "row": 3081,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.0,
+        "temporal_variance_raw_codes2": 4.571428571428571
+      },
+      {
+        "row": 3963,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.0,
+        "temporal_variance_raw_codes2": 4.571428571428539
+      },
+      {
+        "row": 483,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.0,
+        "temporal_variance_raw_codes2": 4.571428571428571
+      },
+      {
+        "row": 3363,
+        "column": 6047,
+        "temporal_mean_raw_code": 590.0,
+        "temporal_variance_raw_codes2": 4.571428571428536
+      },
+      {
+        "row": 141,
+        "column": 6047,
+        "temporal_mean_raw_code": 589.5000000000001,
+        "temporal_variance_raw_codes2": 4.285714285714219
+      },
+      {
+        "row": 3585,
+        "column": 6047,
+        "temporal_mean_raw_code": 589.5000000000001,
+        "temporal_variance_raw_codes2": 4.285714285714219
+      },
+      {
+        "row": 159,
+        "column": 6047,
+        "temporal_mean_raw_code": 589.5000000000001,
+        "temporal_variance_raw_codes2": 4.285714285714251
+      },
+      {
+        "row": 3225,
+        "column": 6047,
+        "temporal_mean_raw_code": 589.5000000000001,
+        "temporal_variance_raw_codes2": 4.285714285714251
+      },
+      {
+        "row": 603,
+        "column": 6047,
+        "temporal_mean_raw_code": 589.5000000000001,
+        "temporal_variance_raw_codes2": 4.285714285714219
+      }
+    ],
+    "phase_variance_medians": {
+      "00": 18.285714285714242,
+      "01": 18.285714285714366,
+      "10": 18.285714285714352,
+      "11": 17.14285714285713
+    },
+    "source_hashes": [
+      "ae78de1b61d4b7da92f8936e7738f08241df8409845116ece592ca984ea54313",
+      "7b20c77b9b5d9e9a04c5ffd38311d000eb9b72768efcfec930c303613df070d6",
+      "2bc1d4fc607fbaebdbb5c53a94c6b0be52a88225d50fedded574c567da2f7607",
+      "24f082bd595198256f6dfdf6d81766ea2bddfb1a48ef9d7c635cf1dabc3f888b",
+      "70ff38963fb7100deafce287b54f2fb9b477508e2d9e61216e3c7e70e5521b9a",
+      "1304de2678c959dbd07fdc94969fa2e5c49a5eb487fae3725a88e8cd89295b0f",
+      "8269df34d3cd302082731485817680fa5f102d7b0e241f21ce67e208dab71373",
+      "2225773bde497c205569e12ab70602016c36bea794e6d8caa5d12d6a35b7fd51"
+    ],
+    "note": "Decoded RAW-code units, not calibrated electrons or direct ADC output. Persistent bright positions are candidates, not identified hardware defects. Pixels/timepoints are not assumed independent; sensor temperature unknown."
+  }
+]

@@ -35,6 +35,7 @@ MOCK_KEYSTREAM: bytes = bytes(range(256))
 # Helper
 # ---------------------------------------------------------------------------
 
+
 def run_cli(
 	args_list: list[str],
 	monkeypatch: pytest.MonkeyPatch,
@@ -65,9 +66,7 @@ def run_cli(
 		# Setup mock_engine_class instance
 		mock_engine = MockEngine.return_value
 		mock_engine.next_bytes.side_effect = lambda length: keystream[:length]
-		mock_engine.next_int.side_effect = lambda length=8: int.from_bytes(
-			keystream[:length], "big"
-		)
+		mock_engine.next_int.side_effect = lambda length=8: int.from_bytes(keystream[:length], "big")
 		mock_engine.next_string.side_effect = lambda length, charset: "a" * length
 		mock_engine.next_int_range.return_value = 5
 		mock_engine.next_float_range.return_value = 1.5
@@ -83,6 +82,7 @@ def run_cli(
 # ===========================================================================
 # 'extract' subcommand  –  stdout
 # ===========================================================================
+
 
 class TestExtractStdout:
 	"""extract writes formatted entropy to stdout."""
@@ -125,6 +125,7 @@ class TestExtractStdout:
 # 'extract' subcommand  –  file output
 # ===========================================================================
 
+
 class TestExtractFileOutput:
 	"""extract writes to file when --out is provided."""
 
@@ -156,7 +157,9 @@ class TestExtractFileOutput:
 		)
 		assert out_file.read_bytes() == MOCK_SEED
 
-	def test_text_file_nothing_on_stdout(self, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str], tmp_path: Path):
+	def test_text_file_nothing_on_stdout(
+		self, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str], tmp_path: Path
+	):
 		out_file = tmp_path / "result.txt"
 		out = run_cli(
 			["extract", "hex", "--from", "fake.arw", "--out", str(out_file)],
@@ -169,6 +172,7 @@ class TestExtractFileOutput:
 # ===========================================================================
 # 'extract' subcommand  –  validation errors
 # ===========================================================================
+
 
 class TestExtractValidation:
 	"""extract raises argparse errors for missing required arguments."""
@@ -205,6 +209,7 @@ class TestExtractValidation:
 # ===========================================================================
 # 'generate' subcommand  –  stdout
 # ===========================================================================
+
 
 class TestGenerateStdout:
 	"""generate writes CSPRNG output to stdout."""
@@ -298,6 +303,7 @@ class TestGenerateStdout:
 # 'generate' subcommand  –  file output
 # ===========================================================================
 
+
 class TestGenerateFileOutput:
 	"""generate writes to file when -o / --out is provided."""
 
@@ -330,6 +336,7 @@ class TestGenerateFileOutput:
 # 'generate' subcommand  –  validation errors
 # ===========================================================================
 
+
 class TestGenerateValidation:
 	"""generate raises argparse errors for missing required arguments."""
 
@@ -361,6 +368,7 @@ class TestGenerateValidation:
 # ===========================================================================
 # Top-level parser  –  routing
 # ===========================================================================
+
 
 class TestRouting:
 	"""Ensure the top-level parser routes to the correct subcommand."""

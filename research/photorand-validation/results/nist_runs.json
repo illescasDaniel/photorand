@@ -1,0 +1,48 @@
+{
+  "revision": "87c104d0ed4cbc96103e7b8b38d6f2c7e0a6b289",
+  "cases": [
+    {
+      "name": "default_non_iid",
+      "command": [
+        "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/SP800-90B_EntropyAssessment/cpp/ea_non_iid",
+        "-i",
+        "-a",
+        "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/data/production_default_nibbles.bin",
+        "4"
+      ],
+      "returncode": 0,
+      "seconds": 0.17800952799916558,
+      "input_sha256": "6299a670ab3c6e1401c3c51c43f3740bc18ca226fdc813b68447ee7adcd7b99c",
+      "input_symbols": 5985
+    },
+    {
+      "name": "dense_non_iid",
+      "command": [
+        "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/SP800-90B_EntropyAssessment/cpp/ea_non_iid",
+        "-i",
+        "-a",
+        "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/data/dense_first_million_nibbles.bin",
+        "4"
+      ],
+      "returncode": 0,
+      "seconds": 19.126416430000972,
+      "input_sha256": "bf5bc474e12143cf369f1687f16ee3dc2f48cc4bab36bba86815ff2eec8f7141",
+      "input_symbols": 1000000
+    },
+    {
+      "name": "dense_iid",
+      "command": [
+        "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/SP800-90B_EntropyAssessment/cpp/ea_iid",
+        "-i",
+        "-a",
+        "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/data/dense_first_million_nibbles.bin",
+        "4"
+      ],
+      "returncode": 0,
+      "seconds": 104.22963868499937,
+      "input_sha256": "bf5bc474e12143cf369f1687f16ee3dc2f48cc4bab36bba86815ff2eec8f7141",
+      "input_symbols": 1000000
+    }
+  ],
+  "note": "Dense data changes sampling and is only diagnostic; cannot validate default sampler. Dataset and source model not 90B validated. Default fewer than1million symbols is under-sized."
+}

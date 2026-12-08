@@ -2,7 +2,7 @@
 
 This directory contains examples of how to use the `photorand` package in three different ways:
 1.  **Low-level Functions**: Direct access to the cryptographic and entropy extraction primitives.
-2.  **High-level Classes**: Using the `PhotoRandSeed` (TRNG) and `PhotoRandEngine` (CSPRNG) interfaces.
+2.  **High-level Classes**: Using the `PhotoRandSeed` (deterministic camera digest) and `PhotoRandEngine` (OS-backed), and explicit `DeterministicPhotoRandEngine` (research stream) interfaces.
 3.  **CLI Tool**: Using the `photorand` command-line interface.
 
 ## Quick Start: Running the Examples
@@ -42,3 +42,5 @@ bash examples/cli_example.sh
 ## Troubleshooting
 
 If you encounter `ModuleNotFoundError: No module named 'photorand'`, ensure you have activated your virtual environment and run `pip install -e .` as described above.
+
+The low-level/deterministic examples are research demonstrations and must not be used as secret sources. The high-level default inherits OS security; it does not credit measured camera entropy. See [SECURITY.md](../SECURITY.md).

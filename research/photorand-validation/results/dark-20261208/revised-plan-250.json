@@ -1,0 +1,340 @@
+{
+  "created_utc": "2026-12-08T11:50:58.615218+00:00",
+  "reason": "User explicitly capped total saved photographs at250 after concern about mechanical wear. Original529 plan abandoned at204 saved RAWs; target244, not required to fill cap.",
+  "saved_before_this_plan": 204,
+  "max_saved_total": 250,
+  "target_saved_total": 244,
+  "reported_shutter_count_before_first_saved": 5838,
+  "reported_shutter_count_at_pause": 6044,
+  "max_reported_shutter_count": 6088,
+  "post_download_interval_seconds": 1.5,
+  "captures": [
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0001",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0002",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0003",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0004",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0005",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0006",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0007",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0008",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0009",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 9
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0010",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 10
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0011",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 11
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0012",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 12
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0013",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 13
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0014",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 14
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0015",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 15
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0016",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 16
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0017",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 17
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0018",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 18
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0019",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 19
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0020",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 20
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0021",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 21
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0022",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 22
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0023",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 23
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0024",
+      "module": "temporal_24",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 24
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0001",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0002",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0003",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0004",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0005",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0006",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0007",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0008",
+      "module": "compressed_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0001",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0002",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0003",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0004",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0005",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0006",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0007",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0008",
+      "module": "nr_on_10s",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 8
+    }
+  ],
+  "constraints": [
+    "PC Only, no card writes, no deletion/format/upload/movie calls",
+    "Run temporal_24 only while NR off/uncompressed. Stop/release USB for required menu changes before other modules.",
+    "Mode comparisons are small and ordered; elapsed-operation confounding remains.",
+    "Temporal24 yields143640 default symbols, below NIST1million. No nominal sample-size workaround by changing sampler or pooling modes.",
+    "Cold/warm15min campaign and physical restart assessment not performed; original plan remains as historical proposed scope."
+  ]
+}

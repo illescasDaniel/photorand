@@ -1,0 +1,8 @@
+{
+  "script_sha256": "30a3ac625f5cccf0c4f5580ce656267a0e38cd57c22268b20f87c700be2cbda6",
+  "protocol_sha256": "ff41abc2e0435269ad5e24b768ca504ac2c1bae2de1d58c504e83903957a375a",
+  "manifest_sha256": "03ebb0c1388c488ce1c0b406e068043c69d04babc09be337d2e0ff1706286f92",
+  "python": "3.15.1",
+  "numpy": "2.5.5",
+  "source_audit_sha256": "69f86a20366d95e00d4ded765e6a61259da4849d62227e9aa9645d87c0b3e5b7"
+}

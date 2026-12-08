@@ -1,0 +1,18 @@
+flowchart LR
+    classDef added fill:#dcfce7,stroke:#15803d,color:#14532d
+    classDef changed fill:#fef9c3,stroke:#a16207,color:#713f12
+    classDef removed fill:#fee2e2,stroke:#b91c1c,color:#7f1d1d,stroke-dasharray:5 3
+    CLI[CLI and Python API]:::changed --> ASSESS[RAW metadata and source assessment]:::added
+    ASSESS --> PROFILE[Versioned camera research profile]:::changed
+    PROFILE --> SECURE[PhotoRandEngine secure default]:::changed
+    SECURE --> MASK[Domain separated SHAKE camera mask]:::added
+    SECURE --> OS[Fresh os.urandom per request]:::added
+    MASK --> XOR[Bytewise XOR combiner]:::added
+    OS --> XOR
+    PROFILE --> DET[DeterministicPhotoRandEngine explicit research]:::added
+    DET --> CHACHA[Specified ChaCha20 contract and byte budget]:::changed
+    XOR --> VALUES[Validated integer string and float conversions]:::changed
+    CHACHA --> VALUES
+    VALUES --> OUTPUT[Exclusive owner private CLI files]:::changed
+    OLD[Time PID salt and fixed secret stream in default mode]:::removed
+    SECURE -. replaces .-> OLD

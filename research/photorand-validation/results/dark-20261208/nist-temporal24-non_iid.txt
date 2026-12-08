@@ -1,0 +1,17 @@
+
+*** Warning: data contains less than 1000000 samples ***
+
+
+Running non-IID tests...
+
+Running Most Common Value Estimate...
+
+Running Entropic Statistic Estimates (bit strings only)...
+
+Running Tuple Estimates...
+
+Running Predictor Estimates...
+
+H_original: 1.923611
+H_bitstring: 0.264725
+min(H_original, 4 X H_bitstring): 1.058900

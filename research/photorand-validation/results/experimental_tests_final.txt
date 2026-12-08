@@ -1,0 +1,17 @@
+
+research/photorand-validation/tests/test_evidence_verification.py::test_saved_histogram_arithmetic PASSED [  7%]
+research/photorand-validation/tests/test_evidence_verification.py::test_pair_information_and_spatial_serial_distinction PASSED [ 14%]
+research/photorand-validation/tests/test_evidence_verification.py::test_repository_sources_and_nist_input_provenance PASSED [ 21%]
+research/photorand-validation/tests/test_evidence_verification.py::test_saved_zero_source_stream_and_known_hash_ensemble_statistics PASSED [ 28%]
+research/photorand-validation/tests/test_evidence_verification.py::test_saved_temporal_patches_are_signed_differences PASSED [ 35%]
+research/photorand-validation/tests/test_metrics.py::test_constant_zero_entropy_undefined_correlation PASSED [ 42%]
+research/photorand-validation/tests/test_metrics.py::test_predictable_uniform_sequence_has_high_marginal_zero_conditional_entropy PASSED [ 50%]
+research/photorand-validation/tests/test_metrics.py::test_independent_exhaustive_pair_mi PASSED [ 57%]
+research/photorand-validation/tests/test_metrics.py::test_hist_and_sample_count PASSED [ 64%]
+research/photorand-validation/tests/test_metrics.py::test_empty_rejected PASSED [ 71%]
+research/photorand-validation/tests/test_metrics.py::test_linear_raw_preserves_component_order_and_spatial_axes PASSED [ 78%]
+research/photorand-validation/tests/test_metrics.py::test_diagnostic_crop_respects_component_sample_cap PASSED [ 85%]
+research/photorand-validation/tests/test_metrics.py::test_output_statistics_short_sequence_pairs_corresponding_lags PASSED [ 92%]
+research/photorand-validation/tests/test_metrics.py::test_output_statistics_rejects_empty_sequence PASSED [100%]
+
+============================== 14 passed in 3.41s ==============================

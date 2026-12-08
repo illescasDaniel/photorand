@@ -1,0 +1,4250 @@
+{
+  "created_utc": "2026-12-08T11:24:10.770466+00:00",
+  "shuffle_seed": 20261208,
+  "post_download_interval_seconds": 1.5,
+  "source": "Sony ILCE-7C firmware2.03, user confirms lens cap on",
+  "capture_destination": "sdram / PC Only, user preference: no card writes; every transfer saved exclusively and SHA256-verified; no deletion APIs",
+  "baseline": "Uncompressed RAW14; long-exposure NR user switched OFF before planned acquisition, verify EXIF; high-ISO NR OFF in pilot; manual f8, fixed Daylight WB, single shot",
+  "captures": [
+    {
+      "id": "pilot_nr_off_ISO800_T1-60_B01_F0001",
+      "module": "pilot_nr_off",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0001",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0002",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0003",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0004",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0005",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0006",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0007",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0008",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0009",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 9
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0010",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 10
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0011",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 11
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0012",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 12
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0013",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 13
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0014",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 14
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0015",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 15
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0016",
+      "module": "early_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 16
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0001",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0002",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0003",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0004",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0005",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0006",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0007",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0008",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0001",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0002",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0003",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0004",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0005",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0006",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0007",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0008",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0001",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0002",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0003",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0004",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0005",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0006",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0007",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0008",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0001",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0002",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0003",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0004",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0005",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0006",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0007",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0008",
+      "module": "essential_dark",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0001",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0002",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0003",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0004",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0005",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0006",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0007",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0008",
+      "module": "essential_dark",
+      "iso": "100",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0001",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0002",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0003",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0004",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0005",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0006",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0007",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0008",
+      "module": "essential_dark",
+      "iso": "3200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0001",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0002",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0003",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0004",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0005",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0006",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0007",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0008",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0001",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0002",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0003",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0004",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0005",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0006",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0007",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0008",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0001",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0002",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0003",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0004",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0005",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0006",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0007",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0008",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0001",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0002",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0003",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0004",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0005",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0006",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0007",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0008",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0001",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0002",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0003",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0004",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0005",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0006",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0007",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0008",
+      "module": "iso_extension",
+      "iso": "25600",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0001",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0002",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0003",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0004",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0005",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0006",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0007",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0008",
+      "module": "iso_extension",
+      "iso": "12800",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0001",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0002",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0003",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0004",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0005",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0006",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0007",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0008",
+      "module": "iso_extension",
+      "iso": "6400",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0001",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0002",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0003",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0004",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0005",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0006",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0007",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0008",
+      "module": "iso_extension",
+      "iso": "51200",
+      "shutterspeed": "1/60",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/1000",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "1/30",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "800",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0001",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 1
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0002",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 2
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0003",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 3
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0004",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 4
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0005",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 5
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0006",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 6
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0007",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 7
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B02_F0008",
+      "module": "exposure_dark",
+      "iso": "100",
+      "shutterspeed": "10",
+      "block": 2,
+      "frame": 8
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0001",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0002",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0003",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0004",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0005",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0006",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0007",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0008",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0009",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 9
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0010",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 10
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0011",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 11
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0012",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 12
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0013",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 13
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0014",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 14
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0015",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 15
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0016",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 16
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0017",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 17
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0018",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 18
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0019",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 19
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0020",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 20
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0021",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 21
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0022",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 22
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0023",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 23
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0024",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 24
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0025",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 25
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0026",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 26
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0027",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 27
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0028",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 28
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0029",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 29
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0030",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 30
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0031",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 31
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0032",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 32
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0033",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 33
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0034",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 34
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0035",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 35
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0036",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 36
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0037",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 37
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0038",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 38
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0039",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 39
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0040",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 40
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0041",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 41
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0042",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 42
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0043",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 43
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0044",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 44
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0045",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 45
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0046",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 46
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0047",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 47
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0048",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 48
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0049",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 49
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0050",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 50
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0051",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 51
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0052",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 52
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0053",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 53
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0054",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 54
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0055",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 55
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0056",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 56
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0057",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 57
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0058",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 58
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0059",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 59
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0060",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 60
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0061",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 61
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0062",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 62
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0063",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 63
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0064",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 64
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0065",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 65
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0066",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 66
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0067",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 67
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0068",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 68
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0069",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 69
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0070",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 70
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0071",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 71
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0072",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 72
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0073",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 73
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0074",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 74
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0075",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 75
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0076",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 76
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0077",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 77
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0078",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 78
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0079",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 79
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0080",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 80
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0081",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 81
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0082",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 82
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0083",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 83
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0084",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 84
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0085",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 85
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0086",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 86
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0087",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 87
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0088",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 88
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0089",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 89
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0090",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 90
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0091",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 91
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0092",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 92
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0093",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 93
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0094",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 94
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0095",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 95
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0096",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 96
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0097",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 97
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0098",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 98
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0099",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 99
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0100",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 100
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0101",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 101
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0102",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 102
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0103",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 103
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0104",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 104
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0105",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 105
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0106",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 106
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0107",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 107
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0108",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 108
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0109",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 109
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0110",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 110
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0111",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 111
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0112",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 112
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0113",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 113
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0114",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 114
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0115",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 115
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0116",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 116
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0117",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 117
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0118",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 118
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0119",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 119
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0120",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 120
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0121",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 121
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0122",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 122
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0123",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 123
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0124",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 124
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0125",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 125
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0126",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 126
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0127",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 127
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0128",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 128
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0129",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 129
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0130",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 130
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0131",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 131
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0132",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 132
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0133",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 133
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0134",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 134
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0135",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 135
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0136",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 136
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0137",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 137
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0138",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 138
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0139",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 139
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0140",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 140
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0141",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 141
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0142",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 142
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0143",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 143
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0144",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 144
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0145",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 145
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0146",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 146
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0147",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 147
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0148",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 148
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0149",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 149
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0150",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 150
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0151",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 151
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0152",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 152
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0153",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 153
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0154",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 154
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0155",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 155
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0156",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 156
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0157",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 157
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0158",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 158
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0159",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 159
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0160",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 160
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0161",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 161
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0162",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 162
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0163",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 163
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0164",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 164
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0165",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 165
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0166",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 166
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0167",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 167
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0168",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 168
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0169",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 169
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0170",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 170
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0171",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 171
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0172",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 172
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0173",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 173
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0174",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 174
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0175",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 175
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0176",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 176
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0177",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 177
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0178",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 178
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0179",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 179
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0180",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 180
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0181",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 181
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0182",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 182
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0183",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 183
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0184",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 184
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0185",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 185
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0186",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 186
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0187",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 187
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0188",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 188
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0189",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 189
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0190",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 190
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0191",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 191
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0192",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 192
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0193",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 193
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0194",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 194
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0195",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 195
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0196",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 196
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0197",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 197
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0198",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 198
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0199",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 199
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0200",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 200
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0201",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 201
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0202",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 202
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0203",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 203
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0204",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 204
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0205",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 205
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0206",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 206
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0207",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 207
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0208",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 208
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0209",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 209
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0210",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 210
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0211",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 211
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0212",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 212
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0213",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 213
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0214",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 214
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0215",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 215
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0216",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 216
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0217",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 217
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0218",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 218
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0219",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 219
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0220",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 220
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0221",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 221
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0222",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 222
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0223",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 223
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0224",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 224
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0225",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 225
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0226",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 226
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0227",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 227
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0228",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 228
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0229",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 229
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0230",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 230
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0231",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 231
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0232",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 232
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0233",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 233
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0234",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 234
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0235",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 235
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0236",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 236
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0237",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 237
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0238",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 238
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0239",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 239
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0240",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 240
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0241",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 241
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0242",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 242
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0243",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 243
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0244",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 244
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0245",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 245
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0246",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 246
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0247",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 247
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0248",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 248
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0249",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 249
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0250",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 250
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0251",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 251
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0252",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 252
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0253",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 253
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0254",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 254
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0255",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 255
+    },
+    {
+      "id": "temporal_256_ISO800_T1-60_B01_F0256",
+      "module": "temporal_256",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 256
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0001",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 1
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0002",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 2
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0003",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 3
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0004",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 4
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0005",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 5
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0006",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 6
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0007",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 7
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0008",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 8
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0009",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 9
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0010",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 10
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0011",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 11
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0012",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 12
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0013",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 13
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0014",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 14
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0015",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 15
+    },
+    {
+      "id": "late_session_ISO800_T1-60_B01_F0016",
+      "module": "late_session",
+      "iso": "800",
+      "shutterspeed": "1/60",
+      "block": 1,
+      "frame": 16
+    }
+  ],
+  "limitations": [
+    "Pilot excluded",
+    "One powered session; no cold-start or measured sensor temperature",
+    "Early/late contrast measures elapsed operation, not calibrated temperature",
+    "ISO and exposure order randomized within two blocks",
+    "Compression and NR comparisons require camera-menu controls not available in current interface; separate plans if available",
+    "No claim of IID, restart validation or entropy bound from counts alone"
+  ]
+}

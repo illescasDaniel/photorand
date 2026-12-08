@@ -1,0 +1,72 @@
+{
+  "required_artifacts_missing": [],
+  "broken_local_links": [],
+  "original_tracked_files_unchanged": true,
+  "research_questions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "figures": [
+    "analysis_performance.png",
+    "camera_and_iso_comparison.png",
+    "correlation_diagnostics.png",
+    "default_histograms_and_bias.png",
+    "entropy_by_lsb_count.png",
+    "entropy_by_stride.png",
+    "linear_raw_components.png",
+    "raw_and_lsb_maps.png",
+    "synthetic_failures.png",
+    "temporal_difference.png"
+  ],
+  "coverage": {
+    "selected_paths": 16,
+    "unique_source_sha256": 15,
+    "camera_models": [
+      "Canon EOS 600D",
+      "Canon EOS M200",
+      "ILCE-7C",
+      "Pixel 10a",
+      "iPhone 14 Pro",
+      "iPhone 7 Plus"
+    ],
+    "metric_rows": 1416,
+    "full_grid_rows": 1152,
+    "production_api_proof_rows": 16,
+    "duplicate_source_groups": [
+      [
+        "frame_03",
+        "frame_10"
+      ]
+    ],
+    "failures": [],
+    "note": "Counts are path-level; duplicate copies are not independent captures."
+  },
+  "combined_tests_log": "results/final_checks.txt",
+  "combined_tests_summary": "======================== 126 passed, 1 skipped in 8.26s ========================",
+  "requested_sections_mapped": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+  ]
+}

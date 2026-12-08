@@ -2,168 +2,89 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/photorand)](https://pypi.org/project/photorand/)
 
+PhotoRand combines a camera-derived digest with fresh operating-system randomness, with a separate reproducible research mode. This checkout prepares **version 2.0.0**; it has not been published. The PyPI badge describes the published package, which may have different behavior.
 
-A True Random Number Generator (TRNG) using raw camera sensor data to extract physical entropy.
+| Interface | Behavior | Security boundary |
+|---|---|---|
+| `PhotoRandEngine` | Fresh `os.urandom` bytes XOR a fixed, domain-separated camera mask on every nonempty read | Inherits OS security under independent camera input; no camera entropy credit |
+| `DeterministicPhotoRandEngine` | Versioned camera-derived IETF ChaCha20 stream | Known input reproduces every byte; research only |
+| `PhotoRandSeed` | Assessed RAW → whole frame, full bit depth → SHA3-512; optional two-shot health check | Deterministic 64-byte digest; unpredictable only while the RAW stays private. See the [entropy budget](docs/entropy-extraction.md) |
 
-![Architecture](https://res.cloudinary.com/dhnsmw569/image/upload/photorand_dtj6xn.webp)
+For ordinary keys, passwords and tokens without a camera, Python [`secrets`](https://docs.python.org/3/library/secrets.html) is simpler. PhotoRand does not claim to improve a healthy OS random source or repair a compromised OS/process. See [security guidance](SECURITY.md) and the [original validation report](research/photorand-validation/REPORT.md).
 
-## Project Structure
+## Quick start
 
-- `src/photorand/` - Main package source code.
-	- `low_level/` - Modular primitives (ingest, sample, hash, csprng).
-	- `high_level/` - Clean OO abstractions (`PhotoRandSeed`, `PhotoRandEngine`).
-	- `cli/` - Command-line interface logic.
-- `docs/` - Technical and scientific documentation detailing the [entropy extraction](docs/entropy-extraction.md) and [entropy expansion](docs/entropy-expansion.md) mechanisms.
-- `tests/` - Comprehensive test suite organized by architectural layer.
-- `examples/` - Code samples, useful scripts
-
-## Installation
-
-This project is available on PyPI:
+Install this checkout in a virtual environment using Python 3.11 or newer:
 
 ```bash
-pip install photorand
+python -m pip install -e .
 ```
-
-### From Source (Development)
-
-This project uses `pyproject.toml` for managing dependencies.
-
-1. **Create and activate a virtual environment** (recommended):
-	```bash
-	python -m venv .venv
-	source .venv/bin/activate  # On Windows, use `.venv\Scripts\activate`
-	```
-
-2. **Install the project in editable mode**:
-	```bash
-	pip install -e .
-	# or this one for also installing the dev tools
-	pip install -e ".[dev]"
-	```
-
-Note: you can use `photorand` from the cli using `python -m photorand` instead of just `photorand`
-
----
-
-### 1. High-Level Classes (Recommended)
-
-The high-level classes provide a stateful and convenient interface for both TRNG and CSPRNG operations.
-
-#### `PhotoRandSeed` (TRNG)
-Encapsulates the process of extracting entropy from a RAW image. It is perfect for generating one-off secure seeds, keys, or dice rolls directly from physical noise.
 
 ```python
-from photorand import PhotoRandSeed
+from photorand import PhotoRandEngine, DeterministicPhotoRandEngine, PhotoRandSeed
 
-# 1. Extract entropy from a RAW image
-seed = PhotoRandSeed("path/to/image.raw")
+camera = PhotoRandSeed("capture.ARW", health_reference="second_shot.ARW")  # reference is optional
+print(camera.assessment.metadata, camera.assessment.health)
 
-# 2. Access as bytes, hex, or large integer
-print(seed.to_hex_string())
-print(seed.to_int())
+secure = PhotoRandEngine(camera)
+key = secure.next_bytes(32)
+password = secure.next_string(24, charset="alphanumeric")
+number = secure.next_int_range(1, 6)
+values = secure.generate_batch(secure.next_float, n=5)
 
-# 3. Roll a D100 using physical entropy (Rejection Sampling)
-luck = seed.to_int_range(1, 100)
-
-# 4. Get a float in range
-prob = seed.to_float_range(0.5, 1.5)
+research = DeterministicPhotoRandEngine(camera)  # reproducible; unsafe for secrets
+replayable = research.next_bytes(128)
 ```
 
-#### `PhotoRandEngine` (CSPRNG)
-An infinite stream generator powered by ChaCha20, seeded by a `PhotoRandSeed`. It handles salting (Time + PID) automatically to ensure that even consecutive runs with the same image produce unique streams.
+The secure engine snapshots the digest before obtaining OS bytes; no OS key or keystream is retained on the instance. Its security argument is the known-mask XOR bijection under an independent secure OS service, not a physical-camera proof or certification. Output buffers and a live compromised Python process remain outside that guarantee.
 
-```python
-from photorand import PhotoRandEngine
-
-# 1. Initialize from image or existing Seed object
-engine = PhotoRandEngine("path/to/image.raw")
-
-# 2. Pull arbitrary amounts of secure data
-key = engine.next_bytes(32)
-pin = engine.next_string(length=6, charset='numeric')
-dice = engine.next_int_range(1, 20)
-float_luck = engine.next_float_range(10.5, 20.5)
-coin_flip = engine.next_bool()
-probability = engine.next_float()
-
-# 3. Batch generation
-multiple_passwords = engine.generate_batch(engine.next_string, count=5, length=16)
-```
-
-#### CLI (Command Line Interface)
-
-The package includes a powerful CLI to use these classes directly from your terminal.
+## CLI
 
 ```bash
-# Extract 64-byte photorand seed (hex)
-photorand extract hex --from path/to/raw_image.ARW
-
-# Roll a D20
-photorand extract int-range --from path/to/raw_image.ARW --min 1 --max 20
-
-# Extract a float in range (e.g. -1.0 to 1.0)
-photorand extract float-range --from path/to/raw_image.ARW --min -1.0 --max 1.0
-
-# Generate 5 random 16-char alphanumeric passwords
-photorand generate string --from path/to/raw_image.ARW -n 5 -l 16 --charset alpha
-
-# Extract a floating point number between 0 and 1
-photorand extract float --from path/to/raw_image.ARW
-
-# Generate 10 boolean values
-photorand generate bool --from path/to/raw_image.ARW -n 10
-
-# Generate 5 floats in a specific range
-photorand generate float-range --from path/to/raw_image.ARW --min 0.5 --max 1.5 -n 5
+photorand generate bytes --from capture.ARW --length 32
+photorand generate string --from capture.ARW --charset alphanumeric --length 24
+photorand generate int --from capture.ARW --digits 100
+photorand generate int-range --from capture.ARW --min 1 --max 6
+photorand generate float-range --from capture.ARW --min 0 --max 1
+photorand extract hex --from capture.ARW
+photorand extract hex --from capture.ARW --health-reference second_shot.ARW
+photorand generate bytes --from capture.ARW --length 32 --deterministic
 ```
 
-*For more details, run:* `photorand --help`
+`--deterministic` emits a research-mode warning. Generated `bytes` are hexadecimal text; `extract --binary --out new.bin` writes the complete 64-byte digest. `--out` refuses existing paths, including links, and creates owner-private files on POSIX. Write failure may leave a partial newly created file. `alpha` means ASCII letters; `ascii`/`all` mean 94 visible ASCII characters. `alphanumeric`, `numeric` and `hex` are also explicit choices.
 
----
+## Requirements and limits
 
-### 2. Low-Level Modular Functions
+High-level ingestion accepts flat unsigned 16-bit, two-dimensional 2×2 RGBG Bayer RAWs. Unknown/component/linear layouts, malformed files and constant frames are rejected. Every pixel of the full array, margins included, is hashed at full bit depth. `--health-reference` (or `health_reference=`) takes a second shot at the same settings and refuses the source unless at least 30% of pixels differ and the discounted estimate reaches 512 bits. Metadata, fingerprints, constant bit planes and clipping are retained as diagnostics. Explicit assessment comparisons can detect file reuse; there is no hidden registry or calibrated NIST health-test claim.
 
-For maximum control or research, you can use the modular primitives directly.
+Limits: 16 MiB per byte draw, 4096 decimal digits/string characters/alphabet characters, 100000 batch or CLI items, 64 MiB conservative CLI serialized output, 512 MiB input files and 100 million decoded pixels. A complete RAW is still decoded in native code before dimensions can be checked; these checks do not sandbox hostile files. Applications handling untrusted uploads need separate process isolation and deployment limits.
 
-```python
-from photorand.low_level import ingest_raw_image
-from photorand.low_level import sample_entropy_grid
-from photorand.low_level import hash_entropy_pool
+The deterministic backend requires `cryptography>=50.0.2`, starts the IETF counter at zero, caps the stream at 256 GiB, serializes reads and rejects inherited instances after fork before taking their lock. This prevents accidental lifecycle misuse; it does not make camera-only output secret or provide state-compromise recovery. See [migration from v1](docs/migration-v2.md).
 
-# 1. Ingest raw sensor data
-raw_data = ingest_raw_image("path/to/image.raw")
+## Evaluation and tests
 
-# 2. Extract raw LSB bits
-entropy_pool = sample_entropy_grid(raw_data)
+The [baseline study](research/photorand-validation/SUMMARY.md) analyzed 15 unique RAWs across six models and demonstrated predictable sources, component padding, replay and unsupported security claims. Its unfavorable results remain unchanged. The [controlled Sony dark study](research/photorand-validation/DARK_CAPTURE_REPORT.md) adds237 study frames checked against the real extractor: compressed RAW has one constant sampled low bit and long-exposure NR has two in all eight tested frames per mode. Its controlled NIST sequence is undersized and fails IID permutation tests. No positive adversary-conditional camera entropy bound has been established; further physical work requires a calibrated model and separately budgeted captures.
 
-# 3. Condition entropy into uniform bytes
-seed_bytes = hash_entropy_pool(entropy_pool)
-```
+The whole-frame analysis of the same dark frames is the basis for the current extractor: between consecutive shots 65–99.5% of all 24.3 million pixels change, which leaves 1,800–9,200 credited bits per frame after a 10,000× safety discount, against 512 needed. Assumptions and limits are in the [entropy budget](docs/entropy-extraction.md). The studies above and below describe the legacy stride-64 four-LSB sampler.
 
-Alternatively, use the functional pipeline. It accepts custom functions for each part of the algorithm (ingest_fn, sample_fn and hash_fn) although we already provide the values as default parameters:
-```python
-from photorand.low_level import generate_true_random_number
-seed = generate_true_random_number("path/to/image.raw") # returns bytes
-```
+The [saved-sample prediction study](research/photorand-validation/PREDICTABILITY_REPORT.md) measures temporal/spatial prediction and dependence between the four extracted bits. It identifies a one-LSB candidate for future independent testing, without changing production defaults or claiming a source entropy rate.
 
----
+The [camera security assessment](research/photorand-validation/CAMERA_SECURITY_ASSESSMENT.md) extends this to 1/2/4/6/8 bits. Extra bits can preserve variation at high ISO, but no positive camera-only secret-output allowance is established. Known RAWs reproduce the deterministic output; private-source claims need a physical source model. The [next experimental plan](research/photorand-validation/SOURCE_MODEL_PLAN.md) requires a separately agreed photo budget.
 
-## Development
+Run the [quality gate](QUALITY.md) after installing development dependencies:
 
-### Running the Tests
 ```bash
-python -m pytest -v --log-cli-level=INFO
-# or just this one to skip logs
-pytest
+python -m pip install -e '.[dev]'
+bash scripts/quality/checks.sh
 ```
 
-### Formatting
-```bash
-ruff check --fix src tests examples
-```
+Tests cover OS failure, exact mixing, independent ChaCha vectors, source representation, fork/thread lifecycle, bounded conversions and non-destructive CLI output. Current work and remaining verification are tracked in [HARDENING.md](HARDENING.md). GitHub workflows are configured; no remote CI result is claimed before an authorized push.
 
-## Resources
+## Project structure
 
-- **Blog Post**: [Physical Entropy with PhotoRand](https://www.daniel-ir.eu/blog/photorand)
-- **PyPI Package**: [photorand on PyPI](https://pypi.org/project/photorand/)
+- `src/photorand/`: high-level engines, assessment and low-level research functions.
+- `docs/`: [camera extraction](docs/entropy-extraction.md), [generation contracts](docs/entropy-expansion.md) and [migration](docs/migration-v2.md).
+- `research/photorand-validation/`: reproducible historical scientific evidence, separate from current correctness tests.
+- `tests/`, `examples/`, `scripts/quality/`: regression/integration checks, executable demonstrations and local gates.
+
+MIT license; see [LICENSE](LICENSE).

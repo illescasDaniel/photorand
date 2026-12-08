@@ -1,0 +1,144 @@
+{
+  "paths": [
+    "tests/data/DSC03088.ARW",
+    "tests/data/DSC03089.ARW"
+  ],
+  "shape": [
+    4024,
+    6048
+  ],
+  "note": "Same timestamp second and camera settings; no documented scene control or independence. Changes include scene/camera motion and illumination as well as sensor noise. Two frames cannot identify noise components or temporal independence.",
+  "corresponding_equal_fraction": 0.00689061727518487,
+  "difference_mean": -1.0093500258370411,
+  "difference_std": 98.64354681758745,
+  "difference_percentiles": [
+    -1011.0,
+    -270.0,
+    -52.0,
+    -1.0,
+    50.0,
+    267.0,
+    1025.0
+  ],
+  "raw_temporal_correlation_every8": 0.9839028572906042,
+  "lsb4_temporal_correlation_default_grid": 0.002388621135925097,
+  "default_symbol_equal_fraction": 0.06466165413533835,
+  "default_diff_lsb4": {
+    "n": 5985,
+    "shannon": 3.9980425714224537,
+    "plugin_min_entropy": 3.8641409481491817,
+    "symbol_max_probability": 0.06867167919799498,
+    "symbol_total_variation_uniform": 0.023130743525480377,
+    "bit_one_fractions": [
+      0.5027568922305765,
+      0.49440267335004173,
+      0.49423558897243103,
+      0.4942355889724311
+    ],
+    "histogram": [
+      387,
+      355,
+      383,
+      411,
+      381,
+      393,
+      352,
+      365,
+      377,
+      359,
+      356,
+      399,
+      387,
+      387,
+      353,
+      340
+    ],
+    "diagnostic_n": 5985,
+    "spatial_crop_shape": [
+      63,
+      95
+    ],
+    "horizontal_corr": -0.01372138657452791,
+    "vertical_corr": 0.0013758721478085297,
+    "horizontal_mi": 0.02507803799486208,
+    "vertical_mi": 0.027627278352543527,
+    "serial_mi_1": 0.025528203882354994,
+    "plugin_conditional_shannon_1": 3.9725078170929207,
+    "zlib_ratio": 0.5754385964912281,
+    "longest_run": 4,
+    "apt_max_first_symbol_512": 41,
+    "repeated_aligned_16_symbol_blocks": 0,
+    "serial_correlations": {
+      "1": -0.014004454152792643,
+      "2": -0.005026392803815928,
+      "4": 3.849682319654536e-06,
+      "8": 0.006766101757023638,
+      "16": -0.011741488000902363,
+      "32": 0.008810592498570234,
+      "64": -0.015235615946770578,
+      "128": -0.014178883122349167,
+      "256": 0.002797965978892233
+    },
+    "exploratory_rct_fail": false,
+    "exploratory_apt_fail": false
+  },
+  "dense_diff_lsb4": {
+    "n": 24337152,
+    "shannon": 3.9999779859662588,
+    "plugin_min_entropy": 3.9719902202816293,
+    "symbol_max_probability": 0.06372528716589353,
+    "symbol_total_variation_uniform": 0.0013955207248572167,
+    "bit_one_fractions": [
+      0.49920676831865946,
+      0.49941143483017236,
+      0.4992654029526544,
+      0.4994178036937108
+    ],
+    "histogram": [
+      1550892,
+      1510492,
+      1517766,
+      1522642,
+      1519742,
+      1520317,
+      1519202,
+      1521692,
+      1521624,
+      1520341,
+      1520224,
+      1522473,
+      1519086,
+      1520406,
+      1519345,
+      1510908
+    ],
+    "diagnostic_n": 262144,
+    "spatial_crop_shape": [
+      512,
+      512
+    ],
+    "horizontal_corr": 0.0018899637365587401,
+    "vertical_corr": -0.002028965559441123,
+    "horizontal_mi": 0.0005721452907652136,
+    "vertical_mi": 0.0005709014994259576,
+    "serial_mi_1": 0.0005659586289556984,
+    "plugin_conditional_shannon_1": 3.99929477984969,
+    "zlib_ratio": 0.5710525512695312,
+    "longest_run": 5,
+    "apt_max_first_symbol_512": 49,
+    "repeated_aligned_16_symbol_blocks": 0,
+    "serial_correlations": {
+      "1": 0.0035707913284511554,
+      "2": 0.0006727552180254783,
+      "4": 0.0012070581828838222,
+      "8": 0.0013338341678154056,
+      "16": -0.006229921478766445,
+      "32": -0.0016230490781907413,
+      "64": -0.0026150205189517223,
+      "128": -0.0029410162094970866,
+      "256": 0.0035525403754337924
+    },
+    "exploratory_rct_fail": false,
+    "exploratory_apt_fail": false
+  }
+}

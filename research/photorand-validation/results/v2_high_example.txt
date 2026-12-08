@@ -1,0 +1,20 @@
+--- High Level Example ---
+Using image: /home/daniel/Projects/Code/Python/photorand/tests/data/DSC02111.ARW
+
+Step 1: Creating PhotoRandSeed (camera digest)...
+      - Hex Seed: 67e42e200e2b2f3d1af99023bfa093897cbe4bd6f4cc1306d492848ef35b26f0...
+      - Random Integer [1-100]: 69
+
+Step 2: Initializing PhotoRandEngine (OS-backed)...
+
+Step 3: Generating various random types...
+      - Random Bytes (16): 4ef69b1ce7848e615725b752a1c2c092
+      - Random Integer: 16272462389437711010
+      - Random Range [1000, 2000]: 1129
+      - Random Alphanumeric: wdwxsFYaCHYzLc1sfoyB
+      - Random Boolean: True
+
+Step 4: Deterministic Mode (Reproducible sequence)...
+      - Sequence 1: [457, 989, 139, 554, 610]
+      - Sequence 2: [457, 989, 139, 554, 610]
+      - Matches? Yes

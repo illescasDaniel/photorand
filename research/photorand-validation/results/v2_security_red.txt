@@ -1,0 +1,795 @@
+
+tests/high_level/test_secure_generation.py::test_secure_known_context_uses_fresh_os_each_call FAILED [  4%]
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[] FAILED [  8%]
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[short] FAILED [ 13%]
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[bad2] FAILED [ 17%]
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[None] FAILED [ 21%]
+tests/high_level/test_secure_generation.py::test_os_exception_has_no_fallback FAILED [ 26%]
+tests/high_level/test_secure_generation.py::test_mask_precedes_os_and_context_is_snapshotted FAILED [ 30%]
+tests/high_level/test_secure_generation.py::test_zero_and_invalid_reads_never_call_os FAILED [ 34%]
+tests/high_level/test_secure_generation.py::test_removed_salt_has_explicit_migration_error FAILED [ 39%]
+tests/high_level/test_secure_generation.py::test_deterministic_replay_split_reads_and_tail_influence FAILED [ 43%]
+tests/high_level/test_secure_generation.py::test_deterministic_threads_match_serial_partitions FAILED [ 47%]
+tests/high_level/test_secure_generation.py::test_budget_exhaustion_disables_stream_without_wrap FAILED [ 52%]
+tests/high_level/test_secure_generation.py::test_fork_is_rejected_before_inherited_lock FAILED [ 56%]
+tests/high_level/test_secure_generation.py::test_backend_failure_permanently_disables_stream FAILED [ 60%]
+tests/high_level/test_secure_generation.py::test_pre_49_backend_is_refused FAILED [ 65%]
+tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data0] FAILED [ 69%]
+tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data1] FAILED [ 73%]
+tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data0] FAILED [ 78%]
+tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data1] FAILED [ 82%]
+tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data2] FAILED [ 86%]
+tests/low_level/test_assessment.py::test_predictable_synthetic_noise_is_not_an_entropy_certificate FAILED [ 91%]
+tests/low_level/test_assessment.py::test_real_source_retains_legacy_profile_and_explicit_reuse FAILED [ 95%]
+tests/low_level/test_assessment.py::test_file_size_limit_precedes_decoder FAILED [100%]
+
+=================================== FAILURES ===================================
+______________ test_secure_known_context_uses_fresh_os_each_call _______________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89b1196b10>
+
+    def test_secure_known_context_uses_fresh_os_each_call(monkeypatch: pytest.MonkeyPatch):
+    	# Given a public, fixed camera digest and controlled independent OS outputs.
+    	seed = FixedSeed()
+    	engine = PhotoRandEngine(seed)
+    	os_bytes = Mock(side_effect=[b"a" * 32, b"b" * 32])
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", os_bytes)
+
+tests/high_level/test_secure_generation.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+_______________ test_bad_os_result_fails_closed_and_can_retry[] ________________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+bad = b''
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89b0ef7a80>
+
+    @pytest.mark.parametrize("bad", [b"", b"short", bytearray(32), None])
+    def test_bad_os_result_fails_closed_and_can_retry(bad: object, monkeypatch: pytest.MonkeyPatch):
+    	engine = PhotoRandEngine(FixedSeed())
+    	service = Mock(side_effect=[bad, b"x" * 32])
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
+
+tests/high_level/test_secure_generation.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+_____________ test_bad_os_result_fails_closed_and_can_retry[short] _____________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+bad = b'short'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af14ca70>
+
+    @pytest.mark.parametrize("bad", [b"", b"short", bytearray(32), None])
+    def test_bad_os_result_fails_closed_and_can_retry(bad: object, monkeypatch: pytest.MonkeyPatch):
+    	engine = PhotoRandEngine(FixedSeed())
+    	service = Mock(side_effect=[bad, b"x" * 32])
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
+
+tests/high_level/test_secure_generation.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+_____________ test_bad_os_result_fails_closed_and_can_retry[bad2] ______________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+bad = bytearray(b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89b0dde140>
+
+    @pytest.mark.parametrize("bad", [b"", b"short", bytearray(32), None])
+    def test_bad_os_result_fails_closed_and_can_retry(bad: object, monkeypatch: pytest.MonkeyPatch):
+    	engine = PhotoRandEngine(FixedSeed())
+    	service = Mock(side_effect=[bad, b"x" * 32])
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
+
+tests/high_level/test_secure_generation.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+_____________ test_bad_os_result_fails_closed_and_can_retry[None] ______________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+bad = None
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89b0dde690>
+
+    @pytest.mark.parametrize("bad", [b"", b"short", bytearray(32), None])
+    def test_bad_os_result_fails_closed_and_can_retry(bad: object, monkeypatch: pytest.MonkeyPatch):
+    	engine = PhotoRandEngine(FixedSeed())
+    	service = Mock(side_effect=[bad, b"x" * 32])
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
+
+tests/high_level/test_secure_generation.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+______________________ test_os_exception_has_no_fallback _______________________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af15d850>
+
+    def test_os_exception_has_no_fallback(monkeypatch: pytest.MonkeyPatch):
+    	engine = PhotoRandEngine(FixedSeed())
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", Mock(side_effect=OSError("unavailable")))
+
+tests/high_level/test_secure_generation.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+_______________ test_mask_precedes_os_and_context_is_snapshotted _______________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af15e250>
+
+    def test_mask_precedes_os_and_context_is_snapshotted(monkeypatch: pytest.MonkeyPatch):
+    	seed = FixedSeed()
+    	engine = PhotoRandEngine(seed)
+    	service = Mock(return_value=b"x")
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
+
+tests/high_level/test_secure_generation.py:54: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+__________________ test_zero_and_invalid_reads_never_call_os ___________________
+
+name = 'photorand.high_level.engine.os', package = None
+
+    def import_module(name, package=None):
+        """Import a module.
+    
+        The 'package' argument is required when performing a relative import. It
+        specifies the package to use as the anchor point from which to resolve the
+        relative import to an absolute import.
+    
+        """
+        level = 0
+        if name.startswith('.'):
+            if not package:
+                raise TypeError("the 'package' argument is required to perform a "
+                                f"relative import for {name!r}")
+            for character in name:
+                if character != '.':
+                    break
+                level += 1
+>       return _bootstrap._gcd_import(name[level:], package, level)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ModuleNotFoundError: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+../../../../.local/share/uv/python/cpython-3.15.1-linux-x86_64-gnu/lib/python3.15/importlib/__init__.py:88: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af17be30>
+
+    def test_zero_and_invalid_reads_never_call_os(monkeypatch: pytest.MonkeyPatch):
+    	engine = PhotoRandEngine(FixedSeed())
+    	service = Mock(side_effect=AssertionError("OS must not be used"))
+>   	monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
+
+tests/high_level/test_secure_generation.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:107: in derive_importpath
+    target = resolve(module)
+             ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'photorand.high_level.engine.os'
+
+    def resolve(name: str) -> object:
+        # Simplified from zope.dottedname.
+        parts = name.split(".")
+    
+        used = parts.pop(0)
+        found: object = importlib.import_module(used)
+        for part in parts:
+            used += "." + part
+            try:
+                found = getattr(found, part)
+            except AttributeError:
+                pass
+            else:
+                continue
+            # We use explicit un-nesting of the handling block in order
+            # to avoid nested exceptions.
+            try:
+                importlib.import_module(used)
+            except ImportError as ex:
+                expected = str(ex).split()[-1]
+                if expected == used:
+                    raise
+                else:
+>                   raise ImportError(f"import error in {used}: {ex}") from ex
+E                   ImportError: import error in photorand.high_level.engine.os: No module named 'photorand.high_level.engine.os'; 'photorand.high_level.engine' is not a package
+
+.venv/lib/python3.15/site-packages/_pytest/monkeypatch.py:88: ImportError
+________________ test_removed_salt_has_explicit_migration_error ________________
+
+    def test_removed_salt_has_explicit_migration_error():
+>   	with pytest.raises(TypeError, match="DeterministicPhotoRandEngine"):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE TypeError
+
+tests/high_level/test_secure_generation.py:76: Failed
+___________ test_deterministic_replay_split_reads_and_tail_influence ___________
+
+    def test_deterministic_replay_split_reads_and_tail_influence():
+>   	from photorand import DeterministicPhotoRandEngine
+E    ImportError: cannot import name 'DeterministicPhotoRandEngine' from 'photorand' (/home/daniel/Projects/Code/Python/photorand/src/photorand/__init__.py)
+
+tests/high_level/test_secure_generation.py:81: ImportError
+______________ test_deterministic_threads_match_serial_partitions ______________
+
+    def test_deterministic_threads_match_serial_partitions():
+>   	from photorand import DeterministicPhotoRandEngine
+E    ImportError: cannot import name 'DeterministicPhotoRandEngine' from 'photorand' (/home/daniel/Projects/Code/Python/photorand/src/photorand/__init__.py)
+
+tests/high_level/test_secure_generation.py:91: ImportError
+_____________ test_budget_exhaustion_disables_stream_without_wrap ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af1716d0>
+
+    def test_budget_exhaustion_disables_stream_without_wrap(monkeypatch: pytest.MonkeyPatch):
+>   	from photorand.low_level.csprng import DeterministicStream
+E    ImportError: cannot import name 'DeterministicStream' from 'photorand.low_level.csprng' (/home/daniel/Projects/Code/Python/photorand/src/photorand/low_level/csprng.py)
+
+tests/high_level/test_secure_generation.py:101: ImportError
+_________________ test_fork_is_rejected_before_inherited_lock __________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af130f30>
+
+    def test_fork_is_rejected_before_inherited_lock(monkeypatch: pytest.MonkeyPatch):
+>   	from photorand.low_level.csprng import DeterministicStream
+E    ImportError: cannot import name 'DeterministicStream' from 'photorand.low_level.csprng' (/home/daniel/Projects/Code/Python/photorand/src/photorand/low_level/csprng.py)
+
+tests/high_level/test_secure_generation.py:113: ImportError
+_______________ test_backend_failure_permanently_disables_stream _______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af130c90>
+
+    def test_backend_failure_permanently_disables_stream(monkeypatch: pytest.MonkeyPatch):
+>   	from photorand.low_level.csprng import DeterministicStream
+E    ImportError: cannot import name 'DeterministicStream' from 'photorand.low_level.csprng' (/home/daniel/Projects/Code/Python/photorand/src/photorand/low_level/csprng.py)
+
+tests/high_level/test_secure_generation.py:126: ImportError
+________________________ test_pre_49_backend_is_refused ________________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89af03e270>
+
+    def test_pre_49_backend_is_refused(monkeypatch: pytest.MonkeyPatch):
+>   	from photorand.low_level.csprng import DeterministicStream
+E    ImportError: cannot import name 'DeterministicStream' from 'photorand.low_level.csprng' (/home/daniel/Projects/Code/Python/photorand/src/photorand/low_level/csprng.py)
+
+tests/high_level/test_secure_generation.py:140: ImportError
+_______________ test_constant_sampled_source_is_rejected[data0] ________________
+
+data = array([[0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0],
+       ...,
+       [0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0]], shape=(128, 128), dtype=uint16)
+
+    @pytest.mark.parametrize("data", [np.zeros((128, 128), dtype=np.uint16), np.full((128, 128), 65535, dtype=np.uint16)])
+    def test_constant_sampled_source_is_rejected(data: np.ndarray):
+>   	from photorand.low_level.assess import assess_decoded
+E    ModuleNotFoundError: No module named 'photorand.low_level.assess'. Did you mean: 'photorand.low_level.ingest'?
+
+tests/low_level/test_assessment.py:19: ModuleNotFoundError
+_______________ test_constant_sampled_source_is_rejected[data1] ________________
+
+data = array([[65535, 65535, 65535, ..., 65535, 65535, 65535],
+       [65535, 65535, 65535, ..., 65535, 65535, 65535],
+      ...., 65535, 65535, 65535],
+       [65535, 65535, 65535, ..., 65535, 65535, 65535]],
+      shape=(128, 128), dtype=uint16)
+
+    @pytest.mark.parametrize("data", [np.zeros((128, 128), dtype=np.uint16), np.full((128, 128), 65535, dtype=np.uint16)])
+    def test_constant_sampled_source_is_rejected(data: np.ndarray):
+>   	from photorand.low_level.assess import assess_decoded
+E    ModuleNotFoundError: No module named 'photorand.low_level.assess'. Did you mean: 'photorand.low_level.ingest'?
+
+tests/low_level/test_assessment.py:19: ModuleNotFoundError
+__________________ test_unsupported_array_is_rejected[data0] ___________________
+
+data = array([[[0, 0, 0, 0],
+        [0, 0, 0, 0]],
+
+       [[0, 0, 0, 0],
+        [0, 0, 0, 0]]], dtype=uint16)
+
+    @pytest.mark.parametrize("data", [np.zeros((2, 2, 4), dtype=np.uint16), np.zeros((128, 128), dtype=np.int16), np.zeros((0, 2), dtype=np.uint16)])
+    def test_unsupported_array_is_rejected(data: np.ndarray):
+>   	from photorand.low_level.assess import assess_decoded
+E    ModuleNotFoundError: No module named 'photorand.low_level.assess'. Did you mean: 'photorand.low_level.ingest'?
+
+tests/low_level/test_assessment.py:27: ModuleNotFoundError
+__________________ test_unsupported_array_is_rejected[data1] ___________________
+
+data = array([[0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0],
+       ...,
+       [0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0],
+       [0, 0, 0, ..., 0, 0, 0]], shape=(128, 128), dtype=int16)
+
+    @pytest.mark.parametrize("data", [np.zeros((2, 2, 4), dtype=np.uint16), np.zeros((128, 128), dtype=np.int16), np.zeros((0, 2), dtype=np.uint16)])
+    def test_unsupported_array_is_rejected(data: np.ndarray):
+>   	from photorand.low_level.assess import assess_decoded
+E    ModuleNotFoundError: No module named 'photorand.low_level.assess'. Did you mean: 'photorand.low_level.ingest'?
+
+tests/low_level/test_assessment.py:27: ModuleNotFoundError
+__________________ test_unsupported_array_is_rejected[data2] ___________________
+
+data = array([], shape=(0, 2), dtype=uint16)
+
+    @pytest.mark.parametrize("data", [np.zeros((2, 2, 4), dtype=np.uint16), np.zeros((128, 128), dtype=np.int16), np.zeros((0, 2), dtype=np.uint16)])
+    def test_unsupported_array_is_rejected(data: np.ndarray):
+>   	from photorand.low_level.assess import assess_decoded
+E    ModuleNotFoundError: No module named 'photorand.low_level.assess'. Did you mean: 'photorand.low_level.ingest'?
+
+tests/low_level/test_assessment.py:27: ModuleNotFoundError
+________ test_predictable_synthetic_noise_is_not_an_entropy_certificate ________
+
+    def test_predictable_synthetic_noise_is_not_an_entropy_certificate():
+>   	from photorand.low_level.assess import assess_decoded
+E    ModuleNotFoundError: No module named 'photorand.low_level.assess'. Did you mean: 'photorand.low_level.ingest'?
+
+tests/low_level/test_assessment.py:34: ModuleNotFoundError
+__________ test_real_source_retains_legacy_profile_and_explicit_reuse __________
+
+example_image_path = '/home/daniel/Projects/Code/Python/photorand/tests/data/DSC02111.ARW'
+
+    def test_real_source_retains_legacy_profile_and_explicit_reuse(example_image_path: str):
+    	a = PhotoRandSeed(example_image_path)
+    	b = PhotoRandSeed(example_image_path)
+    	assert a.to_bytes() == generate_true_random_number(example_image_path)
+>   	assert a.assessment.repeated_in([b.assessment])
+            ^^^^^^^^^^^^
+E    AttributeError: 'PhotoRandSeed' object has no attribute 'assessment'
+
+tests/low_level/test_assessment.py:47: AttributeError
+____________________ test_file_size_limit_precedes_decoder _____________________
+
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/.quality/tmp/pytest-of-daniel/pytest-9/test_file_size_limit_precedes_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f89b0eb25d0>
+
+    def test_file_size_limit_precedes_decoder(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+>   	from photorand.low_level import assess
+E    ImportError: cannot import name 'assess' from 'photorand.low_level' (/home/daniel/Projects/Code/Python/photorand/src/photorand/low_level/__init__.py)
+
+tests/low_level/test_assessment.py:55: ImportError
+=========================== short test summary info ============================
+FAILED tests/high_level/test_secure_generation.py::test_secure_known_context_uses_fresh_os_each_call
+FAILED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[]
+FAILED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[short]
+FAILED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[bad2]
+FAILED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[None]
+FAILED tests/high_level/test_secure_generation.py::test_os_exception_has_no_fallback
+FAILED tests/high_level/test_secure_generation.py::test_mask_precedes_os_and_context_is_snapshotted
+FAILED tests/high_level/test_secure_generation.py::test_zero_and_invalid_reads_never_call_os
+FAILED tests/high_level/test_secure_generation.py::test_removed_salt_has_explicit_migration_error
+FAILED tests/high_level/test_secure_generation.py::test_deterministic_replay_split_reads_and_tail_influence
+FAILED tests/high_level/test_secure_generation.py::test_deterministic_threads_match_serial_partitions
+FAILED tests/high_level/test_secure_generation.py::test_budget_exhaustion_disables_stream_without_wrap
+FAILED tests/high_level/test_secure_generation.py::test_fork_is_rejected_before_inherited_lock
+FAILED tests/high_level/test_secure_generation.py::test_backend_failure_permanently_disables_stream
+FAILED tests/high_level/test_secure_generation.py::test_pre_49_backend_is_refused
+FAILED tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data0]
+FAILED tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data1]
+FAILED tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data0]
+FAILED tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data1]
+FAILED tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data2]
+FAILED tests/low_level/test_assessment.py::test_predictable_synthetic_noise_is_not_an_entropy_certificate
+FAILED tests/low_level/test_assessment.py::test_real_source_retains_legacy_profile_and_explicit_reuse
+FAILED tests/low_level/test_assessment.py::test_file_size_limit_precedes_decoder
+============================== 23 failed in 0.64s ==============================

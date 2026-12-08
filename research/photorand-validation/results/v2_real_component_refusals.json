@@ -1,0 +1,26 @@
+[
+  {
+    "id": "frame_08",
+    "baseline_file_sha256": "d69845ec5805ff78ad1fd48e367e96e7ad47987cdb2fd517ea8b288eace75a6b",
+    "baseline_shape": [
+      3024,
+      4032,
+      4
+    ],
+    "v2_result": "rejected",
+    "error": "unsupported RAW representation; only flat 2D Bayer data is supported",
+    "source_open_mode": "read-only"
+  },
+  {
+    "id": "frame_14",
+    "baseline_file_sha256": "f5d7e77fcaedc8d079cf9bb93d1fd2d7b326f7bf792a55e86995fe7f129114e4",
+    "baseline_shape": [
+      3024,
+      4032,
+      4
+    ],
+    "v2_result": "rejected",
+    "error": "unsupported RAW representation; only flat 2D Bayer data is supported",
+    "source_open_mode": "read-only"
+  }
+]

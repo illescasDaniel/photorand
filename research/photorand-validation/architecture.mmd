@@ -1,0 +1,20 @@
+flowchart TD
+  A[Stored RAW file: scene, sensor noise, camera processing and compression] --> B[rawpy.imread: LibRaw unpacking]
+  B --> C[raw.raw_image.copy: decoded array including margins]
+  C --> D[Array grid at rows0,64,... and columns0,64,...]
+  D --> E[AND15: four low bits per selected value]
+  E --> F[uint8 then flatten in C order: one nibble in each byte]
+  F --> G[SHA3-512: deterministic64-byte digest]
+  G --> H[PhotoRandSeed retains digest]
+  H --> I[Bytes, hex, integer, boolean and53-bit float conversions]
+  H --> J{Engine salt flag}
+  J -->|True: default engine and CLI| K[SHA3-512 of digest plus decimal time_ns plus decimal PID]
+  J -->|False: low-level default or deterministic CLI| L[Use digest directly]
+  K --> M[First32 bytes key; next16 bytes counter and nonce; last16 unused here]
+  L --> M
+  M --> N[cryptography ChaCha20 context]
+  N --> O[Encrypt zeros; retain stream position within engine]
+  O --> P[Bytes, rejection-sampled integers, base-N strings, booleans and floats]
+  N --> Q[Version46:64-bit counter plus64-bit nonce]
+  N --> R[Version49 and later:32-bit counter plus96-bit nonce; overflow error]
+  H -.-> S[No source health or reuse check; no OS entropy; no reseed or key evolution]

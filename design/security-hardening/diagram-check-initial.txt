@@ -1,0 +1,2 @@
+CANNOT CHECK  mmdc failed to run (exit 1): npm notice run npx | npm notice run 'mmdc' -p /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/tmpkvh1c6g3/puppeteer.json -i /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/tmpkvh1c6g3/d1.mmd -o /home/daniel/Projects/Code/Python/photorand/re; no diagram was fully validated
+design/security-hardening/preview.html

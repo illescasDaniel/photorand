@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-08T13:01:30.878797+00:00",
+  "conditions": 19,
+  "source_frames": 237,
+  "target_model_partition_rows": 1596,
+  "fresh_decodes": 237,
+  "synthetic_replays": 3,
+  "unchanged_production_source_config_hashes": 55,
+  "code_sha256": {
+    "scripts/predict_samples.py": "30a3ac625f5cccf0c4f5580ce656267a0e38cd57c22268b20f87c700be2cbda6",
+    "scripts/predict_bit_chain.py": "10d0e23bfefff14fc6c48f5e5017ee80897013662b5d760d63d3b81085baa9e1",
+    "scripts/plot_predictions.py": "58e21fde438ccfc9853d699dc654e86b7254b4e4b64b91f2dab310ea9f82749d",
+    "scripts/verify_predict_sources.py": "e2a564805d1379f83f39c5e99d1ae24dda93ef78dc0ca910bd19b06533715a77",
+    "scripts/verify_predict_results.py": "82274b8af2333ad06a4bc4652ef28fb85e2c0a24658b35c9e3e8b8777f5644f1",
+    "tests/test_predict_samples.py": "327cf4d8151841b2b315ec36289d947fe3e3c2f13e5989b9b0cb418ae43175a6",
+    "tests/test_bit_chain.py": "7443e5d91a71ac08c262478613f1d99786291a4b9758e66b24daba61b0623722"
+  },
+  "issues": []
+}

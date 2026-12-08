@@ -1,0 +1,8 @@
+{
+  "retrieved_date": "2026-12-05",
+  "url": "https://www.daniel-ir.eu/blog/photorand",
+  "method": "Python urllib.request.urlopen; web fetch failed, direct HTTP succeeded",
+  "http_status": 200,
+  "html_sha256": "7198169cb6cdb7f933da19993ef2f4cdf046743fb76b97f9fdcc2880fb842b36",
+  "scope": "User-authored article body retained for audit; navigation omitted. Headline: How Your Camera Becomes a True Random Number Generator. Page displays Mar 1; year not inferred."
+}

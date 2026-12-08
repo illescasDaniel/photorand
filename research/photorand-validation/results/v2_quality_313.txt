@@ -1,0 +1,448 @@
+
+--- ruff ---
+All checks passed!
+45 files already formatted
+
+--- shells ---
+
+--- types ---
+0 errors, 0 warnings, 0 notes
+
+--- audit ---
+No known vulnerabilities found
+Name      Skip Reason
+--------- ------------------------------------------------------------------------
+photorand Dependency not found on PyPI and could not be audited: photorand (2.0.0)
+
+--- package ---
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - hatchling
+* Getting build dependencies for sdist...
+* Installed build dependency versions:
+  - hatchling==1.33.0
+* Building sdist...
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - hatchling
+* Getting build dependencies for wheel...
+* Installed build dependency versions:
+  - hatchling==1.33.0
+* Building wheel...
+Successfully built photorand-2.0.0.tar.gz and photorand-2.0.0-py3-none-any.whl
+Processing ./.quality/package.w89q52/photorand-2.0.0-py3-none-any.whl
+Installing collected packages: photorand
+Successfully installed photorand-2.0.0
+Package contents and wheel imports passed: photorand-2.0.0-py3-none-any.whl, photorand-2.0.0.tar.gz
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/daniel/Projects/Code/Python/photorand
+configfile: pyproject.toml
+plugins: testmon-2.4.1, timeout-2.4.0, platformdirs-4.14.9, xdist-3.8.0, cov-7.1.0
+timeout: 60.0s
+timeout method: thread
+timeout func_only: False
+created: 2/2 workers
+2 workers [178 items]
+
+scheduling tests via LoadFileScheduling
+
+tests/cli/test_main.py::TestExtractStdout::test_hex_is_default 
+tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[engine-next_float_range] 
+[gw1] [  0%] PASSED tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[engine-next_float_range] 
+tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[seed-to_float_range] 
+[gw1] [  1%] PASSED tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[seed-to_float_range] 
+tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[engine-next_float_range] 
+[gw1] [  1%] PASSED tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[engine-next_float_range] 
+tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[seed-to_float_range] 
+[gw0] [  2%] PASSED tests/cli/test_main.py::TestExtractStdout::test_hex_is_default 
+[gw1] [  2%] PASSED tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[seed-to_float_range] 
+tests/cli/test_main.py::TestExtractStdout::test_explicit_hex_format 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds0] 
+[gw1] [  3%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds0] 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds1] 
+[gw1] [  3%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds1] 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds2] 
+[gw1] [  4%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds2] 
+[gw0] [  5%] PASSED tests/cli/test_main.py::TestExtractStdout::test_explicit_hex_format 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds3] 
+tests/cli/test_main.py::TestExtractStdout::test_int_format 
+[gw1] [  5%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds3] 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds0] 
+[gw1] [  6%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds0] 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds1] 
+[gw1] [  6%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds1] 
+[gw0] [  7%] PASSED tests/cli/test_main.py::TestExtractStdout::test_int_format 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds2] 
+tests/cli/test_main.py::TestExtractStdout::test_int_range_format 
+[gw1] [  7%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds2] 
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds3] 
+[gw1] [  8%] PASSED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds3] 
+tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds0] 
+[gw1] [  8%] PASSED tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds0] 
+tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds1] 
+[gw0] [  9%] PASSED tests/cli/test_main.py::TestExtractStdout::test_int_range_format 
+[gw1] [ 10%] PASSED tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds1] 
+tests/cli/test_main.py::TestExtractStdout::test_float_range_format 
+tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds2] 
+[gw1] [ 10%] PASSED tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds2] 
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>0] 
+[gw1] [ 11%] PASSED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>0] 
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>1] 
+[gw1] [ 11%] PASSED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>1] 
+[gw0] [ 12%] PASSED tests/cli/test_main.py::TestExtractStdout::test_float_range_format 
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>2] 
+tests/cli/test_main.py::TestExtractFileOutput::test_text_file_int 
+[gw1] [ 12%] PASSED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>2] 
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>3] 
+[gw1] [ 13%] PASSED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>3] 
+tests/high_level/test_hardening_regressions.py::test_negative_low_level_expansion_is_rejected 
+[gw1] [ 14%] PASSED tests/high_level/test_hardening_regressions.py::test_negative_low_level_expansion_is_rejected 
+tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[0] 
+[gw1] [ 14%] PASSED tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[0] 
+tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[-1] 
+[gw0] [ 15%] PASSED tests/cli/test_main.py::TestExtractFileOutput::test_text_file_int 
+[gw1] [ 15%] PASSED tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[-1] 
+tests/cli/test_main.py::TestExtractFileOutput::test_text_file_hex 
+tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] 
+[gw1] [ 16%] PASSED tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] 
+tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] 
+[gw1] [ 16%] PASSED tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] 
+tests/high_level/test_hardening_regressions.py::test_duplicate_custom_alphabet_is_rejected 
+[gw1] [ 17%] PASSED tests/high_level/test_hardening_regressions.py::test_duplicate_custom_alphabet_is_rejected 
+[gw0] [ 17%] PASSED tests/cli/test_main.py::TestExtractFileOutput::test_text_file_hex 
+tests/high_level/test_hardening_regressions.py::test_impossible_seed_integer_range_is_a_validation_error 
+[gw1] [ 18%] PASSED tests/high_level/test_hardening_regressions.py::test_impossible_seed_integer_range_is_a_validation_error 
+tests/cli/test_main.py::TestExtractFileOutput::test_binary_file 
+tests/high_level/test_secure_generation.py::test_secure_known_context_uses_fresh_os_each_call 
+[gw1] [ 19%] PASSED tests/high_level/test_secure_generation.py::test_secure_known_context_uses_fresh_os_each_call 
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[] 
+[gw1] [ 19%] PASSED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[] 
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[short] 
+[gw1] [ 20%] PASSED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[short] 
+[gw0] [ 20%] PASSED tests/cli/test_main.py::TestExtractFileOutput::test_binary_file 
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[bad2] 
+[gw1] [ 21%] PASSED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[bad2] 
+tests/cli/test_main.py::TestExtractFileOutput::test_text_file_nothing_on_stdout 
+tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[None] 
+[gw1] [ 21%] PASSED tests/high_level/test_secure_generation.py::test_bad_os_result_fails_closed_and_can_retry[None] 
+tests/high_level/test_secure_generation.py::test_os_exception_has_no_fallback 
+[gw1] [ 22%] PASSED tests/high_level/test_secure_generation.py::test_os_exception_has_no_fallback 
+tests/high_level/test_secure_generation.py::test_mask_precedes_os_and_context_is_snapshotted 
+[gw1] [ 23%] PASSED tests/high_level/test_secure_generation.py::test_mask_precedes_os_and_context_is_snapshotted 
+tests/high_level/test_secure_generation.py::test_zero_and_invalid_reads_never_call_os 
+[gw0] [ 23%] PASSED tests/cli/test_main.py::TestExtractFileOutput::test_text_file_nothing_on_stdout 
+[gw1] [ 24%] PASSED tests/high_level/test_secure_generation.py::test_zero_and_invalid_reads_never_call_os 
+tests/cli/test_main.py::TestExtractValidation::test_int_range_without_min_errors 
+tests/high_level/test_secure_generation.py::test_removed_salt_has_explicit_migration_error 
+[gw1] [ 24%] PASSED tests/high_level/test_secure_generation.py::test_removed_salt_has_explicit_migration_error 
+tests/high_level/test_secure_generation.py::test_deterministic_replay_split_reads_and_tail_influence 
+[gw1] [ 25%] PASSED tests/high_level/test_secure_generation.py::test_deterministic_replay_split_reads_and_tail_influence 
+tests/high_level/test_secure_generation.py::test_deterministic_threads_match_serial_partitions 
+[gw0] [ 25%] PASSED tests/cli/test_main.py::TestExtractValidation::test_int_range_without_min_errors 
+tests/cli/test_main.py::TestExtractValidation::test_int_range_without_max_errors 
+[gw1] [ 26%] PASSED tests/high_level/test_secure_generation.py::test_deterministic_threads_match_serial_partitions 
+tests/high_level/test_secure_generation.py::test_budget_exhaustion_disables_stream_without_wrap 
+[gw1] [ 26%] PASSED tests/high_level/test_secure_generation.py::test_budget_exhaustion_disables_stream_without_wrap 
+tests/high_level/test_secure_generation.py::test_fork_is_rejected_before_inherited_lock 
+[gw1] [ 27%] PASSED tests/high_level/test_secure_generation.py::test_fork_is_rejected_before_inherited_lock 
+tests/high_level/test_secure_generation.py::test_backend_failure_permanently_disables_stream 
+[gw0] [ 28%] PASSED tests/cli/test_main.py::TestExtractValidation::test_int_range_without_max_errors 
+[gw1] [ 28%] PASSED tests/high_level/test_secure_generation.py::test_backend_failure_permanently_disables_stream 
+tests/cli/test_main.py::TestExtractValidation::test_int_range_without_both_errors 
+tests/high_level/test_secure_generation.py::test_pre_49_backend_is_refused 
+[gw1] [ 29%] PASSED tests/high_level/test_secure_generation.py::test_pre_49_backend_is_refused 
+tests/high_level/test_secure_generation.py::test_integer_rejected_candidate_consumes_bytes_then_accepts_endpoint 
+[gw1] [ 29%] PASSED tests/high_level/test_secure_generation.py::test_integer_rejected_candidate_consumes_bytes_then_accepts_endpoint 
+tests/high_level/test_secure_generation.py::test_integer_lower_endpoint_and_singleton_no_draw 
+[gw1] [ 30%] PASSED tests/high_level/test_secure_generation.py::test_integer_lower_endpoint_and_singleton_no_draw 
+tests/high_level/test_secure_generation.py::test_power_of_two_range_uses_exact_width 
+[gw0] [ 30%] PASSED tests/cli/test_main.py::TestExtractValidation::test_int_range_without_both_errors 
+[gw1] [ 31%] PASSED tests/high_level/test_secure_generation.py::test_power_of_two_range_uses_exact_width 
+tests/high_level/test_secure_generation.py::test_rejection_cap_emits_no_candidate 
+tests/cli/test_main.py::TestExtractValidation::test_missing_image_path_errors 
+[gw1] [ 32%] PASSED tests/high_level/test_secure_generation.py::test_rejection_cap_emits_no_candidate 
+tests/high_level/test_secure_generation.py::test_deterministic_rejected_candidates_advance_stream 
+[gw1] [ 32%] PASSED tests/high_level/test_secure_generation.py::test_deterministic_rejected_candidates_advance_stream 
+tests/high_level/test_secure_generation.py::test_over_budget_request_disables_stream_before_cipher 
+[gw1] [ 33%] PASSED tests/high_level/test_secure_generation.py::test_over_budget_request_disables_stream_before_cipher 
+[gw0] [ 33%] PASSED tests/cli/test_main.py::TestExtractValidation::test_missing_image_path_errors 
+tests/high_level/test_secure_generation.py::test_invalid_stream_request_does_not_consume_state 
+tests/cli/test_main.py::TestGenerateStdout::test_bytes_type 
+[gw1] [ 34%] PASSED tests/high_level/test_secure_generation.py::test_invalid_stream_request_does_not_consume_state 
+tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data0] 
+[gw1] [ 34%] PASSED tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data0] 
+tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data1] 
+[gw1] [ 35%] PASSED tests/low_level/test_assessment.py::test_constant_sampled_source_is_rejected[data1] 
+tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data0] 
+[gw1] [ 35%] PASSED tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data0] 
+[gw0] [ 36%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_bytes_type 
+tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data1] 
+tests/cli/test_main.py::TestGenerateStdout::test_int_type 
+[gw1] [ 37%] PASSED tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data1] 
+tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data2] 
+[gw1] [ 37%] PASSED tests/low_level/test_assessment.py::test_unsupported_array_is_rejected[data2] 
+tests/low_level/test_assessment.py::test_predictable_synthetic_noise_is_not_an_entropy_certificate 
+[gw0] [ 38%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_int_type 
+tests/cli/test_main.py::TestGenerateStdout::test_string_type 
+[gw1] [ 38%] PASSED tests/low_level/test_assessment.py::test_predictable_synthetic_noise_is_not_an_entropy_certificate 
+tests/low_level/test_assessment.py::test_real_source_retains_legacy_profile_and_explicit_reuse 
+[gw0] [ 39%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_string_type 
+tests/cli/test_main.py::TestGenerateStdout::test_string_charset_hex 
+[gw0] [ 39%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_string_charset_hex 
+tests/cli/test_main.py::TestGenerateStdout::test_string_charset_alpha 
+[gw0] [ 40%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_string_charset_alpha 
+tests/cli/test_main.py::TestGenerateStdout::test_int_range_type 
+[gw0] [ 41%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_int_range_type 
+tests/cli/test_main.py::TestGenerateStdout::test_float_range_type 
+[gw0] [ 41%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_float_range_type 
+tests/cli/test_main.py::TestGenerateStdout::test_count_defaults_to_one 
+[gw0] [ 42%] PASSED tests/cli/test_main.py::TestGenerateStdout::test_count_defaults_to_one 
+tests/cli/test_main.py::TestGenerateFileOutput::test_bytes_to_file 
+[gw0] [ 42%] PASSED tests/cli/test_main.py::TestGenerateFileOutput::test_bytes_to_file 
+tests/cli/test_main.py::TestGenerateFileOutput::test_int_to_file 
+[gw0] [ 43%] PASSED tests/cli/test_main.py::TestGenerateFileOutput::test_int_to_file 
+tests/cli/test_main.py::TestGenerateValidation::test_missing_type_errors 
+[gw0] [ 43%] PASSED tests/cli/test_main.py::TestGenerateValidation::test_missing_type_errors 
+tests/cli/test_main.py::TestGenerateValidation::test_int_range_without_min_errors 
+[gw0] [ 44%] PASSED tests/cli/test_main.py::TestGenerateValidation::test_int_range_without_min_errors 
+tests/cli/test_main.py::TestGenerateValidation::test_int_range_without_max_errors 
+[gw0] [ 44%] PASSED tests/cli/test_main.py::TestGenerateValidation::test_int_range_without_max_errors 
+tests/cli/test_main.py::TestGenerateValidation::test_missing_image_path_errors 
+[gw0] [ 45%] PASSED tests/cli/test_main.py::TestGenerateValidation::test_missing_image_path_errors 
+tests/cli/test_main.py::TestRouting::test_no_subcommand_errors 
+[gw0] [ 46%] PASSED tests/cli/test_main.py::TestRouting::test_no_subcommand_errors 
+tests/cli/test_main.py::TestRouting::test_extract_routes_correctly 
+[gw0] [ 46%] PASSED tests/cli/test_main.py::TestRouting::test_extract_routes_correctly 
+tests/cli/test_main.py::TestRouting::test_generate_routes_correctly 
+[gw0] [ 47%] PASSED tests/cli/test_main.py::TestRouting::test_generate_routes_correctly 
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command0] 
+[gw0] [ 47%] PASSED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command0] 
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command1] 
+[gw0] [ 48%] PASSED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command1] 
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command0] 
+[gw0] [ 48%] PASSED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command0] 
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command1] 
+[gw0] [ 49%] PASSED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command1] 
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command0] 
+[gw0] [ 50%] PASSED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command0] 
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command1] 
+[gw0] [ 50%] PASSED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command1] 
+tests/cli/test_safety.py::test_output_race_cannot_truncate_new_destination 
+[gw0] [ 51%] PASSED tests/cli/test_safety.py::test_output_race_cannot_truncate_new_destination 
+tests/cli/test_safety.py::test_new_output_is_private_even_with_permissive_umask 
+[gw0] [ 51%] PASSED tests/cli/test_safety.py::test_new_output_is_private_even_with_permissive_umask 
+tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra0] 
+[gw0] [ 52%] PASSED tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra0] 
+tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra1] 
+[gw0] [ 52%] PASSED tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra1] 
+tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra2] 
+[gw0] [ 53%] PASSED tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra2] 
+tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] 
+[gw0] [ 53%] PASSED tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] 
+tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] 
+[gw0] [ 54%] PASSED tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] 
+tests/cli/test_safety.py::test_invalid_range_reports_error_without_traceback 
+[gw0] [ 55%] PASSED tests/cli/test_safety.py::test_invalid_range_reports_error_without_traceback 
+tests/low_level/test_csprng.py::TestOutputShape::test_returns_bytes 
+[gw0] [ 55%] PASSED tests/low_level/test_csprng.py::TestOutputShape::test_returns_bytes 
+tests/low_level/test_csprng.py::TestOutputShape::test_requested_length_is_exact 
+[gw0] [ 56%] PASSED tests/low_level/test_csprng.py::TestOutputShape::test_requested_length_is_exact 
+tests/low_level/test_csprng.py::TestOutputShape::test_zero_bytes_returns_empty 
+[gw0] [ 56%] PASSED tests/low_level/test_csprng.py::TestOutputShape::test_zero_bytes_returns_empty 
+tests/low_level/test_csprng.py::TestDeterminism::test_same_seed_same_output 
+[gw0] [ 57%] PASSED tests/low_level/test_csprng.py::TestDeterminism::test_same_seed_same_output 
+tests/low_level/test_csprng.py::TestDeterminism::test_different_seeds_different_output 
+[gw0] [ 57%] PASSED tests/low_level/test_csprng.py::TestDeterminism::test_different_seeds_different_output 
+tests/low_level/test_csprng.py::TestDeterminism::test_removed_salting_reports_migration 
+[gw0] [ 58%] PASSED tests/low_level/test_csprng.py::TestDeterminism::test_removed_salting_reports_migration 
+tests/low_level/test_csprng.py::TestDeterminism::test_longer_request_is_prefix_of_same_seed 
+[gw0] [ 58%] PASSED tests/low_level/test_csprng.py::TestDeterminism::test_longer_request_is_prefix_of_same_seed 
+tests/low_level/test_csprng.py::TestInputValidation::test_seed_too_short_raises 
+[gw0] [ 59%] PASSED tests/low_level/test_csprng.py::TestInputValidation::test_seed_too_short_raises 
+tests/low_level/test_csprng.py::TestInputValidation::test_seed_48_bytes_is_rejected 
+[gw0] [ 60%] PASSED tests/low_level/test_csprng.py::TestInputValidation::test_seed_48_bytes_is_rejected 
+tests/low_level/test_csprng.py::TestInputValidation::test_seed_longer_than_64_bytes_is_rejected 
+[gw0] [ 60%] PASSED tests/low_level/test_csprng.py::TestInputValidation::test_seed_longer_than_64_bytes_is_rejected 
+tests/low_level/test_csprng.py::TestStatisticalSanity::test_output_is_not_all_zeros 
+[gw0] [ 61%] PASSED tests/low_level/test_csprng.py::TestStatisticalSanity::test_output_is_not_all_zeros 
+tests/low_level/test_csprng.py::TestStatisticalSanity::test_all_byte_values_appear_in_large_output 
+[gw0] [ 61%] PASSED tests/low_level/test_csprng.py::TestStatisticalSanity::test_all_byte_values_appear_in_large_output 
+tests/low_level/test_csprng.py::TestStatisticalSanity::test_output_has_reasonable_entropy 
+[gw0] [ 62%] PASSED tests/low_level/test_csprng.py::TestStatisticalSanity::test_output_has_reasonable_entropy 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_init_with_path 
+[gw1] [ 62%] PASSED tests/low_level/test_assessment.py::test_real_source_retains_legacy_profile_and_explicit_reuse 
+tests/low_level/test_assessment.py::test_file_size_limit_precedes_decoder 
+[gw1] [ 63%] PASSED tests/low_level/test_assessment.py::test_file_size_limit_precedes_decoder 
+tests/low_level/test_assessment.py::test_source_diagnostics_retain_constant_planes_and_clipping 
+[gw1] [ 64%] PASSED tests/low_level/test_assessment.py::test_source_diagnostics_retain_constant_planes_and_clipping 
+tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa0] 
+[gw1] [ 64%] PASSED tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa0] 
+tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa1] 
+[gw1] [ 65%] PASSED tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa1] 
+tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa2] 
+[gw1] [ 65%] PASSED tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa2] 
+tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa3] 
+[gw1] [ 66%] PASSED tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa3] 
+tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa4] 
+[gw1] [ 66%] PASSED tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa4] 
+tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa5] 
+[gw1] [ 67%] PASSED tests/low_level/test_assessment.py::test_unsupported_cfa_has_explicit_error[bad_cfa5] 
+tests/low_level/test_assessment.py::test_high_level_malformed_file_rejected 
+[gw1] [ 67%] PASSED tests/low_level/test_assessment.py::test_high_level_malformed_file_rejected 
+tests/low_level/test_assessment.py::test_changing_file_is_rejected 
+[gw1] [ 68%] PASSED tests/low_level/test_assessment.py::test_changing_file_is_rejected 
+tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments0] 
+[gw1] [ 69%] PASSED tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments0] 
+tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments1] 
+[gw1] [ 69%] PASSED tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments1] 
+tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments2] 
+[gw1] [ 70%] PASSED tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments2] 
+tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments3] 
+[gw1] [ 70%] PASSED tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments3] 
+tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments4] 
+[gw1] [ 71%] PASSED tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments4] 
+tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments5] 
+[gw1] [ 71%] PASSED tests/cli/test_v2_contract.py::test_resource_preflight_rejects_before_decode[arguments5] 
+tests/cli/test_v2_contract.py::test_decimal_formatter_preserves_lowered_interpreter_guard 
+[gw1] [ 72%] PASSED tests/cli/test_v2_contract.py::test_decimal_formatter_preserves_lowered_interpreter_guard 
+tests/cli/test_v2_contract.py::test_default_cli_fails_closed_on_os_error 
+[gw1] [ 73%] PASSED tests/cli/test_v2_contract.py::test_default_cli_fails_closed_on_os_error 
+tests/cli/test_v2_contract.py::test_deterministic_cli_selects_explicit_class_and_warns 
+[gw1] [ 73%] PASSED tests/cli/test_v2_contract.py::test_deterministic_cli_selects_explicit_class_and_warns 
+tests/cli/test_v2_contract.py::test_write_failure_keeps_only_partial_new_file 
+[gw0] [ 74%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_init_with_path 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_init_with_seed_object 
+[gw1] [ 74%] PASSED tests/cli/test_v2_contract.py::test_write_failure_keeps_only_partial_new_file 
+tests/cli/test_generate_integration.py::test_extract_integration[DSC02111.ARW-5441230399755021634661702627294439837643765743048098986473439861345281873618919255001375917882451696456632001720700828097273286841568547436452202507760768-20] 
+[gw0] [ 75%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_init_with_seed_object 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_same_camera_uses_fresh_os 
+[gw0] [ 75%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_same_camera_uses_fresh_os 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_bytes 
+[gw0] [ 76%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_bytes 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_int 
+[gw0] [ 76%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_int 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_int_digits 
+[gw0] [ 77%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_int_digits 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_int_range 
+[gw0] [ 78%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_int_range 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_string 
+[gw0] [ 78%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_string 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_bool 
+[gw1] [ 79%] PASSED tests/cli/test_generate_integration.py::test_extract_integration[DSC02111.ARW-5441230399755021634661702627294439837643765743048098986473439861345281873618919255001375917882451696456632001720700828097273286841568547436452202507760768-20] 
+tests/cli/test_generate_integration.py::test_extract_integration[IMG_6775.CR2-1983112000144019161378659574769935184153364571863522866163921903212591155076214460720178892638770579202958750617616524851798091481695319032837458803953969-20] 
+[gw0] [ 79%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_bool 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_float 
+[gw0] [ 80%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_float 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_float_range 
+[gw0] [ 80%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_next_float_range 
+tests/high_level/test_engine.py::TestPhotoRandEngine::test_generate_batch 
+[gw0] [ 81%] PASSED tests/high_level/test_engine.py::TestPhotoRandEngine::test_generate_batch 
+tests/high_level/test_seed.py::TestPhotoRandSeed::test_init_and_to_bytes 
+[gw0] [ 82%] PASSED tests/high_level/test_seed.py::TestPhotoRandSeed::test_init_and_to_bytes 
+tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_hex_string 
+[gw0] [ 82%] PASSED tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_hex_string 
+tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_int 
+[gw0] [ 83%] PASSED tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_int 
+tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_int_range 
+[gw0] [ 83%] PASSED tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_int_range 
+tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_bool 
+[gw0] [ 84%] PASSED tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_bool 
+tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_float 
+[gw0] [ 84%] PASSED tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_float 
+tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_float_range 
+[gw0] [ 85%] PASSED tests/high_level/test_seed.py::TestPhotoRandSeed::test_to_float_range 
+tests/high_level/test_vectors.py::test_reference_and_backend_match_published_rfc8439_block 
+[gw0] [ 85%] PASSED tests/high_level/test_vectors.py::test_reference_and_backend_match_published_rfc8439_block 
+tests/high_level/test_vectors.py::test_full_domain_derivation_matches_independent_chacha_reference 
+[gw0] [ 86%] PASSED tests/high_level/test_vectors.py::test_full_domain_derivation_matches_independent_chacha_reference 
+tests/high_level/test_vectors.py::test_backend_enforces_ietf_32bit_counter_boundary 
+[gw0] [ 87%] PASSED tests/high_level/test_vectors.py::test_backend_enforces_ietf_32bit_counter_boundary 
+tests/high_level/test_vectors.py::test_frozen_v2_camera_digest_stream_vector 
+[gw0] [ 87%] PASSED tests/high_level/test_vectors.py::test_frozen_v2_camera_digest_stream_vector 
+tests/low_level/test_ingest.py::test_ingest_real_image 
+[gw0] [ 88%] PASSED tests/low_level/test_ingest.py::test_ingest_real_image 
+tests/low_level/test_ingest.py::test_ingest_missing_file 
+[gw0] [ 88%] PASSED tests/low_level/test_ingest.py::test_ingest_missing_file 
+tests/low_level/test_ingest.py::test_ingest_directory 
+[gw0] [ 89%] PASSED tests/low_level/test_ingest.py::test_ingest_directory 
+tests/low_level/test_ingest.py::test_ingest_invalid_raw 
+[gw0] [ 89%] PASSED tests/low_level/test_ingest.py::test_ingest_invalid_raw 
+tests/low_level/test_generate.py::test_generate_true_random_number_basic 
+[gw0] [ 90%] PASSED tests/low_level/test_generate.py::test_generate_true_random_number_basic 
+tests/low_level/test_generate.py::test_generate_true_random_number_deterministic 
+[gw0] [ 91%] PASSED tests/low_level/test_generate.py::test_generate_true_random_number_deterministic 
+tests/low_level/test_generate.py::test_generate_true_random_number_custom_fns 
+[gw0] [ 91%] PASSED tests/low_level/test_generate.py::test_generate_true_random_number_custom_fns 
+tests/low_level/test_hash.py::test_hash_length 
+[gw0] [ 92%] PASSED tests/low_level/test_hash.py::test_hash_length 
+tests/low_level/test_hash.py::test_hash_deterministic 
+[gw0] [ 92%] PASSED tests/low_level/test_hash.py::test_hash_deterministic 
+tests/low_level/test_hash.py::test_hash_avalanche 
+[gw0] [ 93%] PASSED tests/low_level/test_hash.py::test_hash_avalanche 
+tests/low_level/test_sample.py::test_sample_entropy_grid_type 
+[gw0] [ 93%] PASSED tests/low_level/test_sample.py::test_sample_entropy_grid_type 
+tests/low_level/test_sample.py::test_sample_entropy_grid_length 
+[gw0] [ 94%] PASSED tests/low_level/test_sample.py::test_sample_entropy_grid_length 
+tests/low_level/test_sample.py::test_sample_entropy_grid_deterministic 
+[gw0] [ 94%] PASSED tests/low_level/test_sample.py::test_sample_entropy_grid_deterministic 
+tests/high_level/test_fork_integration.py::test_real_fork_refuses_inherited_held_deterministic_lock 
+[gw0] [ 95%] PASSED tests/high_level/test_fork_integration.py::test_real_fork_refuses_inherited_held_deterministic_lock 
+tests/high_level/test_fork_integration.py::test_secure_fork_calls_os_adapter_in_child 
+[gw0] [ 96%] PASSED tests/high_level/test_fork_integration.py::test_secure_fork_calls_os_adapter_in_child 
+tests/test_logger.py::test_quiet_invocation_does_not_inherit_previous_verbose_output 
+[gw0] [ 96%] PASSED tests/test_logger.py::test_quiet_invocation_does_not_inherit_previous_verbose_output 
+[gw1] [ 97%] PASSED tests/cli/test_generate_integration.py::test_extract_integration[IMG_6775.CR2-1983112000144019161378659574769935184153364571863522866163921903212591155076214460720178892638770579202958750617616524851798091481695319032837458803953969-20] 
+tests/cli/test_generate_integration.py::test_extract_integration[DSC03088.ARW-3295623491421879308436711099041673549102516067157422785057540737909732005548384056302810108111505029508815460346658820938042570895769000942097100592489198-16] 
+[gw1] [ 97%] PASSED tests/cli/test_generate_integration.py::test_extract_integration[DSC03088.ARW-3295623491421879308436711099041673549102516067157422785057540737909732005548384056302810108111505029508815460346658820938042570895769000942097100592489198-16] 
+tests/cli/test_generate_integration.py::test_extract_integration[DSC03089.ARW-406985617972906688707974285432327461848063680588482669067211356871213446809847124085706365799856761437958785114466726225109296019541509202268552018876523-16] 
+[gw1] [ 98%] PASSED tests/cli/test_generate_integration.py::test_extract_integration[DSC03089.ARW-406985617972906688707974285432327461848063680588482669067211356871213446809847124085706365799856761437958785114466726225109296019541509202268552018876523-16] 
+tests/cli/test_generate_integration.py::test_generate_integration 
+[gw1] [ 98%] PASSED tests/cli/test_generate_integration.py::test_generate_integration 
+tests/cli/test_generate_integration.py::test_generate_deterministic 
+[gw1] [ 99%] PASSED tests/cli/test_generate_integration.py::test_generate_deterministic 
+tests/cli/test_generate_integration.py::test_generate_nondeterministic 
+[gw1] [100%] PASSED tests/cli/test_generate_integration.py::test_generate_nondeterministic 
+
+=============================== warnings summary ===============================
+tests/high_level/test_fork_integration.py::test_real_fork_refuses_inherited_held_deterministic_lock
+  /home/daniel/Projects/Code/Python/photorand/tests/high_level/test_fork_integration.py:43: DeprecationWarning: This process (pid=165034) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid = os.fork()
+
+tests/high_level/test_fork_integration.py::test_secure_fork_calls_os_adapter_in_child
+  /home/daniel/Projects/Code/Python/photorand/tests/high_level/test_fork_integration.py:63: DeprecationWarning: This process (pid=165034) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                                   Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------
+src/photorand/__init__.py                  4      0   100%
+src/photorand/__main__.py                  3      3     0%   1-5
+src/photorand/_validation.py              39      5    87%   24, 33-34, 38, 49
+src/photorand/cli/_limits.py              58      4    93%   17, 26, 54, 71
+src/photorand/cli/_output.py              12      0   100%
+src/photorand/cli/extract.py              46     10    78%   16, 19, 21, 27-32, 48
+src/photorand/cli/generate.py             49      6    88%   22-27
+src/photorand/cli/main.py                 20      1    95%   27
+src/photorand/cli/parser.py               48      0   100%
+src/photorand/contracts.py                44      0   100%
+src/photorand/high_level/__init__.py       3      0   100%
+src/photorand/high_level/_values.py       88     12    86%   15, 54, 77, 107, 109, 112, 125, 129, 133, 188, 205, 207
+src/photorand/high_level/engine.py        46      3    93%   23, 26, 53
+src/photorand/high_level/seed.py          33      2    94%   85, 128
+src/photorand/logger.py                   10      0   100%
+src/photorand/low_level/__init__.py        6      0   100%
+src/photorand/low_level/assess.py         73      7    90%   21, 32, 55, 61, 69, 83, 97
+src/photorand/low_level/csprng.py         56      2    96%   57, 75
+src/photorand/low_level/generate.py       10      0   100%
+src/photorand/low_level/hash.py            7      0   100%
+src/photorand/low_level/ingest.py         17      0   100%
+src/photorand/low_level/sample.py         11      0   100%
+--------------------------------------------------------------------
+TOTAL                                    683     55    92%
+Coverage XML written to file .quality/coverage.xml
+======================= 178 passed, 2 warnings in 5.97s ========================

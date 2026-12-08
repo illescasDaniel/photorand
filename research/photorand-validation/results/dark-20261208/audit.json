@@ -1,0 +1,317 @@
+{
+  "download_records": 243,
+  "study_frames": 237,
+  "pilots_excluded": 6,
+  "unique_download_hashes": 243,
+  "unique_study_hashes": 237,
+  "unique_study_pools": 237,
+  "download_bytes": 11680119296,
+  "modules": {
+    "early_session": 16,
+    "essential_dark": 48,
+    "iso_extension": 64,
+    "exposure_dark": 69,
+    "temporal_24": 24,
+    "compressed_dark": 8,
+    "nr_on_10s": 8
+  },
+  "elapsed_host_seconds": 1994.9016180038452,
+  "all_targets_pc_only": true,
+  "all_source_api_matches": true,
+  "assessed_ingestion_cases": 27,
+  "assessed_refusals": [],
+  "reported_shutter_count_step_histogram": {
+    "1": 240,
+    "2": 2
+  },
+  "condition_modes": {
+    "early_session|800|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "essential_dark|800|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "essential_dark|100|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "essential_dark|3200|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "iso_extension|51200|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "iso_extension|6400|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "iso_extension|12800|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "iso_extension|25600|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|100|1/30": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|800|1": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|100|1/1000": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|100|1": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|100|10": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|800|1/30": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|800|1/1000": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "exposure_dark|800|10": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "temporal_24|800|1/60": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "compressed_dark|800|1/60": {
+      "SubIFD:SonyRawFileType": 2,
+      "Sony:RAWFileType": 0,
+      "SubIFD:BitsPerSample": 14,
+      "Sony:LongExposureNoiseReduction": 0,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    },
+    "nr_on_10s|800|10": {
+      "SubIFD:SonyRawFileType": 0,
+      "Sony:RAWFileType": 1,
+      "SubIFD:BitsPerSample": 12,
+      "Sony:LongExposureNoiseReduction": 65537,
+      "Sony:HighISONoiseReduction": 0,
+      "Sony:ReleaseMode": 0,
+      "Sony:ElectronicFrontCurtainShutter": 1
+    }
+  },
+  "issues": [],
+  "limitations": [
+    "Checks downloads and recorded control path, not an independent before/after inventory of all card files. No delete, format, movie or upload commands are used.",
+    "Camera EXIF clock was not changed; acquisition order uses host UTC.",
+    "Pilot_001.ARW precedes the append-only manifest and is separately recorded and excluded.",
+    "Physical-source entropy remains uncalibrated; uniqueness is not unpredictability."
+  ],
+  "acquisition_budget_and_restoration": {
+    "saved_photos_total": 244,
+    "study_frames": 237,
+    "pilots_excluded_total": 7,
+    "saved_photo_ceiling": 250,
+    "first_saved_reported_shutter_count": 5839,
+    "inferred_count_before_first_saved": 5838,
+    "last_saved_reported_shutter_count": 6084,
+    "reported_shutter_count_increase": 246,
+    "reported_shutter_count_ceiling": 6088,
+    "initial_pilot_hash_matches": true,
+    "allowlisted_initial_settings_restored": true,
+    "settings_restored_utc": "2026-12-08T12:02:18.049953+00:00",
+    "restored_settings": {
+      "capturetarget": "sdram",
+      "capturemode": "Continuous Shooting Mid",
+      "focusmode": "AF-A",
+      "f-number": "f/4.5",
+      "whitebalance": "Automatic",
+      "iso": "640",
+      "shutterspeed": "1/160",
+      "imagequality": "RAW",
+      "imagesize": "Large",
+      "dro": "Off",
+      "prioritymode": "Application"
+    },
+    "note": "Counter increase includes two failed setup requests without saved RAWs. It is the camera-reported shutter count, not an independently measured mechanical-cycle count. RAW Uncompressed and Long Exposure NR On were restored manually by the user before the final eight exposures and confirmed in their EXIF."
+  },
+  "mode_bit_planes": {
+    "temporal_24": {
+      "frames": 24,
+      "bits_per_sample_values": [
+        14
+      ],
+      "bit_one_fraction_ranges": [
+        [
+          0.48771929824561405,
+          0.512280701754386
+        ],
+        [
+          0.47752715121136174,
+          0.49991645781119465
+        ],
+        [
+          0.3346700083542189,
+          0.3857978279030911
+        ],
+        [
+          0.31996658312447784,
+          0.3799498746867168
+        ]
+      ],
+      "constant_zero_bit_planes_in_every_default_pool": []
+    },
+    "compressed_dark": {
+      "frames": 8,
+      "bits_per_sample_values": [
+        14
+      ],
+      "bit_one_fraction_ranges": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.47468671679198,
+          0.5081035923141186
+        ],
+        [
+          0.1873015873015873,
+          0.20133667502088554
+        ],
+        [
+          0.1286549707602339,
+          0.15338345864661654
+        ]
+      ],
+      "constant_zero_bit_planes_in_every_default_pool": [
+        0
+      ]
+    },
+    "nr_on_10s": {
+      "frames": 8,
+      "bits_per_sample_values": [
+        12
+      ],
+      "bit_one_fraction_ranges": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.48487886382623224,
+          0.5059314954051797
+        ],
+        [
+          0.38579782790309103,
+          0.4205513784461153
+        ]
+      ],
+      "constant_zero_bit_planes_in_every_default_pool": [
+        0,
+        1
+      ]
+    }
+  }
+}

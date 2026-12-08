@@ -1,0 +1,180 @@
+{
+  "module": "exposure_dark",
+  "iso": "800",
+  "shutterspeed": "10",
+  "frames": 8,
+  "shape": [
+    4024,
+    6048
+  ],
+  "percentiles": [
+    0,
+    1,
+    25,
+    50,
+    75,
+    99,
+    99.9,
+    100
+  ],
+  "mean_percentiles": [
+    0.0,
+    509.5,
+    511.25,
+    511.875,
+    512.625,
+    516.5,
+    522.875,
+    1026.5
+  ],
+  "variance_percentiles": [
+    0.0,
+    1.3571428571428368,
+    4.500000000000012,
+    6.785714285714284,
+    9.839285714285726,
+    23.14285714285708,
+    40.85714285714287,
+    263906.5535714286
+  ],
+  "observed_constant_pixels": 183,
+  "brightest_temporal_mean_positions": [
+    {
+      "row": 369,
+      "column": 297,
+      "temporal_mean_raw_code": 1026.5,
+      "temporal_variance_raw_codes2": 426.28571428571576
+    },
+    {
+      "row": 369,
+      "column": 299,
+      "temporal_mean_raw_code": 1026.2500000000002,
+      "temporal_variance_raw_codes2": 439.928571428575
+    },
+    {
+      "row": 1065,
+      "column": 3857,
+      "temporal_mean_raw_code": 1001.0,
+      "temporal_variance_raw_codes2": 179.71428571428496
+    },
+    {
+      "row": 1065,
+      "column": 3855,
+      "temporal_mean_raw_code": 1000.8750000000001,
+      "temporal_variance_raw_codes2": 172.12500000000128
+    },
+    {
+      "row": 663,
+      "column": 5705,
+      "temporal_mean_raw_code": 866.0000000000001,
+      "temporal_variance_raw_codes2": 351.42857142857264
+    },
+    {
+      "row": 663,
+      "column": 5703,
+      "temporal_mean_raw_code": 865.8750000000001,
+      "temporal_variance_raw_codes2": 351.2678571428588
+    },
+    {
+      "row": 3405,
+      "column": 5059,
+      "temporal_mean_raw_code": 822.2500000000001,
+      "temporal_variance_raw_codes2": 170.2142857142869
+    },
+    {
+      "row": 3405,
+      "column": 5057,
+      "temporal_mean_raw_code": 822.125,
+      "temporal_variance_raw_codes2": 168.69642857142858
+    },
+    {
+      "row": 861,
+      "column": 3873,
+      "temporal_mean_raw_code": 815.75,
+      "temporal_variance_raw_codes2": 302.2142857142853
+    },
+    {
+      "row": 861,
+      "column": 3875,
+      "temporal_mean_raw_code": 815.75,
+      "temporal_variance_raw_codes2": 302.2142857142853
+    },
+    {
+      "row": 1269,
+      "column": 3037,
+      "temporal_mean_raw_code": 774.75,
+      "temporal_variance_raw_codes2": 246.78571428571422
+    },
+    {
+      "row": 1269,
+      "column": 3035,
+      "temporal_mean_raw_code": 774.75,
+      "temporal_variance_raw_codes2": 246.78571428571422
+    },
+    {
+      "row": 129,
+      "column": 683,
+      "temporal_mean_raw_code": 774.2499999999999,
+      "temporal_variance_raw_codes2": 274.4999999999988
+    },
+    {
+      "row": 129,
+      "column": 685,
+      "temporal_mean_raw_code": 774.2499999999999,
+      "temporal_variance_raw_codes2": 274.4999999999988
+    },
+    {
+      "row": 3909,
+      "column": 935,
+      "temporal_mean_raw_code": 773.5,
+      "temporal_variance_raw_codes2": 186.85714285714192
+    },
+    {
+      "row": 3909,
+      "column": 937,
+      "temporal_mean_raw_code": 773.5,
+      "temporal_variance_raw_codes2": 186.85714285714192
+    },
+    {
+      "row": 183,
+      "column": 1731,
+      "temporal_mean_raw_code": 758.0,
+      "temporal_variance_raw_codes2": 49.71428571428578
+    },
+    {
+      "row": 183,
+      "column": 1729,
+      "temporal_mean_raw_code": 758.0,
+      "temporal_variance_raw_codes2": 49.71428571428578
+    },
+    {
+      "row": 2259,
+      "column": 1639,
+      "temporal_mean_raw_code": 756.625,
+      "temporal_variance_raw_codes2": 177.12499999999972
+    },
+    {
+      "row": 2259,
+      "column": 1637,
+      "temporal_mean_raw_code": 756.625,
+      "temporal_variance_raw_codes2": 177.12499999999972
+    }
+  ],
+  "phase_variance_medians": {
+    "00": 7.071428571428582,
+    "01": 6.982142857142852,
+    "10": 6.982142857142888,
+    "11": 5.999999999999984
+  },
+  "source_hashes": [
+    "b0b29f2e82ae7d9f6ff119c2c99eb23edaa56c06829aacc91996ca92f1185b74",
+    "0fa0a78160548bc14f56cc0d7c2273d3a18f6106f3aa4fcbc3f9aafa56d15769",
+    "925fbd3cf8c76f0fc83ff4144e5832b634d2663a2d454a7fd7064fa79633a0c9",
+    "9a76d30f6c18a9fa5c9fb39dfbe32dae37f3476cc013159c9a9fa349ff085aff",
+    "a920aca448bc02c21ceb22f885d7635f42b763c4ab113096d89d741219712e6e",
+    "8fa8cfdd0cb213a749fc7105304a89cca86cba7349f20ce7a7e57f6b28c200ab",
+    "9e7fd06ed3e420607891afa6aba2cb16fe51f39cd9d429dfa21e054b9861de6a",
+    "37f374b48e66785aad88c28ada5fc86f9d9d73561267a35774f9c4260492e8eb"
+  ],
+  "note": "Decoded RAW-code units, not calibrated electrons or direct ADC output. Persistent bright positions are candidates, not identified hardware defects. Pixels/timepoints are not assumed independent; sensor temperature unknown."
+}

@@ -10,7 +10,7 @@ logger = logging.getLogger("photorand")
 # Console handler (used by the CLI)
 _ch = logging.StreamHandler()
 _ch.setLevel(logging.WARNING)
-_ch.setFormatter(logging.Formatter('[%(levelname)s] %(message)s'))
+_ch.setFormatter(logging.Formatter("[%(levelname)s] %(message)s"))
 logger.addHandler(_ch)
 
 
@@ -22,6 +22,6 @@ def setup_logger(verbose: bool):
 		verbose (bool): When True, lowers the log level to INFO so that
 			progress messages are printed to the console.
 	"""
-	if verbose:
-		logger.setLevel(logging.INFO)
-		_ch.setLevel(logging.INFO)
+	level = logging.INFO if verbose else logging.WARNING
+	logger.setLevel(level)
+	_ch.setLevel(level)

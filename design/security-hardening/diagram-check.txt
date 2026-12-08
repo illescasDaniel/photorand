@@ -1,0 +1,7 @@
+Mermaid CLI 11.4.2; Mermaid 11.4.1; Chromium 131.0.6778.204.
+Method: direct cached mermaid-cli/src/cli.js invocation, Puppeteer executablePath set to the cached Chromium binary, args --no-sandbox.
+All files and caches are inside this repository. No existing browser session was used.
+PASS Main flow, DESIGN.md line 54: exit 0; SVG SHA256 c26ec6316c47bd38695140b1b571e234002ec67c8d68f4921c133f94d661366d
+PASS Components, DESIGN.md line 117: exit 0; SVG SHA256 98ce1cc9d678d1fd2a8ba758d02964ad1d1c9a9adc6c3200d70958a528e3b0c3
+PASS State and concurrency, DESIGN.md line 142: exit 0; SVG SHA256 ea7d6028e076052bafd304b9cfb7e36c8f8977c1c008e0081b0e537c07f79b3e
+Main flow was also rendered to PNG and visually inspected. Rendering validates syntax, not cryptographic security.

@@ -5,8 +5,9 @@ from ..logger import logger
 
 def hash_entropy_pool(entropy_pool: bytes) -> bytes:
 	"""
-	Takes a raw byte stream of physical entropy and compresses it
-	into 64 uniformly distributed bytes using SHA3-512.
+	Hash sampled bytes into a deterministic 64-byte SHA3-512 digest.
+
+	This does not establish uniformity or create entropy absent from the source.
 
 	Args:
 		entropy_pool (bytes): The raw entropy byte stream produced by the sampler.
@@ -19,5 +20,5 @@ def hash_entropy_pool(entropy_pool: bytes) -> bytes:
 	# Run the blender directly on the NumPy byte dump
 	secure_bytes = hashlib.sha3_512(entropy_pool).digest()
 
-	logger.info(f"[hash] Generated {len(secure_bytes)} bytes of secure entropy.")
+	logger.info(f"[hash] Generated a {len(secure_bytes)}-byte digest.")
 	return secure_bytes

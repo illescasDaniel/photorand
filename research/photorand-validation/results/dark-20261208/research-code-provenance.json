@@ -1,0 +1,20 @@
+{
+  "sha256": {
+    "scripts/analyze_dark.py": "57a183940f2c42f892002d82deeadf954f86a43e7f775be45c868d22bc979dd0",
+    "scripts/audit_dark.py": "7367627afbd6168cf3938c6aa4b2e30e532d337693bdc2a00dcd5e0b40e88ed5",
+    "scripts/capture_dark.py": "35393aa54ce1d1cbae38b397cb413ebe38c1b48ad399650c21d078ff54dab2e7",
+    "scripts/finish_dark.py": "158534bc980cbc3097f604ebc96eadb247ad1cd3d2aca9c1930fe783112bb655",
+    "scripts/analyze.py": "1f2e558dbc2c5fa0360a2191d1e30eceb656e22c4ca7f1213de6672a5646ee0e",
+    "config/experiment.json": "2df6ff79bd1c7db1de7b7ca93d06dfbe6992c29d8b5cea74b42442a114d39307",
+    "requirements.txt": "cfff0aedf7f1bb5bfce583f275bd3b8b7b0fbffa12df05e4c8ea51c328ff10de",
+    "requirements-camera.txt": "39fc066267d37c829941429c64d7d86c25d4fd59355ce63448fd4e4712ab5011",
+    "tests/test_metrics.py": "891b79176ba119466cd028f9d62504a56325dcb8fdb69dfa79fac213ab4782ae",
+    "tests/test_dark_analysis.py": "3a3de2a871bbd7d3a9ae2d4eaffc07dd0c4b052af0ac2092197cc994c3904f50",
+    "tests/test_camera_preservation.py": "5f6a51fc8825b44921cfff8141e6b11505cb084ab83097a98e13f1cb325d6874"
+  },
+  "tests": [
+    "tests/test_metrics.py",
+    "tests/test_dark_analysis.py",
+    "tests/test_camera_preservation.py"
+  ]
+}

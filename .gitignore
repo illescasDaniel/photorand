@@ -216,3 +216,8 @@ __marimo__/
 .streamlit/secrets.toml
 
 .vscode/settings.json
+
+# Local quality tools, logs, build artifacts and incremental test state.
+.quality/
+.quality-gate.lock
+.testmondata*

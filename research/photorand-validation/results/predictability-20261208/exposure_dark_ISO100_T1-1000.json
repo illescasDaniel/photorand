@@ -1,0 +1,1392 @@
+{
+  "module": "exposure_dark",
+  "iso": "100",
+  "shutterspeed": "1/1000",
+  "run": {
+    "script_sha256": "30a3ac625f5cccf0c4f5580ce656267a0e38cd57c22268b20f87c700be2cbda6",
+    "protocol_sha256": "ff41abc2e0435269ad5e24b768ca504ac2c1bae2de1d58c504e83903957a375a",
+    "manifest_sha256": "03ebb0c1388c488ce1c0b406e068043c69d04babc09be337d2e0ff1706286f92",
+    "python": "3.15.1",
+    "numpy": "2.5.5",
+    "source_audit_sha256": "69f86a20366d95e00d4ded765e6a61259da4849d62227e9aa9645d87c0b3e5b7"
+  },
+  "sources": [
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0001",
+      "raw_sha256": "0da8ee9a15053b0c034faf6d98a9d8c47afd06ca7035a10e87458ac28a4b3435",
+      "grid_cache_sha256": "5c7cb6802194e40e5e6da86639a408bd7fa28686061d00983b5c788d432cdcc1",
+      "production_pool_sha256": "4b3d7b75eba8d4cc680a28d186b8a5b2a29c38cb06650ce8332c6ce7bf6f7c45"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0002",
+      "raw_sha256": "1199e3e9e9d99822e97a66ca52a318bd5a59e67c738b835286f1b3c0dbfe3819",
+      "grid_cache_sha256": "bfdf401b5df93cc98f06f475484090b472fb366fb5f4690e9fb866cda5df02b0",
+      "production_pool_sha256": "9cac8b62e11ab9f60b1532e4749e78d5d816419ba63efdaca2640d8ee8da0fad"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0003",
+      "raw_sha256": "e8da194afaed546d63edecd966bd50ea9b5d23dc73b82b2439ff3c3b79a0b84e",
+      "grid_cache_sha256": "cf06e261736499727d3dfcddc188f294ecb99cc1e4d27497aea81b900e0359f8",
+      "production_pool_sha256": "2b92d71c9697e95cb70911c1dc8287e8059d72e9e46e7abb88513ffcda156106"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0004",
+      "raw_sha256": "cab3044fea552d729246a829cee6652559afd02001a3f3c019ec0e93fa63eb05",
+      "grid_cache_sha256": "b49782f9123be574dcc30afbbccdcb6338371dbec22d1685cfc25b057a2c3dee",
+      "production_pool_sha256": "bbc28b363e50d4ce5f76c41f844eef83caa0b1f80fc5d85bb3867c9836ff5879"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0005",
+      "raw_sha256": "105a1f255b36f19632976de20aed2c74805b36a87dd3c6f7895889f80abe73e1",
+      "grid_cache_sha256": "2f4e76be4e136b6948310d661ca2a093285935ae47a569128f2bb7d903c33e71",
+      "production_pool_sha256": "1cff7f91f3e622243b407825d3300c88639ceb1f98ec888960ecb967489d57c3"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0006",
+      "raw_sha256": "a10fd9cc381d4178572a9a88c3cf6614c2659053ba06e233ee6431bfc5d1e33d",
+      "grid_cache_sha256": "9fd608529e5ffb67d5c686ca89987ff3a1f8b673e8e78deea4849ca0c4b31702",
+      "production_pool_sha256": "25353535537e44dded5d23641a148d99ed90ea32898c57ea9943622ed9ad4d69"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0007",
+      "raw_sha256": "f95c1b1456f92e8f0289c39db3f4c299c236f187bdc166925194dc8dbec8ed48",
+      "grid_cache_sha256": "feec1599860e04b9da705bf5ef7862594764674a4027d7d14fcc7cdc7a22c382",
+      "production_pool_sha256": "bc890071e3af6bd15ccee0da07848c3c492f591613c8bbd088d06a3eafe77daa"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0008",
+      "raw_sha256": "3f6ac791cc28c7f438f3a8ec9e265cc29f1a40139141fe96555e7f1ca44bae97",
+      "grid_cache_sha256": "84441fb32a3b683207c1c84f583b6076eee55055f83cb4d7bee42254414c53ab",
+      "production_pool_sha256": "d3fa1d42eb56a0bd5d6ee630d1f68cf0b5bb8e2bde18c4c3bf98bb01faf7c84a"
+    }
+  ],
+  "frames": 8,
+  "positions_per_frame": 5985,
+  "train_frames": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "validation_frames": [
+    4,
+    5
+  ],
+  "test_frames": [
+    6,
+    7
+  ],
+  "context_fit_frames": [
+    2,
+    3
+  ],
+  "feature_names": [
+    "pixel_mean",
+    "pixel_std",
+    "training_row_mean",
+    "training_column_mean",
+    "row",
+    "column",
+    "previous_raw",
+    "previous2_raw",
+    "left_raw",
+    "above_raw",
+    "row_prefix_mean",
+    "previous_row_mean",
+    "previous_bit0",
+    "previous_bit1",
+    "previous_bit2",
+    "previous_bit3",
+    "left_bit0",
+    "left_bit1",
+    "left_bit2",
+    "left_bit3",
+    "above_bit0",
+    "above_bit1",
+    "above_bit2",
+    "above_bit3",
+    "has_left",
+    "has_above"
+  ],
+  "targets": {
+    "bit0": {
+      "classes": 2,
+      "uniform_guess_accuracy": 0.5,
+      "validation_selected_model": "global",
+      "models": {
+        "global": {
+          "validation": {
+            "accuracy": 0.5220551378446115,
+            "log_loss_bits": 0.9985974608096274,
+            "brier": 0.4990281475986405,
+            "per_frame_accuracy": [
+              0.5331662489557226,
+              0.5109440267335004
+            ],
+            "per_frame_log_loss_bits": [
+              0.997136809398852,
+              1.0000581122204029
+            ]
+          },
+          "test": {
+            "accuracy": 0.5241436925647452,
+            "log_loss_bits": 0.9983229022737672,
+            "brier": 0.4988379696908718,
+            "per_frame_accuracy": [
+              0.5229741019214703,
+              0.5253132832080201
+            ],
+            "per_frame_log_loss_bits": [
+              0.998476655053849,
+              0.9981691494936856
+            ]
+          }
+        },
+        "pixel": {
+          "validation": {
+            "accuracy": 0.5128654970760234,
+            "log_loss_bits": 1.0457429071228577,
+            "brier": 0.5288093340184788,
+            "per_frame_accuracy": [
+              0.5176274018379281,
+              0.5081035923141186
+            ],
+            "per_frame_log_loss_bits": [
+              1.0473499034879157,
+              1.0441359107577999
+            ]
+          },
+          "test": {
+            "accuracy": 0.520969089390142,
+            "log_loss_bits": 1.0414297039889504,
+            "brier": 0.5260408950228234,
+            "per_frame_accuracy": [
+              0.5251461988304094,
+              0.5167919799498747
+            ],
+            "per_frame_log_loss_bits": [
+              1.0339739483952333,
+              1.0488854595826673
+            ]
+          }
+        },
+        "previous_nibble": {
+          "validation": {
+            "accuracy": 0.5223057644110276,
+            "log_loss_bits": 0.9988889342119437,
+            "brier": 0.4992294168919422,
+            "per_frame_accuracy": [
+              0.5333333333333333,
+              0.5112781954887218
+            ],
+            "per_frame_log_loss_bits": [
+              0.9966373157414314,
+              1.001140552682456
+            ]
+          },
+          "test": {
+            "accuracy": 0.5243943191311612,
+            "log_loss_bits": 0.9988982207054694,
+            "brier": 0.4992338855611584,
+            "per_frame_accuracy": [
+              0.5233082706766917,
+              0.5254803675856308
+            ],
+            "per_frame_log_loss_bits": [
+              0.9989447701993707,
+              0.9988516712115679
+            ]
+          }
+        },
+        "previous_two_nibbles": {
+          "validation": {
+            "accuracy": 0.5187134502923977,
+            "log_loss_bits": 0.9996749079345575,
+            "brier": 0.49977028466647266,
+            "per_frame_accuracy": [
+              0.5298245614035088,
+              0.5076023391812865
+            ],
+            "per_frame_log_loss_bits": [
+              0.9971756363853485,
+              1.0021741794837666
+            ]
+          },
+          "test": {
+            "accuracy": 0.5211361737677527,
+            "log_loss_bits": 0.9990245244861438,
+            "brier": 0.4993185456960909,
+            "per_frame_accuracy": [
+              0.5224728487886383,
+              0.5197994987468672
+            ],
+            "per_frame_log_loss_bits": [
+              0.9990111552531762,
+              0.9990378937191112
+            ]
+          }
+        },
+        "left_above_nibbles": {
+          "validation": {
+            "accuracy": 0.5175438596491229,
+            "log_loss_bits": 0.9994164405077085,
+            "brier": 0.49959133143879564,
+            "per_frame_accuracy": [
+              0.5273182957393484,
+              0.5077694235588972
+            ],
+            "per_frame_log_loss_bits": [
+              0.9973844299602783,
+              1.0014484510551387
+            ]
+          },
+          "test": {
+            "accuracy": 0.5202172096908939,
+            "log_loss_bits": 1.0000831101691414,
+            "brier": 0.500051572604825,
+            "per_frame_accuracy": [
+              0.5233082706766917,
+              0.5171261487050961
+            ],
+            "per_frame_log_loss_bits": [
+              1.0005798898213618,
+              0.999586330516921
+            ]
+          }
+        },
+        "tree_depth3": {
+          "validation": {
+            "accuracy": 0.5108604845446951,
+            "log_loss_bits": 1.0627299644886,
+            "brier": 0.5389685100403087,
+            "per_frame_accuracy": [
+              0.5177944862155388,
+              0.5039264828738513
+            ],
+            "per_frame_log_loss_bits": [
+              1.0605876742595894,
+              1.0648722547176102
+            ]
+          },
+          "test": {
+            "accuracy": 0.5234753550543024,
+            "log_loss_bits": 1.05769604883179,
+            "brier": 0.5355589514641789,
+            "per_frame_accuracy": [
+              0.5229741019214703,
+              0.5239766081871345
+            ],
+            "per_frame_log_loss_bits": [
+              1.05551132070832,
+              1.0598807769552598
+            ]
+          }
+        },
+        "tree_depth6": {
+          "validation": {
+            "accuracy": 0.4878028404344194,
+            "log_loss_bits": 1.3222380134330989,
+            "brier": 0.6141638694362977,
+            "per_frame_accuracy": [
+              0.4910609857978279,
+              0.48454469507101083
+            ],
+            "per_frame_log_loss_bits": [
+              1.2904907728318884,
+              1.3539852540343094
+            ]
+          },
+          "test": {
+            "accuracy": 0.5025898078529657,
+            "log_loss_bits": 1.329642673406565,
+            "brier": 0.6152315569466339,
+            "per_frame_accuracy": [
+              0.5104427736006684,
+              0.49473684210526314
+            ],
+            "per_frame_log_loss_bits": [
+              1.3282108237067276,
+              1.3310745231064023
+            ]
+          }
+        }
+      },
+      "selected_minus_global_test_accuracy": 0.0,
+      "selected_minus_global_test_log_loss_bits": 0.0,
+      "paired_per_frame_accuracy_gain": [
+        0.0,
+        0.0
+      ],
+      "paired_per_frame_log_loss_change_bits": [
+        0.0,
+        0.0
+      ]
+    },
+    "bit1": {
+      "classes": 2,
+      "uniform_guess_accuracy": 0.5,
+      "validation_selected_model": "previous_nibble",
+      "models": {
+        "global": {
+          "validation": {
+            "accuracy": 0.6512113617376776,
+            "log_loss_bits": 0.9343036856871805,
+            "brier": 0.4550871403427096,
+            "per_frame_accuracy": [
+              0.6466165413533834,
+              0.6558061821219716
+            ],
+            "per_frame_log_loss_bits": [
+              0.939040853928674,
+              0.929566517445687
+            ]
+          },
+          "test": {
+            "accuracy": 0.6608187134502924,
+            "log_loss_bits": 0.924398697545876,
+            "brier": 0.44849951719771625,
+            "per_frame_accuracy": [
+              0.6624895572263994,
+              0.6591478696741855
+            ],
+            "per_frame_log_loss_bits": [
+              0.9226760909126055,
+              0.9261213041791463
+            ]
+          }
+        },
+        "pixel": {
+          "validation": {
+            "accuracy": 0.6131161236424394,
+            "log_loss_bits": 0.9900524597927711,
+            "brier": 0.48576292806432475,
+            "per_frame_accuracy": [
+              0.6110275689223058,
+              0.6152046783625731
+            ],
+            "per_frame_log_loss_bits": [
+              0.9930566935453434,
+              0.9870482260401988
+            ]
+          },
+          "test": {
+            "accuracy": 0.631077694235589,
+            "log_loss_bits": 0.9685120025885957,
+            "brier": 0.4728617647792132,
+            "per_frame_accuracy": [
+              0.6322472848788638,
+              0.6299081035923141
+            ],
+            "per_frame_log_loss_bits": [
+              0.9675309701674119,
+              0.9694930350097797
+            ]
+          }
+        },
+        "previous_nibble": {
+          "validation": {
+            "accuracy": 0.6512113617376776,
+            "log_loss_bits": 0.9338430252245364,
+            "brier": 0.4548096711489068,
+            "per_frame_accuracy": [
+              0.6466165413533834,
+              0.6558061821219716
+            ],
+            "per_frame_log_loss_bits": [
+              0.9383731926170309,
+              0.9293128578320419
+            ]
+          },
+          "test": {
+            "accuracy": 0.6608187134502924,
+            "log_loss_bits": 0.9245207498357269,
+            "brier": 0.4485820633967812,
+            "per_frame_accuracy": [
+              0.6624895572263994,
+              0.6591478696741855
+            ],
+            "per_frame_log_loss_bits": [
+              0.9229808854347331,
+              0.9260606142367205
+            ]
+          }
+        },
+        "previous_two_nibbles": {
+          "validation": {
+            "accuracy": 0.6512113617376776,
+            "log_loss_bits": 0.9346098139372288,
+            "brier": 0.45526007274649527,
+            "per_frame_accuracy": [
+              0.6466165413533834,
+              0.6558061821219716
+            ],
+            "per_frame_log_loss_bits": [
+              0.9386422304586625,
+              0.930577397415795
+            ]
+          },
+          "test": {
+            "accuracy": 0.6608187134502924,
+            "log_loss_bits": 0.9258720908509963,
+            "brier": 0.44940283592668817,
+            "per_frame_accuracy": [
+              0.6624895572263994,
+              0.6591478696741855
+            ],
+            "per_frame_log_loss_bits": [
+              0.9241893084454353,
+              0.9275548732565575
+            ]
+          }
+        },
+        "left_above_nibbles": {
+          "validation": {
+            "accuracy": 0.6512113617376776,
+            "log_loss_bits": 0.9344279537393606,
+            "brier": 0.4551342180486325,
+            "per_frame_accuracy": [
+              0.6466165413533834,
+              0.6558061821219716
+            ],
+            "per_frame_log_loss_bits": [
+              0.9401150325316369,
+              0.9287408749470842
+            ]
+          },
+          "test": {
+            "accuracy": 0.6608187134502924,
+            "log_loss_bits": 0.9269964900916079,
+            "brier": 0.4501241034799367,
+            "per_frame_accuracy": [
+              0.6624895572263994,
+              0.6591478696741855
+            ],
+            "per_frame_log_loss_bits": [
+              0.9256970476968182,
+              0.9282959324863975
+            ]
+          }
+        },
+        "tree_depth3": {
+          "validation": {
+            "accuracy": 0.5550543024227235,
+            "log_loss_bits": 1.2169187509769477,
+            "brier": 0.5428458132386225,
+            "per_frame_accuracy": [
+              0.5560568086883876,
+              0.5540517961570594
+            ],
+            "per_frame_log_loss_bits": [
+              1.2198648111258745,
+              1.2139726908280206
+            ]
+          },
+          "test": {
+            "accuracy": 0.5510442773600668,
+            "log_loss_bits": 1.1794645315338852,
+            "brier": 0.5311768717273748,
+            "per_frame_accuracy": [
+              0.5500417710944027,
+              0.552046783625731
+            ],
+            "per_frame_log_loss_bits": [
+              1.177405665754026,
+              1.1815233973137447
+            ]
+          }
+        },
+        "tree_depth6": {
+          "validation": {
+            "accuracy": 0.5345864661654135,
+            "log_loss_bits": 1.570708123504991,
+            "brier": 0.5856500765138961,
+            "per_frame_accuracy": [
+              0.5375104427736007,
+              0.5316624895572264
+            ],
+            "per_frame_log_loss_bits": [
+              1.5581970492339465,
+              1.5832191977760353
+            ]
+          },
+          "test": {
+            "accuracy": 0.5333333333333333,
+            "log_loss_bits": 1.538778488189336,
+            "brier": 0.585909267237852,
+            "per_frame_accuracy": [
+              0.5338345864661654,
+              0.5328320802005012
+            ],
+            "per_frame_log_loss_bits": [
+              1.5363843628428366,
+              1.5411726135358352
+            ]
+          }
+        }
+      },
+      "selected_minus_global_test_accuracy": 0.0,
+      "selected_minus_global_test_log_loss_bits": 0.00012205228985084915,
+      "paired_per_frame_accuracy_gain": [
+        0.0,
+        0.0
+      ],
+      "paired_per_frame_log_loss_change_bits": [
+        0.00030479452212761604,
+        -6.068994242580672e-05
+      ]
+    },
+    "bit2": {
+      "classes": 2,
+      "uniform_guess_accuracy": 0.5,
+      "validation_selected_model": "previous_nibble",
+      "models": {
+        "global": {
+          "validation": {
+            "accuracy": 0.7279030910609858,
+            "log_loss_bits": 0.8470296096545922,
+            "brier": 0.39747369218538936,
+            "per_frame_accuracy": [
+              0.722639933166249,
+              0.7331662489557227
+            ],
+            "per_frame_log_loss_bits": [
+              0.8555309358162342,
+              0.8385282834929499
+            ]
+          },
+          "test": {
+            "accuracy": 0.7306599832915622,
+            "log_loss_bits": 0.8425765340461128,
+            "brier": 0.39467361735648937,
+            "per_frame_accuracy": [
+              0.7380116959064328,
+              0.7233082706766917
+            ],
+            "per_frame_log_loss_bits": [
+              0.8307016657568347,
+              0.8544514023353907
+            ]
+          }
+        },
+        "pixel": {
+          "validation": {
+            "accuracy": 0.7255639097744361,
+            "log_loss_bits": 0.8987400453893601,
+            "brier": 0.42111297572295836,
+            "per_frame_accuracy": [
+              0.7203007518796992,
+              0.7308270676691729
+            ],
+            "per_frame_log_loss_bits": [
+              0.9053403780086178,
+              0.8921397127701024
+            ]
+          },
+          "test": {
+            "accuracy": 0.7288220551378446,
+            "log_loss_bits": 0.8828194696369738,
+            "brier": 0.41294602101527517,
+            "per_frame_accuracy": [
+              0.7360066833751044,
+              0.7216374269005847
+            ],
+            "per_frame_log_loss_bits": [
+              0.8713582329297471,
+              0.8942807063442003
+            ]
+          }
+        },
+        "previous_nibble": {
+          "validation": {
+            "accuracy": 0.7279030910609858,
+            "log_loss_bits": 0.8458972045235439,
+            "brier": 0.39689791727910045,
+            "per_frame_accuracy": [
+              0.722639933166249,
+              0.7331662489557227
+            ],
+            "per_frame_log_loss_bits": [
+              0.8541668036072637,
+              0.8376276054398242
+            ]
+          },
+          "test": {
+            "accuracy": 0.7306599832915622,
+            "log_loss_bits": 0.8415839247640651,
+            "brier": 0.3941573599642286,
+            "per_frame_accuracy": [
+              0.7380116959064328,
+              0.7233082706766917
+            ],
+            "per_frame_log_loss_bits": [
+              0.8303974483630523,
+              0.852770401165078
+            ]
+          }
+        },
+        "previous_two_nibbles": {
+          "validation": {
+            "accuracy": 0.7279030910609858,
+            "log_loss_bits": 0.8461614872154677,
+            "brier": 0.3970014404706216,
+            "per_frame_accuracy": [
+              0.722639933166249,
+              0.7331662489557227
+            ],
+            "per_frame_log_loss_bits": [
+              0.854106664729319,
+              0.8382163097016163
+            ]
+          },
+          "test": {
+            "accuracy": 0.7306599832915622,
+            "log_loss_bits": 0.8419074946509131,
+            "brier": 0.39431640633645604,
+            "per_frame_accuracy": [
+              0.7380116959064328,
+              0.7233082706766917
+            ],
+            "per_frame_log_loss_bits": [
+              0.8302805438540402,
+              0.853534445447786
+            ]
+          }
+        },
+        "left_above_nibbles": {
+          "validation": {
+            "accuracy": 0.7279030910609858,
+            "log_loss_bits": 0.8462216837116173,
+            "brier": 0.3970097558946701,
+            "per_frame_accuracy": [
+              0.722639933166249,
+              0.7331662489557227
+            ],
+            "per_frame_log_loss_bits": [
+              0.854573107390869,
+              0.837870260032366
+            ]
+          },
+          "test": {
+            "accuracy": 0.7306599832915622,
+            "log_loss_bits": 0.8434141484388352,
+            "brier": 0.3950996610628363,
+            "per_frame_accuracy": [
+              0.7380116959064328,
+              0.7233082706766917
+            ],
+            "per_frame_log_loss_bits": [
+              0.831639145228,
+              0.8551891516496702
+            ]
+          }
+        },
+        "tree_depth3": {
+          "validation": {
+            "accuracy": 0.689640768588137,
+            "log_loss_bits": 1.304243961938713,
+            "brier": 0.47529133297519627,
+            "per_frame_accuracy": [
+              0.6887218045112782,
+              0.6905597326649958
+            ],
+            "per_frame_log_loss_bits": [
+              1.2926865880310758,
+              1.31580133584635
+            ]
+          },
+          "test": {
+            "accuracy": 0.6593984962406015,
+            "log_loss_bits": 1.2921271915827486,
+            "brier": 0.48946190776512666,
+            "per_frame_accuracy": [
+              0.6639933166248956,
+              0.6548036758563074
+            ],
+            "per_frame_log_loss_bits": [
+              1.26864678168172,
+              1.315607601483777
+            ]
+          }
+        },
+        "tree_depth6": {
+          "validation": {
+            "accuracy": 0.6179615705931495,
+            "log_loss_bits": 1.5591328210109368,
+            "brier": 0.5265637416280924,
+            "per_frame_accuracy": [
+              0.6377610693400168,
+              0.5981620718462823
+            ],
+            "per_frame_log_loss_bits": [
+              1.542846462221638,
+              1.5754191798002357
+            ]
+          },
+          "test": {
+            "accuracy": 0.591060985797828,
+            "log_loss_bits": 1.5541489277607576,
+            "brier": 0.5505705861953414,
+            "per_frame_accuracy": [
+              0.5893065998329157,
+              0.5928153717627401
+            ],
+            "per_frame_log_loss_bits": [
+              1.5436959611906638,
+              1.564601894330852
+            ]
+          }
+        }
+      },
+      "selected_minus_global_test_accuracy": 0.0,
+      "selected_minus_global_test_log_loss_bits": -0.0009926092820476962,
+      "paired_per_frame_accuracy_gain": [
+        0.0,
+        0.0
+      ],
+      "paired_per_frame_log_loss_change_bits": [
+        -0.0003042173937823911,
+        -0.0016810011703127792
+      ]
+    },
+    "bit3": {
+      "classes": 2,
+      "uniform_guess_accuracy": 0.5,
+      "validation_selected_model": "previous_nibble",
+      "models": {
+        "global": {
+          "validation": {
+            "accuracy": 0.7293233082706767,
+            "log_loss_bits": 0.8449565622901237,
+            "brier": 0.3961447124190027,
+            "per_frame_accuracy": [
+              0.7233082706766917,
+              0.7353383458646616
+            ],
+            "per_frame_log_loss_bits": [
+              0.8547251959846769,
+              0.835187928595571
+            ]
+          },
+          "test": {
+            "accuracy": 0.7316624895572263,
+            "log_loss_bits": 0.8411576491866867,
+            "brier": 0.3937583390953031,
+            "per_frame_accuracy": [
+              0.739515455304929,
+              0.7238095238095238
+            ],
+            "per_frame_log_loss_bits": [
+              0.828404155196576,
+              0.8539111431767974
+            ]
+          }
+        },
+        "pixel": {
+          "validation": {
+            "accuracy": 0.726984126984127,
+            "log_loss_bits": 0.8966809761378872,
+            "brier": 0.4196546780114238,
+            "per_frame_accuracy": [
+              0.720969089390142,
+              0.732999164578112
+            ],
+            "per_frame_log_loss_bits": [
+              0.9039899556550871,
+              0.8893719966206872
+            ]
+          },
+          "test": {
+            "accuracy": 0.7298245614035088,
+            "log_loss_bits": 0.8809262905838429,
+            "brier": 0.4116528029619383,
+            "per_frame_accuracy": [
+              0.7375104427736007,
+              0.7221386800334169
+            ],
+            "per_frame_log_loss_bits": [
+              0.8680346971151089,
+              0.8938178840525769
+            ]
+          }
+        },
+        "previous_nibble": {
+          "validation": {
+            "accuracy": 0.7293233082706767,
+            "log_loss_bits": 0.8437916586630648,
+            "brier": 0.39554822264150225,
+            "per_frame_accuracy": [
+              0.7233082706766917,
+              0.7353383458646616
+            ],
+            "per_frame_log_loss_bits": [
+              0.8532695966875019,
+              0.834313720638628
+            ]
+          },
+          "test": {
+            "accuracy": 0.7316624895572263,
+            "log_loss_bits": 0.8400722272456144,
+            "brier": 0.39319467189548124,
+            "per_frame_accuracy": [
+              0.739515455304929,
+              0.7238095238095238
+            ],
+            "per_frame_log_loss_bits": [
+              0.8280824199922038,
+              0.8520620344990248
+            ]
+          }
+        },
+        "previous_two_nibbles": {
+          "validation": {
+            "accuracy": 0.7293233082706767,
+            "log_loss_bits": 0.8440205865140541,
+            "brier": 0.3956390769878036,
+            "per_frame_accuracy": [
+              0.7233082706766917,
+              0.7353383458646616
+            ],
+            "per_frame_log_loss_bits": [
+              0.8531738358929646,
+              0.8348673371351438
+            ]
+          },
+          "test": {
+            "accuracy": 0.7316624895572263,
+            "log_loss_bits": 0.8403115980326613,
+            "brier": 0.3933100845056595,
+            "per_frame_accuracy": [
+              0.739515455304929,
+              0.7238095238095238
+            ],
+            "per_frame_log_loss_bits": [
+              0.8279447908521752,
+              0.8526784052131472
+            ]
+          }
+        },
+        "left_above_nibbles": {
+          "validation": {
+            "accuracy": 0.7293233082706767,
+            "log_loss_bits": 0.8442127587821847,
+            "brier": 0.3957180130363345,
+            "per_frame_accuracy": [
+              0.7233082706766917,
+              0.7353383458646616
+            ],
+            "per_frame_log_loss_bits": [
+              0.8539640931311651,
+              0.8344614244332043
+            ]
+          },
+          "test": {
+            "accuracy": 0.7316624895572263,
+            "log_loss_bits": 0.8421389489204695,
+            "brier": 0.3942614092791892,
+            "per_frame_accuracy": [
+              0.739515455304929,
+              0.7238095238095238
+            ],
+            "per_frame_log_loss_bits": [
+              0.8297258433331386,
+              0.8545520545078007
+            ]
+          }
+        },
+        "tree_depth3": {
+          "validation": {
+            "accuracy": 0.6912280701754386,
+            "log_loss_bits": 1.305427146643527,
+            "brier": 0.47534282785131027,
+            "per_frame_accuracy": [
+              0.6900584795321637,
+              0.6923976608187135
+            ],
+            "per_frame_log_loss_bits": [
+              1.295595377461141,
+              1.3152589158259131
+            ]
+          },
+          "test": {
+            "accuracy": 0.6604010025062657,
+            "log_loss_bits": 1.2949476842868544,
+            "brier": 0.4903978969131115,
+            "per_frame_accuracy": [
+              0.6644945697577277,
+              0.6563074352548037
+            ],
+            "per_frame_log_loss_bits": [
+              1.2691979677275862,
+              1.3206974008461223
+            ]
+          }
+        },
+        "tree_depth6": {
+          "validation": {
+            "accuracy": 0.6188805346700084,
+            "log_loss_bits": 1.5585436363626974,
+            "brier": 0.5262941828757368,
+            "per_frame_accuracy": [
+              0.6384294068504595,
+              0.5993316624895573
+            ],
+            "per_frame_log_loss_bits": [
+              1.5423790908798587,
+              1.5747081818455368
+            ]
+          },
+          "test": {
+            "accuracy": 0.5913951545530493,
+            "log_loss_bits": 1.5571206488162035,
+            "brier": 0.5519480878673961,
+            "per_frame_accuracy": [
+              0.589139515455305,
+              0.5936507936507937
+            ],
+            "per_frame_log_loss_bits": [
+              1.542338391440103,
+              1.571902906192304
+            ]
+          }
+        }
+      },
+      "selected_minus_global_test_accuracy": 0.0,
+      "selected_minus_global_test_log_loss_bits": -0.0010854219410723065,
+      "paired_per_frame_accuracy_gain": [
+        0.0,
+        0.0
+      ],
+      "paired_per_frame_log_loss_change_bits": [
+        -0.0003217352043721755,
+        -0.0018491086777725485
+      ]
+    },
+    "low2": {
+      "classes": 4,
+      "uniform_guess_accuracy": 0.25,
+      "validation_selected_model": "previous_nibble",
+      "models": {
+        "global": {
+          "validation": {
+            "accuracy": 0.37092731829573933,
+            "log_loss_bits": 1.8876774652723758,
+            "brier": 0.7147981992143965,
+            "per_frame_accuracy": [
+              0.3617376775271512,
+              0.38011695906432746
+            ],
+            "per_frame_log_loss_bits": [
+              1.890431516435,
+              1.884923414109751
+            ]
+          },
+          "test": {
+            "accuracy": 0.3732664995822891,
+            "log_loss_bits": 1.8780768998585466,
+            "brier": 0.7119302616819848,
+            "per_frame_accuracy": [
+              0.3694235588972431,
+              0.377109440267335
+            ],
+            "per_frame_log_loss_bits": [
+              1.8837352588832865,
+              1.8724185408338065
+            ]
+          }
+        },
+        "pixel": {
+          "validation": {
+            "accuracy": 0.32606516290726817,
+            "log_loss_bits": 2.0268236544267197,
+            "brier": 0.7603043219042627,
+            "per_frame_accuracy": [
+              0.3196324143692565,
+              0.33249791144527985
+            ],
+            "per_frame_log_loss_bits": [
+              2.0295791031309296,
+              2.0240682057225103
+            ]
+          },
+          "test": {
+            "accuracy": 0.32898913951545533,
+            "log_loss_bits": 1.9992744853675088,
+            "brier": 0.7518319237312063,
+            "per_frame_accuracy": [
+              0.331328320802005,
+              0.3266499582289056
+            ],
+            "per_frame_log_loss_bits": [
+              1.9993807192041928,
+              1.9991682515308247
+            ]
+          }
+        },
+        "previous_nibble": {
+          "validation": {
+            "accuracy": 0.37092731829573933,
+            "log_loss_bits": 1.8874919475910716,
+            "brier": 0.7147643217055352,
+            "per_frame_accuracy": [
+              0.36290726817042607,
+              0.37894736842105264
+            ],
+            "per_frame_log_loss_bits": [
+              1.8892462804448875,
+              1.885737614737256
+            ]
+          },
+          "test": {
+            "accuracy": 0.37234753550543026,
+            "log_loss_bits": 1.8785890022561618,
+            "brier": 0.7122852552457892,
+            "per_frame_accuracy": [
+              0.36892230576441104,
+              0.3757727652464495
+            ],
+            "per_frame_log_loss_bits": [
+              1.884429734152469,
+              1.8727482703598548
+            ]
+          }
+        },
+        "previous_two_nibbles": {
+          "validation": {
+            "accuracy": 0.3685045948203843,
+            "log_loss_bits": 1.889524263682293,
+            "brier": 0.7154255855015133,
+            "per_frame_accuracy": [
+              0.3595655806182122,
+              0.3774436090225564
+            ],
+            "per_frame_log_loss_bits": [
+              1.8912104323867418,
+              1.8878380949778444
+            ]
+          },
+          "test": {
+            "accuracy": 0.3710108604845447,
+            "log_loss_bits": 1.8809369343239384,
+            "brier": 0.7128807578553849,
+            "per_frame_accuracy": [
+              0.3692564745196324,
+              0.37276524644945697
+            ],
+            "per_frame_log_loss_bits": [
+              1.886734562919955,
+              1.8751393057279215
+            ]
+          }
+        },
+        "left_above_nibbles": {
+          "validation": {
+            "accuracy": 0.3705096073517126,
+            "log_loss_bits": 1.890349536538864,
+            "brier": 0.715858272464274,
+            "per_frame_accuracy": [
+              0.36123642439431913,
+              0.3797827903091061
+            ],
+            "per_frame_log_loss_bits": [
+              1.8944785586762714,
+              1.8862205144014568
+            ]
+          },
+          "test": {
+            "accuracy": 0.3732664995822891,
+            "log_loss_bits": 1.8834996996123206,
+            "brier": 0.7137918976957827,
+            "per_frame_accuracy": [
+              0.3695906432748538,
+              0.3769423558897243
+            ],
+            "per_frame_log_loss_bits": [
+              1.8903414804320668,
+              1.8766579187925738
+            ]
+          }
+        },
+        "tree_depth3": {
+          "validation": {
+            "accuracy": 0.28771929824561404,
+            "log_loss_bits": 2.5646021495307703,
+            "brier": 0.8010712889375469,
+            "per_frame_accuracy": [
+              0.28638262322472846,
+              0.28905597326649957
+            ],
+            "per_frame_log_loss_bits": [
+              2.560467908732145,
+              2.568736390329396
+            ]
+          },
+          "test": {
+            "accuracy": 0.28888888888888886,
+            "log_loss_bits": 2.5012162306191565,
+            "brier": 0.7938229229445096,
+            "per_frame_accuracy": [
+              0.2918964076858814,
+              0.2858813700918964
+            ],
+            "per_frame_log_loss_bits": [
+              2.508400387721925,
+              2.4940320735163883
+            ]
+          }
+        },
+        "tree_depth6": {
+          "validation": {
+            "accuracy": 0.2671679197994987,
+            "log_loss_bits": 2.6599228919472115,
+            "brier": 0.8535824211487151,
+            "per_frame_accuracy": [
+              0.2673350041771094,
+              0.26700083542188807
+            ],
+            "per_frame_log_loss_bits": [
+              2.6467653177445136,
+              2.67308046614991
+            ]
+          },
+          "test": {
+            "accuracy": 0.268671679197995,
+            "log_loss_bits": 2.625886280140494,
+            "brier": 0.8508063119075339,
+            "per_frame_accuracy": [
+              0.26900584795321636,
+              0.2683375104427736
+            ],
+            "per_frame_log_loss_bits": [
+              2.6316757664248827,
+              2.6200967938561046
+            ]
+          }
+        }
+      },
+      "selected_minus_global_test_accuracy": -0.0009189640768588192,
+      "selected_minus_global_test_log_loss_bits": 0.0005121023976151218,
+      "paired_per_frame_accuracy_gain": [
+        -0.000501253132832058,
+        -0.001336675020885525
+      ],
+      "paired_per_frame_log_loss_change_bits": [
+        0.0006944752691824263,
+        0.00032972952604826133
+      ]
+    },
+    "low4": {
+      "classes": 16,
+      "uniform_guess_accuracy": 0.0625,
+      "validation_selected_model": "global",
+      "models": {
+        "global": {
+          "validation": {
+            "accuracy": 0.3694235588972431,
+            "log_loss_bits": 2.0770459469087728,
+            "brier": 0.7252599571878324,
+            "per_frame_accuracy": [
+              0.3607351712614871,
+              0.3781119465329992
+            ],
+            "per_frame_log_loss_bits": [
+              2.071746395604746,
+              2.082345498212799
+            ]
+          },
+          "test": {
+            "accuracy": 0.3705096073517126,
+            "log_loss_bits": 2.0744852482529716,
+            "brier": 0.7227910880605015,
+            "per_frame_accuracy": [
+              0.3669172932330827,
+              0.37410192147034255
+            ],
+            "per_frame_log_loss_bits": [
+              2.0869618482993357,
+              2.062008648206608
+            ]
+          }
+        },
+        "pixel": {
+          "validation": {
+            "accuracy": 0.3230576441102757,
+            "log_loss_bits": 2.2344652458155108,
+            "brier": 0.7707967510896699,
+            "per_frame_accuracy": [
+              0.3172932330827068,
+              0.3288220551378446
+            ],
+            "per_frame_log_loss_bits": [
+              2.2261960332513757,
+              2.2427344583796454
+            ]
+          },
+          "test": {
+            "accuracy": 0.32748538011695905,
+            "log_loss_bits": 2.2189825120794486,
+            "brier": 0.763338423460006,
+            "per_frame_accuracy": [
+              0.33065998329156226,
+              0.3243107769423559
+            ],
+            "per_frame_log_loss_bits": [
+              2.225785984537801,
+              2.2121790396210956
+            ]
+          }
+        },
+        "previous_nibble": {
+          "validation": {
+            "accuracy": 0.36950710108604845,
+            "log_loss_bits": 2.081853431162611,
+            "brier": 0.7252052566237248,
+            "per_frame_accuracy": [
+              0.3619047619047619,
+              0.377109440267335
+            ],
+            "per_frame_log_loss_bits": [
+              2.0725511969112373,
+              2.0911556654139845
+            ]
+          },
+          "test": {
+            "accuracy": 0.36967418546365916,
+            "log_loss_bits": 2.083360670104012,
+            "brier": 0.723036869846564,
+            "per_frame_accuracy": [
+              0.36658312447786134,
+              0.37276524644945697
+            ],
+            "per_frame_log_loss_bits": [
+              2.098430226559542,
+              2.068291113648483
+            ]
+          }
+        },
+        "previous_two_nibbles": {
+          "validation": {
+            "accuracy": 0.36908939014202174,
+            "log_loss_bits": 2.089927277226466,
+            "brier": 0.7259608832659159,
+            "per_frame_accuracy": [
+              0.3609022556390977,
+              0.3772765246449457
+            ],
+            "per_frame_log_loss_bits": [
+              2.0831937227752797,
+              2.0966608316776525
+            ]
+          },
+          "test": {
+            "accuracy": 0.3694235588972431,
+            "log_loss_bits": 2.0895305360355794,
+            "brier": 0.7237251527984967,
+            "per_frame_accuracy": [
+              0.36624895572263994,
+              0.37259816207184626
+            ],
+            "per_frame_log_loss_bits": [
+              2.1055957211211824,
+              2.0734653509499767
+            ]
+          }
+        },
+        "left_above_nibbles": {
+          "validation": {
+            "accuracy": 0.36892230576441104,
+            "log_loss_bits": 2.091149629805192,
+            "brier": 0.7261902077782029,
+            "per_frame_accuracy": [
+              0.36023391812865496,
+              0.37761069340016706
+            ],
+            "per_frame_log_loss_bits": [
+              2.085737286667156,
+              2.0965619729432277
+            ]
+          },
+          "test": {
+            "accuracy": 0.3705096073517126,
+            "log_loss_bits": 2.096261743990994,
+            "brier": 0.7244149745098475,
+            "per_frame_accuracy": [
+              0.3670843776106934,
+              0.37393483709273184
+            ],
+            "per_frame_log_loss_bits": [
+              2.107994845368426,
+              2.0845286426135607
+            ]
+          }
+        },
+        "tree_depth3": {
+          "validation": {
+            "accuracy": 0.2967418546365915,
+            "log_loss_bits": 2.8682986948814837,
+            "brier": 0.8165018298519086,
+            "per_frame_accuracy": [
+              0.2995822890559733,
+              0.29390142021720966
+            ],
+            "per_frame_log_loss_bits": [
+              2.846413304445191,
+              2.890184085317775
+            ]
+          },
+          "test": {
+            "accuracy": 0.31060985797827906,
+            "log_loss_bits": 2.796050179695135,
+            "brier": 0.807616350746145,
+            "per_frame_accuracy": [
+              0.3132832080200501,
+              0.30793650793650795
+            ],
+            "per_frame_log_loss_bits": [
+              2.8291902025392073,
+              2.7629101568510612
+            ]
+          }
+        },
+        "tree_depth6": {
+          "validation": {
+            "accuracy": 0.2844611528822055,
+            "log_loss_bits": 2.9298851143380285,
+            "brier": 0.8665891734412718,
+            "per_frame_accuracy": [
+              0.28638262322472846,
+              0.28253968253968254
+            ],
+            "per_frame_log_loss_bits": [
+              2.8839776355761946,
+              2.9757925930998623
+            ]
+          },
+          "test": {
+            "accuracy": 0.2935672514619883,
+            "log_loss_bits": 2.925430617523436,
+            "brier": 0.8642542863310834,
+            "per_frame_accuracy": [
+              0.2994152046783626,
+              0.28771929824561404
+            ],
+            "per_frame_log_loss_bits": [
+              2.9447593390553077,
+              2.906101895991565
+            ]
+          }
+        }
+      },
+      "selected_minus_global_test_accuracy": 0.0,
+      "selected_minus_global_test_log_loss_bits": 0.0,
+      "paired_per_frame_accuracy_gain": [
+        0.0,
+        0.0
+      ],
+      "paired_per_frame_log_loss_change_bits": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "seconds": 0.4840121580000414
+}

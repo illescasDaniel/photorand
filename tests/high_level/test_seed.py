@@ -31,7 +31,7 @@ class TestPhotoRandSeed:
 		seed = PhotoRandSeed(TEST_IMAGE)
 		val = seed.to_int()
 		assert isinstance(val, int)
-		assert val == int.from_bytes(seed.to_bytes(), byteorder='big')
+		assert val == int.from_bytes(seed.to_bytes(), byteorder="big")
 
 	def test_to_int_range(self):
 		"""Verify bounded range extraction from the seed."""

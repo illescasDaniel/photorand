@@ -1,0 +1,39 @@
+
+tests/test_logger.py::test_quiet_invocation_does_not_inherit_previous_verbose_output 
+-------------------------------- live log call ---------------------------------
+[WARNING] necessary warning
+FAILED                                                                   [100%]
+
+=================================== FAILURES ===================================
+________ test_quiet_invocation_does_not_inherit_previous_verbose_output ________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fac6cb9f230>
+
+    def test_quiet_invocation_does_not_inherit_previous_verbose_output(monkeypatch: pytest.MonkeyPatch):
+    	sink = io.StringIO()
+    	console = next(handler for handler in logger.handlers if isinstance(handler, logging.StreamHandler))
+    	monkeypatch.setattr(console, "stream", sink)
+    	monkeypatch.setattr(console, "level", console.level)
+    	monkeypatch.setattr(logger, "level", logger.level)
+    	setup_logger(True)
+    	logger.info("requested progress")
+    	setup_logger(False)
+    	logger.info("unrequested progress")
+    	logger.warning("necessary warning")
+    	assert "requested progress" in sink.getvalue()
+>   	assert "unrequested progress" not in sink.getvalue()
+E    AssertionError: assert 'unrequested progress' not in '[INFO] requ...ry warning\n'
+E      
+E      'unrequested progress' is contained here:
+E        [INFO] requested progress
+E        [INFO] unrequested progress
+E        [WARNING] necessary warning
+
+tests/test_logger.py:21: AssertionError
+------------------------------ Captured log call -------------------------------
+INFO     photorand:test_logger.py:16 requested progress
+INFO     photorand:test_logger.py:18 unrequested progress
+WARNING  photorand:test_logger.py:19 necessary warning
+=========================== short test summary info ============================
+FAILED tests/test_logger.py::test_quiet_invocation_does_not_inherit_previous_verbose_output
+============================== 1 failed in 0.05s ===============================

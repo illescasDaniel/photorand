@@ -18,17 +18,17 @@ from photorand.low_level.csprng import expand_entropy_chacha20
 # Constants
 # ---------------------------------------------------------------------------
 
-SEED_64 = bytes(range(64))           # deterministic 64-byte seed
-SEED_48 = bytes(range(48))           # minimum valid seed (48 bytes)
-SEED_SHORT = bytes(range(47))        # one byte too short — should fail
+SEED_64 = bytes(range(64))  # deterministic 64-byte seed
+SEED_48 = bytes(range(48))  # minimum valid seed (48 bytes)
+SEED_SHORT = bytes(range(47))  # one byte too short — should fail
 
 
 # ===========================================================================
 # Output shape
 # ===========================================================================
 
-class TestOutputShape:
 
+class TestOutputShape:
 	def test_returns_bytes(self):
 		result = expand_entropy_chacha20(SEED_64, 32)
 		assert isinstance(result, bytes)
@@ -45,6 +45,7 @@ class TestOutputShape:
 # Determinism
 # ===========================================================================
 
+
 class TestDeterminism:
 	"""Same seed must always yield the same keystream."""
 
@@ -60,10 +61,10 @@ class TestDeterminism:
 		b = expand_entropy_chacha20(seed_b, 64)
 		assert a != b
 
-	def test_salting_produces_different_output_for_same_seed(self):
-		a = expand_entropy_chacha20(SEED_64, 128, salt=False)
-		b = expand_entropy_chacha20(SEED_64, 128, salt=True)
-		assert a != b
+	def test_removed_salting_reports_migration(self):
+		for salt in [False, True]:
+			with pytest.raises(TypeError, match="removed"):
+				expand_entropy_chacha20(SEED_64, 128, salt=salt)
 
 	def test_longer_request_is_prefix_of_same_seed(self):
 		"""Requesting N bytes must be a prefix of requesting 2*N bytes."""
@@ -76,25 +77,25 @@ class TestDeterminism:
 # Input validation
 # ===========================================================================
 
-class TestInputValidation:
 
+class TestInputValidation:
 	def test_seed_too_short_raises(self):
-		with pytest.raises(ValueError, match="48 bytes"):
+		with pytest.raises(ValueError, match="64 bytes"):
 			expand_entropy_chacha20(SEED_SHORT, 64)
 
-	def test_seed_exactly_48_bytes_is_accepted(self):
-		result = expand_entropy_chacha20(SEED_48, 32)
-		assert len(result) == 32
+	def test_seed_48_bytes_is_rejected(self):
+		with pytest.raises(ValueError, match="64 bytes"):
+			expand_entropy_chacha20(SEED_48, 32)
 
-	def test_seed_longer_than_64_bytes_is_accepted(self):
-		long_seed = bytes(range(128))
-		result = expand_entropy_chacha20(long_seed, 64)
-		assert len(result) == 64
+	def test_seed_longer_than_64_bytes_is_rejected(self):
+		with pytest.raises(ValueError, match="64 bytes"):
+			expand_entropy_chacha20(bytes(range(128)), 64)
 
 
 # ===========================================================================
 # Statistical sanity (weak but fast)
 # ===========================================================================
+
 
 class TestStatisticalSanity:
 	"""Very light checks — real randomness tests belong to dedicated NIST suites."""

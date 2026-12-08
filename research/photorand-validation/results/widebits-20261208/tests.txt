@@ -1,0 +1,10 @@
+
+research/photorand-validation/tests/test_widebits.py::test_eight_bit_targets_preserve_full_byte_and_bits PASSED [ 14%]
+research/photorand-validation/tests/test_widebits.py::test_sparse_context_matches_direct_counts_and_backs_off PASSED [ 28%]
+research/photorand-validation/tests/test_widebits.py::test_wide_contexts_do_not_truncate_to_nibbles PASSED [ 42%]
+research/photorand-validation/tests/test_widebits.py::test_wide_features_and_contexts_exclude_current_and_future_targets PASSED [ 57%]
+research/photorand-validation/tests/test_widebits.py::test_wide_selection_does_not_use_test_targets PASSED [ 71%]
+research/photorand-validation/tests/test_widebits.py::test_uniform_cycle_is_predictable_at_eight_bits PASSED [ 85%]
+research/photorand-validation/tests/test_widebits.py::test_conditional_chain_does_not_turn_redundant_bits_into_secret_bytes PASSED [100%]
+
+============================== 7 passed in 0.45s ===============================

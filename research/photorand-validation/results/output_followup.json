@@ -1,0 +1,19 @@
+{
+  "selection_reason": "Original known-zero first16MiB byte chi-square p=0.0005963052837626515; inspect next fixed16MiB without replacing original.",
+  "stream_offset_bytes": 16777216,
+  "salt": false,
+  "stats": {
+    "bytes": 16777216,
+    "sha256": "bfa37c9d61a3390a0e696898b5b3bd3f69d83ecbe07c2f15e83f04b066180f60",
+    "bit_one_fraction": 0.49993225932121277,
+    "monobit_p": 0.11651199196846289,
+    "byte_chisquare": 272.61163330078125,
+    "byte_chisquare_p": 0.21419412242279343,
+    "runs_prefix_bytes": 1048576,
+    "runs": 4195145,
+    "runs_p": 0.5612464943167915,
+    "byte_lag1_corr_prefix": 0.00017105896230434916,
+    "note": "Exploratory Python tests; three p-values, no statistical battery or security certification; runs uses first1MiB."
+  },
+  "interpretation": "One exploratory followup, not a battery or cryptographic entropy test. Both chunks fully predictable given the documented input."
+}

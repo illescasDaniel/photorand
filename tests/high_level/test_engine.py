@@ -1,5 +1,7 @@
-import time
 from pathlib import Path
+from unittest.mock import Mock
+
+import pytest
 
 from photorand.high_level.engine import PhotoRandEngine
 from photorand.high_level.seed import PhotoRandSeed
@@ -25,22 +27,12 @@ class TestPhotoRandEngine:
 		engine = PhotoRandEngine(seed)
 		assert engine.seed is seed
 
-	def test_salting_uniqueness(self):
-		"""
-		Verify that two engines initialized with the SAME seed produce DIFFERENT streams.
-		This confirms the salting logic (Time + PID) is working.
-		"""
+	def test_same_camera_uses_fresh_os(self, monkeypatch: pytest.MonkeyPatch):
 		seed = PhotoRandSeed(TEST_IMAGE)
-		engine1 = PhotoRandEngine(seed)
-
-		# Ensure a tiny time difference if the resolution is coarse
-		time.sleep(0.001)
-		engine2 = PhotoRandEngine(seed)
-
-		bytes1 = engine1.next_bytes(32)
-		bytes2 = engine2.next_bytes(32)
-
-		assert bytes1 != bytes2, "Engines with same seed must produce unique streams due to salting."
+		service = Mock(side_effect=[b"a" * 32, b"b" * 32])
+		monkeypatch.setattr("photorand.high_level.engine.os.urandom", service)
+		assert PhotoRandEngine(seed).next_bytes(32) != PhotoRandEngine(seed).next_bytes(32)
+		assert service.call_count == 2
 
 	def test_next_bytes(self):
 		"""Verify raw byte generation."""
@@ -68,7 +60,7 @@ class TestPhotoRandEngine:
 		# 5-digit int
 		val5 = engine.next_int_digits(digits=5)
 		assert len(str(val5)) == 5
-		
+
 		# 1-digit int
 		val1 = engine.next_int_digits(digits=1)
 		assert len(str(val1)) == 1
@@ -96,17 +88,17 @@ class TestPhotoRandEngine:
 		engine = PhotoRandEngine(TEST_IMAGE)
 
 		# Numeric
-		s_num = engine.next_string(length=12, charset='numeric')
+		s_num = engine.next_string(length=12, charset="numeric")
 		assert len(s_num) == 12
 		assert s_num.isdigit()
 
 		# Hex
-		s_hex = engine.next_string(length=16, charset='hex')
+		s_hex = engine.next_string(length=16, charset="hex")
 		assert len(s_hex) == 16
 		assert all(c in "0123456789abcdef" for c in s_hex)
 
 		# Alphanumeric
-		s_alpha = engine.next_string(length=20, charset='alphanumeric')
+		s_alpha = engine.next_string(length=20, charset="alphanumeric")
 		assert len(s_alpha) == 20
 		assert s_alpha.isalnum()
 
@@ -152,7 +144,7 @@ class TestPhotoRandEngine:
 		engine = PhotoRandEngine(TEST_IMAGE)
 
 		# Batch of strings
-		batch = engine.generate_batch(engine.next_string, 10, length=5, charset='hex')
+		batch = engine.generate_batch(engine.next_string, 10, length=5, charset="hex")
 		assert len(batch) == 10
 		assert all(len(s) == 5 for s in batch)
 

@@ -1,0 +1,53 @@
+[
+  {
+    "name": "synthetic_zero",
+    "salt": false,
+    "generation_seconds": 0.016541118999157334,
+    "repeat_first4096_equal": true,
+    "bytes": 16777216,
+    "sha256": "468c2431841d2a9e33c1a3620ff9594f3073de2132662826ce99f22dcf5c379f",
+    "bit_one_fraction": 0.499992735683918,
+    "monobit_p": 0.8663333859457769,
+    "byte_chisquare": 334.5671691894531,
+    "byte_chisquare_p": 0.0005963052837626515,
+    "runs_prefix_bytes": 1048576,
+    "runs": 4195422,
+    "runs_p": 0.4399876501656055,
+    "byte_lag1_corr_prefix": 0.0002510951812422,
+    "note": "Exploratory Python tests; three p-values, no statistical battery or security certification; runs uses first1MiB."
+  },
+  {
+    "name": "synthetic_deterministic_noise",
+    "salt": false,
+    "generation_seconds": 0.021773975000542123,
+    "repeat_first4096_equal": true,
+    "bytes": 16777216,
+    "sha256": "ff23b2971c9cf8597d3b28debe8ea41a6291e6c4286801f4df794668624525a9",
+    "bit_one_fraction": 0.5000006332993507,
+    "monobit_p": 0.9882923843608831,
+    "byte_chisquare": 250.95166015625,
+    "byte_chisquare_p": 0.5598763686406251,
+    "runs_prefix_bytes": 1048576,
+    "runs": 4193768,
+    "runs_p": 0.7113026353015979,
+    "byte_lag1_corr_prefix": 0.000864975736742347,
+    "note": "Exploratory Python tests; three p-values, no statistical battery or security certification; runs uses first1MiB."
+  },
+  {
+    "name": "repository_DSC02111",
+    "salt": false,
+    "generation_seconds": 0.010683925000193994,
+    "repeat_first4096_equal": true,
+    "bytes": 16777216,
+    "sha256": "32485fa0bd7d802aea0250b12d33b3ffbab9edc565437f308d740e9add0db337",
+    "bit_one_fraction": 0.4999198094010353,
+    "monobit_p": 0.0631613080725992,
+    "byte_chisquare": 267.5586853027344,
+    "byte_chisquare_p": 0.2820916832474275,
+    "runs_prefix_bytes": 1048576,
+    "runs": 4192079,
+    "runs_p": 0.12447098768157294,
+    "byte_lag1_corr_prefix": 0.00010445773023021143,
+    "note": "Exploratory Python tests; three p-values, no statistical battery or security certification; runs uses first1MiB."
+  }
+]

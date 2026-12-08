@@ -1,61 +1,76 @@
+"""Versioned deterministic research expansion; no secret-source claim."""
+
 import hashlib
 import os
-import time
+import threading
 
-from cryptography.hazmat.backends import default_backend
+import cryptography
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms
 
-from ..logger import logger
+from .._validation import nonnegative_int
+from ..contracts import MAX_BYTES, MAX_STREAM_BYTES, StreamError
 
 
-def generate_chacha20_encryptor(raw_seed: bytes, salt: bool):
-	"""
-	Initializes a ChaCha20 encryptor from a raw seed, optionally applying environmental salting.
-	"""
-	if salt:
-		# Salting Logic: [Camera Seed] + [Time] + [PID]
-		timestamp = str(time.time_ns()).encode()
-		pid = str(os.getpid()).encode()
-		combined = raw_seed + timestamp + pid
-		session_hash = hashlib.sha3_512(combined).digest()
-		logger.info("[csprng] CSPRNG initialized with salted session key.")
-	else:
-		# Deterministic Mode: Use the raw 64-byte seed directly
-		if len(raw_seed) < 48:
-			raise ValueError("ChaCha20 requires at least 48 bytes of seed (32 key, 16 nonce).")
-		session_hash = raw_seed
-		logger.info("[csprng] CSPRNG initialized in deterministic mode.")
+DETERMINISTIC_DOMAIN = b"PhotoRand/v2/deterministic-chacha20\0"
+_REMOVED = object()
 
-	key = session_hash[:32]
-	nonce = session_hash[32:48]
 
-	algorithm = algorithms.ChaCha20(key, nonce)
-	cipher = Cipher(algorithm, mode=None, backend=default_backend())
-	return cipher.encryptor()
+def generate_chacha20_encryptor(raw_seed: bytes):
+	"""Derive key/nonce from all 64 digest bytes; start IETF counter at zero."""
+	if tuple(int(part) for part in cryptography.__version__.split(".")[:3]) < (50, 0, 2):
+		raise StreamError("supported IETF backend requires cryptography >=50.0.2")
+	if not isinstance(raw_seed, bytes) or len(raw_seed) != 64:
+		raise ValueError("deterministic camera digest must be exactly 64 bytes")
+	material = hashlib.shake_256(DETERMINISTIC_DOMAIN + len(raw_seed).to_bytes(8, "big") + raw_seed).digest(44)
+	return Cipher(algorithms.ChaCha20(material[:32], bytes(4) + material[32:]), mode=None).encryptor()
 
-def expand_entropy_chacha20(trng_seed: bytes, num_bytes_needed: int, salt: bool = False) -> bytes:
-	"""
-	Takes a 64-byte photorand seed and uses it to key a ChaCha20 stream cipher,
-	generating an arbitrary amount of Cryptographically Secure Pseudo-Random numbers.
 
-	Args:
-		trng_seed (bytes): The 64-byte true random output from your hash function.
-		num_bytes_needed (int): How many random bytes you want to generate.
-		salt (bool, optional): Whether to apply environmental salting. Defaults to False.
+class DeterministicStream:
+	"""Locked, fork-refusing stream with an enforced IETF counter budget."""
 
-	Returns:
-		bytes: A highly secure, mathematically random byte string.
-	"""
-	encryptor = generate_chacha20_encryptor(trng_seed, salt=salt)
+	def __init__(self, digest: bytes):
+		self._encryptor = generate_chacha20_encryptor(digest)
+		self._pid = os.getpid()
+		self._lock = threading.Lock()
+		self._used = 0
+		self._invalid = False
 
-	# 4. Generate the keystream (Encrypting Zeros)
-	# We create a dummy payload of null bytes (0x00) matching the length we need.
-	null_payload = b'\x00' * num_bytes_needed
+	def read(self, length: int) -> bytes:
+		# Check before touching a potentially inherited, permanently held lock.
+		if os.getpid() != self._pid:
+			self._invalid = True
+			raise StreamError("deterministic stream cannot be used after fork; create a new engine explicitly")
+		nonnegative_int(length, "length")
+		if length > MAX_BYTES:
+			raise ValueError(f"byte request cannot exceed {MAX_BYTES}")
+		with self._lock:
+			if self._invalid:
+				raise StreamError("deterministic stream is exhausted or unusable")
+			if length > MAX_STREAM_BYTES - self._used:
+				self._invalid = True
+				raise StreamError("deterministic stream budget exhausted")
+			if length == 0:
+				return b""
+			try:
+				result = self._encryptor.update(bytes(length))
+				if not isinstance(result, bytes) or len(result) != length:
+					raise ValueError("invalid cipher result")
+			except Exception as error:
+				self._invalid = True
+				raise StreamError("deterministic backend failed; stream disabled") from error
+			self._used += length
+			if self._used == MAX_STREAM_BYTES:
+				self._invalid = True
+			return result
 
-	logger.info(f"[csprng] Expanding physical seed into {num_bytes_needed} bytes...")
 
-	# Passing the zeros through the cipher extracts the pure random keystream
-	csprng_stream = encryptor.update(null_payload)
-
-	logger.info("[csprng] Expansion complete.")
-	return csprng_stream
+def expand_entropy_chacha20(trng_seed: bytes, num_bytes_needed: int, *, salt: object = _REMOVED) -> bytes:
+	"""Version-2 deterministic research expansion; reinitialization repeats output."""
+	if salt is not _REMOVED:
+		raise TypeError(
+			"salt was removed; use PhotoRandEngine for OS-backed output or DeterministicPhotoRandEngine for replay"
+		)
+	nonnegative_int(num_bytes_needed, "num_bytes_needed")
+	if num_bytes_needed > MAX_BYTES:
+		raise ValueError(f"byte request cannot exceed {MAX_BYTES}")
+	return DeterministicStream(trng_seed).read(num_bytes_needed)

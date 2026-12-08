@@ -7,11 +7,13 @@ def test_hash_length(mock_entropy_bytes: bytes):
 	assert len(result) == 64
 	assert isinstance(result, bytes)
 
+
 def test_hash_deterministic(mock_entropy_bytes: bytes):
 	# Same bytes in should equal same bytes out
 	result1 = hash_entropy_pool(mock_entropy_bytes)
 	result2 = hash_entropy_pool(mock_entropy_bytes)
 	assert result1 == result2
+
 
 def test_hash_avalanche(mock_entropy_bytes: bytes):
 	# Changing one byte should drastically change the output

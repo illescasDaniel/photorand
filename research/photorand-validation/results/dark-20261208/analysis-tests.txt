@@ -1,0 +1,16 @@
+
+research/photorand-validation/tests/test_metrics.py::test_constant_zero_entropy_undefined_correlation PASSED [  7%]
+research/photorand-validation/tests/test_metrics.py::test_predictable_uniform_sequence_has_high_marginal_zero_conditional_entropy PASSED [ 15%]
+research/photorand-validation/tests/test_metrics.py::test_independent_exhaustive_pair_mi PASSED [ 23%]
+research/photorand-validation/tests/test_metrics.py::test_hist_and_sample_count PASSED [ 30%]
+research/photorand-validation/tests/test_metrics.py::test_empty_rejected PASSED [ 38%]
+research/photorand-validation/tests/test_metrics.py::test_linear_raw_preserves_component_order_and_spatial_axes PASSED [ 46%]
+research/photorand-validation/tests/test_metrics.py::test_diagnostic_crop_respects_component_sample_cap PASSED [ 53%]
+research/photorand-validation/tests/test_metrics.py::test_output_statistics_short_sequence_pairs_corresponding_lags PASSED [ 61%]
+research/photorand-validation/tests/test_metrics.py::test_output_statistics_rejects_empty_sequence PASSED [ 69%]
+research/photorand-validation/tests/test_dark_analysis.py::test_too_few_frames_do_not_produce_predictor_estimate PASSED [ 76%]
+research/photorand-validation/tests/test_dark_analysis.py::test_constant_source_is_predicted_perfectly PASSED [ 84%]
+research/photorand-validation/tests/test_dark_analysis.py::test_uniform_marginals_do_not_hide_predictable_cycle PASSED [ 92%]
+research/photorand-validation/tests/test_dark_analysis.py::test_per_pixel_predictor_exposes_fixed_pattern PASSED [100%]
+
+============================== 13 passed in 0.64s ==============================

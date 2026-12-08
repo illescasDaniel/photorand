@@ -1,0 +1,2 @@
+
+chrome@131.0.6778.204 /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/puppeteer/chrome/linux-131.0.6778.204/chrome-linux64/chrome

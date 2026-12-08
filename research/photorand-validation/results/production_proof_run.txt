@@ -1,0 +1,30 @@
+frame_00 verified
+frame_01 verified
+frame_02 verified
+frame_03 verified
+frame_04 verified
+frame_05 verified
+Traceback (most recent call last):
+  File "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/scripts/production_proof.py", line 32, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/scripts/production_proof.py", line 14, in main
+    if prior and prior['path']==d['path'] and prior['pool_sha256']==d['production_pool_sha256'] and all(prior.get(k) for k in ['pool_matches_research_exactly','digest_matches_master_pipeline','digest_matches_high_level_seed','repeat_photo_replays_stream','first_and_next_blocks_differ']):
+                                                                    ~^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'production_pool_sha256'
+frame_00 verified
+frame_01 verified
+frame_02 verified
+frame_03 verified
+frame_04 cached verified
+frame_05 cached verified
+frame_06 verified
+frame_07 verified
+frame_08 verified
+frame_09 verified
+frame_10 verified
+frame_11 verified
+frame_12 verified
+frame_13 verified
+frame_14 verified
+frame_15 verified

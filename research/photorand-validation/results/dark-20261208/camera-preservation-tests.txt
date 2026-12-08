@@ -1,0 +1,12 @@
+
+research/photorand-validation/tests/test_camera_preservation.py::test_existing_local_photo_is_never_overwritten PASSED [ 11%]
+research/photorand-validation/tests/test_camera_preservation.py::test_pending_camera_image_prevents_new_capture PASSED [ 22%]
+research/photorand-validation/tests/test_camera_preservation.py::test_low_battery_stops_before_shutter PASSED [ 33%]
+research/photorand-validation/tests/test_camera_preservation.py::test_download_is_persisted_and_hashed_without_deletion PASSED [ 44%]
+research/photorand-validation/tests/test_camera_preservation.py::test_unexpected_download_is_preserved_before_stopping PASSED [ 55%]
+research/photorand-validation/tests/test_camera_preservation.py::test_capture_id_cannot_escape_local_dataset PASSED [ 66%]
+research/photorand-validation/tests/test_camera_preservation.py::test_user_photo_ceiling_stops_before_shutter PASSED [ 77%]
+research/photorand-validation/tests/test_camera_preservation.py::test_reported_shutter_ceiling_stops_before_another_exposure PASSED [ 88%]
+research/photorand-validation/tests/test_camera_preservation.py::test_continuous_drive_mode_is_refused PASSED [100%]
+
+============================== 9 passed in 0.05s ===============================

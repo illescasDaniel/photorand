@@ -1,0 +1,61 @@
+{
+  "locked_utc": "2026-12-08T12:53:17.463947+00:00",
+  "status": "Post-hoc study of an already descriptively analyzed dataset; design frozen before running these new predictors, not preregistered or independent physical validation.",
+  "primary_module": "temporal_24",
+  "groups": "All 19 original dark-study condition groups, separately; 221 uncompressed NR-off study frames plus16 processing-mode controls; pilots excluded.",
+  "split": "Chronological first floor(n/2) train, next floor(n/4) validation, remaining test. Tree/context fitting starts at frame index2 so both previous frames exist.",
+  "targets": [
+    "bit0",
+    "bit1",
+    "bit2",
+    "bit3",
+    "low2",
+    "low4"
+  ],
+  "models": [
+    "global",
+    "pixel",
+    "previous_nibble",
+    "previous_two_nibbles",
+    "left_above_nibbles",
+    "tree_depth3",
+    "tree_depth6"
+  ],
+  "tree_depths": [
+    3,
+    6
+  ],
+  "tree_min_leaf": 256,
+  "tree_bins": 8,
+  "tree_prior_strength": 16,
+  "pixel_prior_strength": 4,
+  "context_prior_strength": 32,
+  "global_dirichlet_per_class": 0.5,
+  "selection": "Lowest validation mean log loss per group/target; ties follow model-list order. Frozen selection is scored on test; all candidates retained. No target bit, stride or extractor chosen for production.",
+  "side_information": "Fixed settings and training frames; earlier full RAW frames; for spatial/tree models only earlier full RAW positions in current row-major default grid. Current target and later positions/frames excluded. This hypothetical disclosure model is not a demonstrated operational attack.",
+  "features": [
+    "training pixel mean and standard deviation",
+    "training row and column means",
+    "row and column indices",
+    "previous and previous2 RAW value at target position",
+    "current left and above RAW values",
+    "current row prefix mean excluding target",
+    "entire previous-row mean",
+    "four low bits separately for previous/left/above values",
+    "left/above availability"
+  ],
+  "calibration": "Pixel/row/column statistics and tree thresholds use training frames only, frozen for validation/test. Training-derived target encodings may fit training labels; no held-out labels enter fitted parameters.",
+  "metrics": [
+    "exact-class accuracy",
+    "empirical predictive log loss in bits/target",
+    "Brier score",
+    "per-frame accuracy and loss, ranges and paired selected-vs-global differences"
+  ],
+  "uncertainty": "Frame ranges are descriptive, not confidence intervals. No independent-pixel confidence bounds or multiplied entropy budgets. No positive adversarial conditional min-entropy bound from predictor failure.",
+  "synthetic_controls": [
+    "constant",
+    "deterministic cycling nibble with uniform marginal frequencies",
+    "NumPy seeded uniform codes, fully reproducible given public seed20261208"
+  ],
+  "data_access": "Read local saved RAWs/caches; never access camera or write /mnt; no source files deleted or overwritten."
+}

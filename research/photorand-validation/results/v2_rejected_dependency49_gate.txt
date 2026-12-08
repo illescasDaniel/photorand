@@ -1,0 +1,42 @@
+
+--- ruff ---
+All checks passed!
+45 files already formatted
+
+--- shells ---
+
+--- types ---
+0 errors, 0 warnings, 0 notes
+
+--- audit ---
+Found 2 known vulnerabilities in 1 package
+Name         Version ID              Fix Versions
+------------ ------- --------------- ------------
+cryptography 49.0.0  PYSEC-2026-3552 50.0.0
+cryptography 49.0.0  PYSEC-2026-3552 50.0.0
+
+Name      Skip Reason
+--------- ------------------------------------------------------------------------
+photorand Dependency not found on PyPI and could not be audited: photorand (2.0.0)
+
+--- package ---
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - hatchling
+* Getting build dependencies for sdist...
+* Installed build dependency versions:
+  - hatchling==1.33.0
+* Building sdist...
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - hatchling
+* Getting build dependencies for wheel...
+* Installed build dependency versions:
+  - hatchling==1.33.0
+* Building wheel...
+Successfully built photorand-2.0.0.tar.gz and photorand-2.0.0-py3-none-any.whl
+Processing ./.quality/package.ln8HpR/photorand-2.0.0-py3-none-any.whl
+Installing collected packages: photorand
+Successfully installed photorand-2.0.0
+Package contents and wheel imports passed: photorand-2.0.0-py3-none-any.whl, photorand-2.0.0.tar.gz

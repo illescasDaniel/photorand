@@ -1,0 +1,964 @@
+
+tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[engine-next_float_range] FAILED [  2%]
+tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[seed-to_float_range] FAILED [  5%]
+tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[engine-next_float_range] FAILED [  7%]
+tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[seed-to_float_range] FAILED [ 10%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds0] FAILED [ 12%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds1] FAILED [ 15%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds2] FAILED [ 17%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds3] FAILED [ 20%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds0] FAILED [ 22%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds1] FAILED [ 25%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds2] FAILED [ 27%]
+tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds3] FAILED [ 30%]
+tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds0] FAILED [ 32%]
+tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds1] FAILED [ 35%]
+tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds2] FAILED [ 37%]
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>0] FAILED [ 40%]
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>1] FAILED [ 42%]
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>2] FAILED [ 45%]
+tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>3] FAILED [ 47%]
+tests/high_level/test_hardening_regressions.py::test_negative_low_level_expansion_is_rejected FAILED [ 50%]
+tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[0] FAILED [ 52%]
+tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[-1] FAILED [ 55%]
+tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] FAILED [ 57%]
+tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] FAILED [ 60%]
+tests/high_level/test_hardening_regressions.py::test_duplicate_custom_alphabet_is_rejected FAILED [ 62%]
+tests/high_level/test_hardening_regressions.py::test_impossible_seed_integer_range_is_a_validation_error FAILED [ 65%]
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command0] FAILED [ 67%]
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command1] FAILED [ 70%]
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command0] FAILED [ 72%]
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command1] FAILED [ 75%]
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command0] FAILED [ 77%]
+tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command1] FAILED [ 80%]
+tests/cli/test_safety.py::test_output_race_cannot_truncate_new_destination FAILED [ 82%]
+tests/cli/test_safety.py::test_new_output_is_private_even_with_permissive_umask FAILED [ 85%]
+tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra0] FAILED [ 87%]
+tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra1] FAILED [ 90%]
+tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra2] PASSED [ 92%]
+tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] FAILED [ 95%]
+tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] FAILED [ 97%]
+tests/cli/test_safety.py::test_invalid_range_reports_error_without_traceback FAILED [100%]
+
+=================================== FAILURES ===================================
+______ test_scaled_float_excludes_upper_endpoint[engine-next_float_range] ______
+
+factory = <function engine at 0x7fcda86e7530>, method = 'next_float_range'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda88d4770>
+
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_scaled_float_excludes_upper_endpoint(factory, method, monkeypatch):
+    	value = factory()
+    	monkeypatch.setattr(value, 'next_float' if method.startswith('next') else 'to_float', lambda: 1 - 2**-53)
+>   	assert 1.0 <= getattr(value, method)(1.0, 2.0) < 2.0
+E    AssertionError: assert 2.0 < 2.0
+E     +  where 2.0 = next_float_range(1.0, 2.0)
+E     +    where next_float_range = getattr(<photorand.high_level.engine.PhotoRandEngine object at 0x7fcda86ea7b0>, 'next_float_range')
+
+tests/high_level/test_hardening_regressions.py:30: AssertionError
+________ test_scaled_float_excludes_upper_endpoint[seed-to_float_range] ________
+
+factory = <function seed at 0x7fcda86e6fb0>, method = 'to_float_range'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda73916e0>
+
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_scaled_float_excludes_upper_endpoint(factory, method, monkeypatch):
+    	value = factory()
+    	monkeypatch.setattr(value, 'next_float' if method.startswith('next') else 'to_float', lambda: 1 - 2**-53)
+>   	assert 1.0 <= getattr(value, method)(1.0, 2.0) < 2.0
+E    AssertionError: assert 2.0 < 2.0
+E     +  where 2.0 = to_float_range(1.0, 2.0)
+E     +    where to_float_range = getattr(<photorand.high_level.seed.PhotoRandSeed object at 0x7fcda86e81a0>, 'to_float_range')
+
+tests/high_level/test_hardening_regressions.py:30: AssertionError
+__ test_scaled_float_does_not_overflow_finite_bounds[engine-next_float_range] __
+
+factory = <function engine at 0x7fcda86e7530>, method = 'next_float_range'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda8771d90>
+
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_scaled_float_does_not_overflow_finite_bounds(factory, method, monkeypatch):
+    	value = factory()
+    	monkeypatch.setattr(value, 'next_float' if method.startswith('next') else 'to_float', lambda: 0.5)
+>   	assert getattr(value, method)(-sys.float_info.max, sys.float_info.max) == 0.0
+E    AssertionError: assert inf == 0.0
+E     +  where inf = next_float_range(-1.7976931348623157e+308, 1.7976931348623157e+308)
+E     +    where next_float_range = getattr(<photorand.high_level.engine.PhotoRandEngine object at 0x7fcda876df90>, 'next_float_range')
+E     +    and   1.7976931348623157e+308 = sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1).max
+E     +      where sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1) = sys.float_info
+E     +    and   1.7976931348623157e+308 = sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1).max
+E     +      where sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1) = sys.float_info
+
+tests/high_level/test_hardening_regressions.py:37: AssertionError
+____ test_scaled_float_does_not_overflow_finite_bounds[seed-to_float_range] ____
+
+factory = <function seed at 0x7fcda86e6fb0>, method = 'to_float_range'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda87b6140>
+
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_scaled_float_does_not_overflow_finite_bounds(factory, method, monkeypatch):
+    	value = factory()
+    	monkeypatch.setattr(value, 'next_float' if method.startswith('next') else 'to_float', lambda: 0.5)
+>   	assert getattr(value, method)(-sys.float_info.max, sys.float_info.max) == 0.0
+E    AssertionError: assert inf == 0.0
+E     +  where inf = to_float_range(-1.7976931348623157e+308, 1.7976931348623157e+308)
+E     +    where to_float_range = getattr(<photorand.high_level.seed.PhotoRandSeed object at 0x7fcda73bd090>, 'to_float_range')
+E     +    and   1.7976931348623157e+308 = sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1).max
+E     +      where sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1) = sys.float_info
+E     +    and   1.7976931348623157e+308 = sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1).max
+E     +      where sys.float_info(max=1.7976931348623157e+308, max_exp=1024, max_10_exp=308, min=2.2250738585072014e-308, min_exp=-1021, min_10_exp=-307, dig=15, mant_dig=53, epsilon=2.220446049250313e-16, radix=2, rounds=1) = sys.float_info
+
+tests/high_level/test_hardening_regressions.py:37: AssertionError
+__ test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds0] ___
+
+factory = <function engine at 0x7fcda86e7530>, method = 'next_float_range'
+bounds = (nan, 1.0)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+__ test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds1] ___
+
+factory = <function engine at 0x7fcda86e7530>, method = 'next_float_range'
+bounds = (0.0, nan)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+__ test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds2] ___
+
+factory = <function engine at 0x7fcda86e7530>, method = 'next_float_range'
+bounds = (-inf, 1.0)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+__ test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds3] ___
+
+factory = <function engine at 0x7fcda86e7530>, method = 'next_float_range'
+bounds = (0.0, inf)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+____ test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds0] _____
+
+factory = <function seed at 0x7fcda86e6fb0>, method = 'to_float_range'
+bounds = (nan, 1.0)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+____ test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds1] _____
+
+factory = <function seed at 0x7fcda86e6fb0>, method = 'to_float_range'
+bounds = (0.0, nan)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+____ test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds2] _____
+
+factory = <function seed at 0x7fcda86e6fb0>, method = 'to_float_range'
+bounds = (-inf, 1.0)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+____ test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds3] _____
+
+factory = <function seed at 0x7fcda86e6fb0>, method = 'to_float_range'
+bounds = (0.0, inf)
+
+    @pytest.mark.parametrize('bounds', [(math.nan, 1.0), (0.0, math.nan), (-math.inf, 1.0), (0.0, math.inf)])
+    @pytest.mark.parametrize('factory, method', [(engine, 'next_float_range'), (seed, 'to_float_range')])
+    def test_nonfinite_float_bounds_are_rejected(factory, method, bounds):
+>   	with pytest.raises(ValueError, match='finite'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:43: Failed
+____________ test_float_range_adjacent_and_extreme_bounds[bounds0] _____________
+
+bounds = (0.0, 5e-324)
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda73e8e20>
+
+    @pytest.mark.parametrize('bounds', [(0.0, math.nextafter(0.0, 1.0)), (-2.0, -1.0), (1e300, math.nextafter(1e300, math.inf))])
+    def test_float_range_adjacent_and_extreme_bounds(bounds, monkeypatch):
+    	value = engine()
+    	for factor in [0.0, 0.5, 1 - 2**-53]:
+    		monkeypatch.setattr(value, 'next_float', lambda: factor)
+    		result = value.next_float_range(*bounds)
+>   		assert math.isfinite(result) and bounds[0] <= result < bounds[1]
+E     assert (True and 5e-324 < 5e-324)
+E      +  where True = <built-in function isfinite>(5e-324)
+E      +    where <built-in function isfinite> = math.isfinite
+
+tests/high_level/test_hardening_regressions.py:53: AssertionError
+____________ test_float_range_adjacent_and_extreme_bounds[bounds1] _____________
+
+bounds = (-2.0, -1.0)
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda73e3b50>
+
+    @pytest.mark.parametrize('bounds', [(0.0, math.nextafter(0.0, 1.0)), (-2.0, -1.0), (1e300, math.nextafter(1e300, math.inf))])
+    def test_float_range_adjacent_and_extreme_bounds(bounds, monkeypatch):
+    	value = engine()
+    	for factor in [0.0, 0.5, 1 - 2**-53]:
+    		monkeypatch.setattr(value, 'next_float', lambda: factor)
+    		result = value.next_float_range(*bounds)
+>   		assert math.isfinite(result) and bounds[0] <= result < bounds[1]
+E     assert (True and -1.0 < -1.0)
+E      +  where True = <built-in function isfinite>(-1.0)
+E      +    where <built-in function isfinite> = math.isfinite
+
+tests/high_level/test_hardening_regressions.py:53: AssertionError
+____________ test_float_range_adjacent_and_extreme_bounds[bounds2] _____________
+
+bounds = (1e+300, 1.0000000000000002e+300)
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda73e0350>
+
+    @pytest.mark.parametrize('bounds', [(0.0, math.nextafter(0.0, 1.0)), (-2.0, -1.0), (1e300, math.nextafter(1e300, math.inf))])
+    def test_float_range_adjacent_and_extreme_bounds(bounds, monkeypatch):
+    	value = engine()
+    	for factor in [0.0, 0.5, 1 - 2**-53]:
+    		monkeypatch.setattr(value, 'next_float', lambda: factor)
+    		result = value.next_float_range(*bounds)
+>   		assert math.isfinite(result) and bounds[0] <= result < bounds[1]
+E     assert (True and 1.0000000000000002e+300 < 1.0000000000000002e+300)
+E      +  where True = <built-in function isfinite>(1.0000000000000002e+300)
+E      +    where <built-in function isfinite> = math.isfinite
+
+tests/high_level/test_hardening_regressions.py:53: AssertionError
+_________________ test_negative_sizes_are_rejected[<lambda>0] __________________
+
+call = <function <lambda> at 0x7fcda870ce00>
+
+    @pytest.mark.parametrize('call', [lambda e: e.next_bytes(-1), lambda e: e.next_int(-1),
+    	lambda e: e.next_string(-1), lambda e: e.generate_batch(e.next_bool, -1)])
+    def test_negative_sizes_are_rejected(call):
+>   	with pytest.raises(ValueError):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:59: Failed
+_________________ test_negative_sizes_are_rejected[<lambda>1] __________________
+
+call = <function <lambda> at 0x7fcda87cd640>
+
+    @pytest.mark.parametrize('call', [lambda e: e.next_bytes(-1), lambda e: e.next_int(-1),
+    	lambda e: e.next_string(-1), lambda e: e.generate_batch(e.next_bool, -1)])
+    def test_negative_sizes_are_rejected(call):
+>   	with pytest.raises(ValueError):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:59: Failed
+_________________ test_negative_sizes_are_rejected[<lambda>2] __________________
+
+call = <function <lambda> at 0x7fcda87cd6f0>
+
+    @pytest.mark.parametrize('call', [lambda e: e.next_bytes(-1), lambda e: e.next_int(-1),
+    	lambda e: e.next_string(-1), lambda e: e.generate_batch(e.next_bool, -1)])
+    def test_negative_sizes_are_rejected(call):
+>   	with pytest.raises(ValueError):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:59: Failed
+_________________ test_negative_sizes_are_rejected[<lambda>3] __________________
+
+call = <function <lambda> at 0x7fcda87cd7a0>
+
+    @pytest.mark.parametrize('call', [lambda e: e.next_bytes(-1), lambda e: e.next_int(-1),
+    	lambda e: e.next_string(-1), lambda e: e.generate_batch(e.next_bool, -1)])
+    def test_negative_sizes_are_rejected(call):
+>   	with pytest.raises(ValueError):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:59: Failed
+________________ test_negative_low_level_expansion_is_rejected _________________
+
+    def test_negative_low_level_expansion_is_rejected():
+>   	with pytest.raises(ValueError):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:64: Failed
+_________________ test_nonpositive_grid_spacing_is_rejected[0] _________________
+
+stride = 0
+
+    @pytest.mark.parametrize('stride', [0, -1])
+    def test_nonpositive_grid_spacing_is_rejected(stride):
+>   	with pytest.raises(ValueError, match='grid_spacing'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    AssertionError: Regex pattern did not match.
+E      Expected regex: 'grid_spacing'
+E      Actual message: 'slice step cannot be zero'
+
+tests/high_level/test_hardening_regressions.py:70: AssertionError
+________________ test_nonpositive_grid_spacing_is_rejected[-1] _________________
+
+stride = -1
+
+    @pytest.mark.parametrize('stride', [0, -1])
+    def test_nonpositive_grid_spacing_is_rejected(stride):
+>   	with pytest.raises(ValueError, match='grid_spacing'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:70: Failed
+_ test_named_alphabets_have_one_index_per_character[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] _
+
+charset = 'alpha'
+expected = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda73a72f0>
+
+    @pytest.mark.parametrize('charset, expected', [('alpha', string.ascii_letters),
+    	('ascii', string.ascii_letters + string.digits + string.punctuation)])
+    def test_named_alphabets_have_one_index_per_character(charset, expected, monkeypatch):
+    	value = engine()
+    	indices = iter(range(len(expected)))
+    	monkeypatch.setattr(value, 'next_int_range', lambda low, high: next(indices))
+>   	assert ''.join(value.next_string(1, charset) for _ in expected) == expected
+E    AssertionError: assert 'alphaalphaal...aalphaalphaal' == 'abcdefghijkl...NOPQRSTUVWXYZ'
+E      
+E      - abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ
+E      + alphaalphaalphaalphaalphaalphaalphaalphaalphaalphaal
+
+tests/high_level/test_hardening_regressions.py:80: AssertionError
+_ test_named_alphabets_have_one_index_per_character[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] _
+
+charset = 'ascii'
+expected = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&\'()*+,-./:;<=>?@[\\]^_`{|}~'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda73f0230>
+
+    @pytest.mark.parametrize('charset, expected', [('alpha', string.ascii_letters),
+    	('ascii', string.ascii_letters + string.digits + string.punctuation)])
+    def test_named_alphabets_have_one_index_per_character(charset, expected, monkeypatch):
+    	value = engine()
+    	indices = iter(range(len(expected)))
+    	monkeypatch.setattr(value, 'next_int_range', lambda low, high: next(indices))
+>   	assert ''.join(value.next_string(1, charset) for _ in expected) == expected
+E    assert 'asciiasciias...sciiasciiasci' == 'abcdefghijkl...?@[\\]^_`{|}~'
+E      
+E      - abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+E      + asciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasciiasci
+
+tests/high_level/test_hardening_regressions.py:80: AssertionError
+__________________ test_duplicate_custom_alphabet_is_rejected __________________
+
+    def test_duplicate_custom_alphabet_is_rejected():
+>   	with pytest.raises(ValueError, match='unique'):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE ValueError
+
+tests/high_level/test_hardening_regressions.py:84: Failed
+___________ test_impossible_seed_integer_range_is_a_validation_error ___________
+
+    def test_impossible_seed_integer_range_is_a_validation_error():
+    	with pytest.raises(ValueError, match='512'):
+>   		seed().to_int_range(0, 1 << 512)
+
+tests/high_level/test_hardening_regressions.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <photorand.high_level.seed.PhotoRandSeed object at 0x7fcda73e88d0>
+min_val = 0, max_val = 134078079299425970...9946433649006084096
+
+    def to_int_range(self, min_val: int, max_val: int) -> int:
+    	"""
+    	Safely bounds the TRNG entropy using rejection sampling.
+    
+    	Because this is a pure TRNG with a strict 64-byte (512-bit) entropy limit,
+    	it cannot "redraw" a number if the initial sample falls into the modulo
+    	rejection zone. To preserve absolute cryptographic purity, no pseudo-random
+    	fallbacks are used. Instead, in the astronomically unlikely event of a
+    	rejection, a RuntimeError is raised.
+    
+    	The mathematical hard limit for absolute fairness is calculated as:
+    	Limit = 2^512 - (2^512 mod range_size)
+    
+    	(Note: 2^512 is approximately 1.34 x 10^154. Rejection only occurs if
+    	the sampled integer falls within the final incomplete modulo remainder).
+    
+    	Args:
+    		min_val (int): The lower bound (inclusive).
+    		max_val (int): The upper bound (inclusive).
+    
+    	Returns:
+    		int: A uniformly distributed random integer within [min_val, max_val].
+    
+    	Raises:
+    		ValueError: If max_val is less than min_val.
+    		RuntimeError: If the physical entropy falls into the rejection zone.
+    	"""
+    	range_size = max_val - min_val + 1
+    	if range_size <= 0:
+    		raise ValueError("max_val must be greater than or equal to min_val")
+    
+    	large_int = self.to_int()
+    
+    	# Calculate the mathematical boundary for a perfectly uniform distribution
+    	limit = (1 << 512) - ((1 << 512) % range_size)
+    
+    	if large_int < limit:
+    		return min_val + (large_int % range_size)
+>   	raise RuntimeError(
+    		f"TRNG Exhaustion: The physical entropy from the image fell into the "
+    		f"rejection zone (value >= {limit}). To maintain strict TRNG purity, "
+    		f"no PRNG fallback was used. Please extract a seed from a new image."
+    	)
+E    RuntimeError: TRNG Exhaustion: The physical entropy from the image fell into the rejection zone (value >= 0). To maintain strict TRNG purity, no PRNG fallback was used. Please extract a seed from a new image.
+
+src/photorand/high_level/seed.py:93: RuntimeError
+______ test_output_cannot_replace_input_even_through_alias[same-command0] ______
+
+command = ['extract', 'hex'], alias = 'same'
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda87bfe70>
+
+    @pytest.mark.parametrize('command', [['extract', 'hex'], ['generate', 'bytes']])
+    @pytest.mark.parametrize('alias', ['same', 'hardlink', 'symlink'])
+    def test_output_cannot_replace_input_even_through_alias(command, alias, tmp_path, monkeypatch):
+    	source = tmp_path / 'input.ARW'
+    	source.write_bytes(b'preserve this synthetic stand-in')
+    	out = source if alias == 'same' else tmp_path / 'alias.ARW'
+    	if alias == 'hardlink':
+    		os.link(source, out)
+    	elif alias == 'symlink':
+    		out.symlink_to(source)
+    	def unexpected_decode(*args, **kwargs):
+    		pytest.fail('Output collisions must be rejected before RAW decoding')
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', unexpected_decode)
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected_decode)
+    	with pytest.raises(SystemExit) as exc:
+>   		invoke(monkeypatch, [*command, '--from', str(source), '--out', str(out)])
+
+tests/cli/test_safety.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:15: in main
+    handle_extract(args, extract_parser)
+src/photorand/cli/extract.py:12: in handle_extract
+    seed = PhotoRandSeed(args.image_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp0/input.ARW',)
+kwargs = {}
+
+    def unexpected_decode(*args, **kwargs):
+>   	pytest.fail('Output collisions must be rejected before RAW decoding')
+E    Failed: Output collisions must be rejected before RAW decoding
+
+tests/cli/test_safety.py:31: Failed
+______ test_output_cannot_replace_input_even_through_alias[same-command1] ______
+
+command = ['generate', 'bytes'], alias = 'same'
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp1')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda73af4d0>
+
+    @pytest.mark.parametrize('command', [['extract', 'hex'], ['generate', 'bytes']])
+    @pytest.mark.parametrize('alias', ['same', 'hardlink', 'symlink'])
+    def test_output_cannot_replace_input_even_through_alias(command, alias, tmp_path, monkeypatch):
+    	source = tmp_path / 'input.ARW'
+    	source.write_bytes(b'preserve this synthetic stand-in')
+    	out = source if alias == 'same' else tmp_path / 'alias.ARW'
+    	if alias == 'hardlink':
+    		os.link(source, out)
+    	elif alias == 'symlink':
+    		out.symlink_to(source)
+    	def unexpected_decode(*args, **kwargs):
+    		pytest.fail('Output collisions must be rejected before RAW decoding')
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', unexpected_decode)
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected_decode)
+    	with pytest.raises(SystemExit) as exc:
+>   		invoke(monkeypatch, [*command, '--from', str(source), '--out', str(out)])
+
+tests/cli/test_safety.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:11: in handle_generate
+    engine = PhotoRandEngine(args.image_path, salt=not args.deterministic)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp1/input.ARW',)
+kwargs = {'salt': True}
+
+    def unexpected_decode(*args, **kwargs):
+>   	pytest.fail('Output collisions must be rejected before RAW decoding')
+E    Failed: Output collisions must be rejected before RAW decoding
+
+tests/cli/test_safety.py:31: Failed
+____ test_output_cannot_replace_input_even_through_alias[hardlink-command0] ____
+
+command = ['extract', 'hex'], alias = 'hardlink'
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp2')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda7220ae0>
+
+    @pytest.mark.parametrize('command', [['extract', 'hex'], ['generate', 'bytes']])
+    @pytest.mark.parametrize('alias', ['same', 'hardlink', 'symlink'])
+    def test_output_cannot_replace_input_even_through_alias(command, alias, tmp_path, monkeypatch):
+    	source = tmp_path / 'input.ARW'
+    	source.write_bytes(b'preserve this synthetic stand-in')
+    	out = source if alias == 'same' else tmp_path / 'alias.ARW'
+    	if alias == 'hardlink':
+    		os.link(source, out)
+    	elif alias == 'symlink':
+    		out.symlink_to(source)
+    	def unexpected_decode(*args, **kwargs):
+    		pytest.fail('Output collisions must be rejected before RAW decoding')
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', unexpected_decode)
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected_decode)
+    	with pytest.raises(SystemExit) as exc:
+>   		invoke(monkeypatch, [*command, '--from', str(source), '--out', str(out)])
+
+tests/cli/test_safety.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:15: in main
+    handle_extract(args, extract_parser)
+src/photorand/cli/extract.py:12: in handle_extract
+    seed = PhotoRandSeed(args.image_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp2/input.ARW',)
+kwargs = {}
+
+    def unexpected_decode(*args, **kwargs):
+>   	pytest.fail('Output collisions must be rejected before RAW decoding')
+E    Failed: Output collisions must be rejected before RAW decoding
+
+tests/cli/test_safety.py:31: Failed
+____ test_output_cannot_replace_input_even_through_alias[hardlink-command1] ____
+
+command = ['generate', 'bytes'], alias = 'hardlink'
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp3')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda7264890>
+
+    @pytest.mark.parametrize('command', [['extract', 'hex'], ['generate', 'bytes']])
+    @pytest.mark.parametrize('alias', ['same', 'hardlink', 'symlink'])
+    def test_output_cannot_replace_input_even_through_alias(command, alias, tmp_path, monkeypatch):
+    	source = tmp_path / 'input.ARW'
+    	source.write_bytes(b'preserve this synthetic stand-in')
+    	out = source if alias == 'same' else tmp_path / 'alias.ARW'
+    	if alias == 'hardlink':
+    		os.link(source, out)
+    	elif alias == 'symlink':
+    		out.symlink_to(source)
+    	def unexpected_decode(*args, **kwargs):
+    		pytest.fail('Output collisions must be rejected before RAW decoding')
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', unexpected_decode)
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected_decode)
+    	with pytest.raises(SystemExit) as exc:
+>   		invoke(monkeypatch, [*command, '--from', str(source), '--out', str(out)])
+
+tests/cli/test_safety.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:11: in handle_generate
+    engine = PhotoRandEngine(args.image_path, salt=not args.deterministic)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp3/input.ARW',)
+kwargs = {'salt': True}
+
+    def unexpected_decode(*args, **kwargs):
+>   	pytest.fail('Output collisions must be rejected before RAW decoding')
+E    Failed: Output collisions must be rejected before RAW decoding
+
+tests/cli/test_safety.py:31: Failed
+____ test_output_cannot_replace_input_even_through_alias[symlink-command0] _____
+
+command = ['extract', 'hex'], alias = 'symlink'
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp4')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda7267110>
+
+    @pytest.mark.parametrize('command', [['extract', 'hex'], ['generate', 'bytes']])
+    @pytest.mark.parametrize('alias', ['same', 'hardlink', 'symlink'])
+    def test_output_cannot_replace_input_even_through_alias(command, alias, tmp_path, monkeypatch):
+    	source = tmp_path / 'input.ARW'
+    	source.write_bytes(b'preserve this synthetic stand-in')
+    	out = source if alias == 'same' else tmp_path / 'alias.ARW'
+    	if alias == 'hardlink':
+    		os.link(source, out)
+    	elif alias == 'symlink':
+    		out.symlink_to(source)
+    	def unexpected_decode(*args, **kwargs):
+    		pytest.fail('Output collisions must be rejected before RAW decoding')
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', unexpected_decode)
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected_decode)
+    	with pytest.raises(SystemExit) as exc:
+>   		invoke(monkeypatch, [*command, '--from', str(source), '--out', str(out)])
+
+tests/cli/test_safety.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:15: in main
+    handle_extract(args, extract_parser)
+src/photorand/cli/extract.py:12: in handle_extract
+    seed = PhotoRandSeed(args.image_path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp4/input.ARW',)
+kwargs = {}
+
+    def unexpected_decode(*args, **kwargs):
+>   	pytest.fail('Output collisions must be rejected before RAW decoding')
+E    Failed: Output collisions must be rejected before RAW decoding
+
+tests/cli/test_safety.py:31: Failed
+____ test_output_cannot_replace_input_even_through_alias[symlink-command1] _____
+
+command = ['generate', 'bytes'], alias = 'symlink'
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp5')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda72185d0>
+
+    @pytest.mark.parametrize('command', [['extract', 'hex'], ['generate', 'bytes']])
+    @pytest.mark.parametrize('alias', ['same', 'hardlink', 'symlink'])
+    def test_output_cannot_replace_input_even_through_alias(command, alias, tmp_path, monkeypatch):
+    	source = tmp_path / 'input.ARW'
+    	source.write_bytes(b'preserve this synthetic stand-in')
+    	out = source if alias == 'same' else tmp_path / 'alias.ARW'
+    	if alias == 'hardlink':
+    		os.link(source, out)
+    	elif alias == 'symlink':
+    		out.symlink_to(source)
+    	def unexpected_decode(*args, **kwargs):
+    		pytest.fail('Output collisions must be rejected before RAW decoding')
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', unexpected_decode)
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected_decode)
+    	with pytest.raises(SystemExit) as exc:
+>   		invoke(monkeypatch, [*command, '--from', str(source), '--out', str(out)])
+
+tests/cli/test_safety.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:11: in handle_generate
+    engine = PhotoRandEngine(args.image_path, salt=not args.deterministic)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_cannot_replace_inp5/input.ARW',)
+kwargs = {'salt': True}
+
+    def unexpected_decode(*args, **kwargs):
+>   	pytest.fail('Output collisions must be rejected before RAW decoding')
+E    Failed: Output collisions must be rejected before RAW decoding
+
+tests/cli/test_safety.py:31: Failed
+_______________ test_output_race_cannot_truncate_new_destination _______________
+
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_output_race_cannot_trunca0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda721a4c0>
+
+    def test_output_race_cannot_truncate_new_destination(tmp_path, monkeypatch):
+    	out = tmp_path / 'output.txt'
+    	def init(*args, **kwargs):
+    		out.write_text('created after validation')
+    		return SimpleNamespace(to_hex_string=lambda: 'result')
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', init)
+>   	with pytest.raises(SystemExit):
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+E    Failed: DID NOT RAISE SystemExit
+
+tests/cli/test_safety.py:46: Failed
+____________ test_new_output_is_private_even_with_permissive_umask _____________
+
+tmp_path = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_new_output_is_private_eve0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda728de50>
+
+    @pytest.mark.skipif(os.name != 'posix', reason='POSIX mode permissions')
+    def test_new_output_is_private_even_with_permissive_umask(tmp_path, monkeypatch):
+    	out = tmp_path / 'secret.txt'
+    	monkeypatch.setattr('photorand.cli.extract.PhotoRandSeed', lambda *a: SimpleNamespace(to_hex_string=lambda: 'value'))
+    	old = os.umask(0)
+    	try:
+    		invoke(monkeypatch, ['extract', 'hex', '--from', 'mock.ARW', '--out', str(out)])
+    	finally:
+    		os.umask(old)
+    	assert out.read_text() == 'value\n'
+>   	assert stat.S_IMODE(out.stat().st_mode) == 0o600
+E    AssertionError: assert 438 == 384
+E     +  where 438 = <built-in function S_IMODE>(33206)
+E     +    where <built-in function S_IMODE> = stat.S_IMODE
+E     +    and   33206 = os.stat_result(st_mode=33206, st_ino=27232854, st_dev=53, st_nlink=1, st_uid=1000, st_gid=1000, st_size=6, st_atime=1796575536, st_mtime=1796575536, st_ctime=1796575536).st_mode
+E     +      where os.stat_result(st_mode=33206, st_ino=27232854, st_dev=53, st_nlink=1, st_uid=1000, st_gid=1000, st_size=6, st_atime=1796575536, st_mtime=1796575536, st_ctime=1796575536) = stat()
+E     +        where stat = PosixPath('/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/tmp/pytest-of-daniel/pytest-1/test_new_output_is_private_eve0/secret.txt').stat
+
+tests/cli/test_safety.py:61: AssertionError
+________ test_invalid_generation_arguments_fail_before_decoding[extra0] ________
+
+extra = ['--count', '-1']
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda728e8f0>
+
+    @pytest.mark.parametrize('extra', [['--count', '-1'], ['--length', '-1'], ['--length', 'nope']])
+    def test_invalid_generation_arguments_fail_before_decoding(extra, monkeypatch):
+    	def unexpected(*args, **kwargs):
+    		pytest.fail('Invalid arguments must be rejected before decoding')
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected)
+    	with pytest.raises(SystemExit):
+>   		invoke(monkeypatch, ['generate', 'bytes', '--from', 'mock.ARW', *extra])
+
+tests/cli/test_safety.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:11: in handle_generate
+    engine = PhotoRandEngine(args.image_path, salt=not args.deterministic)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('mock.ARW',), kwargs = {'salt': True}
+
+    def unexpected(*args, **kwargs):
+>   	pytest.fail('Invalid arguments must be rejected before decoding')
+E    Failed: Invalid arguments must be rejected before decoding
+
+tests/cli/test_safety.py:67: Failed
+________ test_invalid_generation_arguments_fail_before_decoding[extra1] ________
+
+extra = ['--length', '-1']
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda7224c20>
+
+    @pytest.mark.parametrize('extra', [['--count', '-1'], ['--length', '-1'], ['--length', 'nope']])
+    def test_invalid_generation_arguments_fail_before_decoding(extra, monkeypatch):
+    	def unexpected(*args, **kwargs):
+    		pytest.fail('Invalid arguments must be rejected before decoding')
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', unexpected)
+    	with pytest.raises(SystemExit):
+>   		invoke(monkeypatch, ['generate', 'bytes', '--from', 'mock.ARW', *extra])
+
+tests/cli/test_safety.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:11: in handle_generate
+    engine = PhotoRandEngine(args.image_path, salt=not args.deterministic)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = ('mock.ARW',), kwargs = {'salt': True}
+
+    def unexpected(*args, **kwargs):
+>   	pytest.fail('Invalid arguments must be rejected before decoding')
+E    Failed: Invalid arguments must be rejected before decoding
+
+tests/cli/test_safety.py:67: Failed
+_ test_cli_named_alphabet_uses_real_engine[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ] _
+
+charset = 'alpha'
+expected = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda72c01d0>
+capsys = <_pytest.capture.CaptureFixture object at 0x7fcdfb263230>
+
+    @pytest.mark.parametrize('charset, expected', [('alpha', string.ascii_letters),
+    	('ascii', string.ascii_letters + string.digits + string.punctuation)])
+    def test_cli_named_alphabet_uses_real_engine(charset, expected, monkeypatch, capsys):
+    	value = PhotoRandEngine(SimpleNamespace(to_bytes=lambda: bytes(range(64))), salt=False)
+    	candidates = iter(range(len(expected)))
+    	monkeypatch.setattr(value, '_get_bytes', lambda n: next(candidates).to_bytes(n, 'big'))
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', lambda *a, **k: value)
+>   	invoke(monkeypatch, ['generate', 'string', '--from', 'mock.ARW', '--charset', charset, '-l', '1', '-n', str(len(expected))])
+
+tests/cli/test_safety.py:80: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:59: in handle_generate
+    engine.next_string(length if length else 16, actual_charset)
+src/photorand/high_level/engine.py:154: in next_string
+    val = self.next_int_range(0, max_val)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/photorand/high_level/engine.py:111: in next_int_range
+    raw_bytes = self._get_bytes(num_bytes)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 1
+
+>   monkeypatch.setattr(value, '_get_bytes', lambda n: next(candidates).to_bytes(n, 'big'))
+                                                       ^^^^^^^^^^^^^^^^
+E   StopIteration
+
+tests/cli/test_safety.py:78: StopIteration
+_ test_cli_named_alphabet_uses_real_engine[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~] _
+
+charset = 'ascii'
+expected = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&\'()*+,-./:;<=>?@[\\]^_`{|}~'
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda7236ac0>
+capsys = <_pytest.capture.CaptureFixture object at 0x7fcda73befd0>
+
+    @pytest.mark.parametrize('charset, expected', [('alpha', string.ascii_letters),
+    	('ascii', string.ascii_letters + string.digits + string.punctuation)])
+    def test_cli_named_alphabet_uses_real_engine(charset, expected, monkeypatch, capsys):
+    	value = PhotoRandEngine(SimpleNamespace(to_bytes=lambda: bytes(range(64))), salt=False)
+    	candidates = iter(range(len(expected)))
+    	monkeypatch.setattr(value, '_get_bytes', lambda n: next(candidates).to_bytes(n, 'big'))
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', lambda *a, **k: value)
+>   	invoke(monkeypatch, ['generate', 'string', '--from', 'mock.ARW', '--charset', charset, '-l', '1', '-n', str(len(expected))])
+
+tests/cli/test_safety.py:80: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:59: in handle_generate
+    engine.next_string(length if length else 16, actual_charset)
+src/photorand/high_level/engine.py:154: in next_string
+    val = self.next_int_range(0, max_val)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/photorand/high_level/engine.py:111: in next_int_range
+    raw_bytes = self._get_bytes(num_bytes)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+n = 1
+
+>   monkeypatch.setattr(value, '_get_bytes', lambda n: next(candidates).to_bytes(n, 'big'))
+                                                       ^^^^^^^^^^^^^^^^
+E   StopIteration
+
+tests/cli/test_safety.py:78: StopIteration
+______________ test_invalid_range_reports_error_without_traceback ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fcda72a7a10>
+capsys = <_pytest.capture.CaptureFixture object at 0x7fcda73bead0>
+
+    def test_invalid_range_reports_error_without_traceback(monkeypatch, capsys):
+    	monkeypatch.setattr('photorand.cli.generate.PhotoRandEngine', lambda *a, **k: PhotoRandEngine(SimpleNamespace(to_bytes=lambda: bytes(64)), salt=False))
+    	with pytest.raises(SystemExit):
+>   		invoke(monkeypatch, ['generate', 'int-range', '--from', 'mock.ARW', '--min', '2', '--max', '1'])
+
+tests/cli/test_safety.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/cli/test_safety.py:17: in invoke
+    main()
+src/photorand/cli/main.py:17: in main
+    handle_generate(args, generate_parser)
+src/photorand/cli/generate.py:65: in handle_generate
+    str(engine.next_int_range(args.min, args.max)) for _ in range(args.count)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <photorand.high_level.engine.PhotoRandEngine object at 0x7fcda725e360>
+min_val = 2, max_val = 1
+
+    def next_int_range(self, min_val: int, max_val: int) -> int:
+    	"""
+    	Generates a random integer within the range [min_val, max_val] (inclusive).
+    
+    	Args:
+    		min_val (int): The lower bound of the range.
+    		max_val (int): The upper bound of the range.
+    
+    	Returns:
+    		int: A random integer.
+    	"""
+    	range_size = max_val - min_val + 1
+    	if range_size <= 0:
+>   		raise ValueError("max_val must be greater than or equal to min_val")
+E     ValueError: max_val must be greater than or equal to min_val
+
+src/photorand/high_level/engine.py:104: ValueError
+=========================== short test summary info ============================
+FAILED tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[engine-next_float_range]
+FAILED tests/high_level/test_hardening_regressions.py::test_scaled_float_excludes_upper_endpoint[seed-to_float_range]
+FAILED tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[engine-next_float_range]
+FAILED tests/high_level/test_hardening_regressions.py::test_scaled_float_does_not_overflow_finite_bounds[seed-to_float_range]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds0]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds1]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds2]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[engine-next_float_range-bounds3]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds0]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds1]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds2]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonfinite_float_bounds_are_rejected[seed-to_float_range-bounds3]
+FAILED tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds0]
+FAILED tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds1]
+FAILED tests/high_level/test_hardening_regressions.py::test_float_range_adjacent_and_extreme_bounds[bounds2]
+FAILED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>0]
+FAILED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>1]
+FAILED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>2]
+FAILED tests/high_level/test_hardening_regressions.py::test_negative_sizes_are_rejected[<lambda>3]
+FAILED tests/high_level/test_hardening_regressions.py::test_negative_low_level_expansion_is_rejected
+FAILED tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[0]
+FAILED tests/high_level/test_hardening_regressions.py::test_nonpositive_grid_spacing_is_rejected[-1]
+FAILED tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ]
+FAILED tests/high_level/test_hardening_regressions.py::test_named_alphabets_have_one_index_per_character[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~]
+FAILED tests/high_level/test_hardening_regressions.py::test_duplicate_custom_alphabet_is_rejected
+FAILED tests/high_level/test_hardening_regressions.py::test_impossible_seed_integer_range_is_a_validation_error
+FAILED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command0]
+FAILED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[same-command1]
+FAILED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command0]
+FAILED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[hardlink-command1]
+FAILED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command0]
+FAILED tests/cli/test_safety.py::test_output_cannot_replace_input_even_through_alias[symlink-command1]
+FAILED tests/cli/test_safety.py::test_output_race_cannot_truncate_new_destination
+FAILED tests/cli/test_safety.py::test_new_output_is_private_even_with_permissive_umask
+FAILED tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra0]
+FAILED tests/cli/test_safety.py::test_invalid_generation_arguments_fail_before_decoding[extra1]
+FAILED tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[alpha-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ]
+FAILED tests/cli/test_safety.py::test_cli_named_alphabet_uses_real_engine[ascii-abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~]
+FAILED tests/cli/test_safety.py::test_invalid_range_reports_error_without_traceback
+========================= 39 failed, 1 passed in 0.22s =========================

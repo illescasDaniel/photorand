@@ -1,0 +1,6 @@
+
+research/photorand-validation/tests/test_bit_chain.py::test_redundant_bits_do_not_give_oracle_whole_nibble_prediction PASSED [ 33%]
+research/photorand-validation/tests/test_bit_chain.py::test_bit_chain_selection_does_not_use_test_targets PASSED [ 66%]
+research/photorand-validation/tests/test_bit_chain.py::test_known_constant_bits_have_valid_finite_joint_loss PASSED [100%]
+
+============================== 3 passed in 0.08s ===============================

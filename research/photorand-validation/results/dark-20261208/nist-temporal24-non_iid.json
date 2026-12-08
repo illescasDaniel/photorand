@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/SP800-90B_EntropyAssessment/cpp/ea_non_iid",
+    "-i",
+    "-a",
+    "/home/daniel/Projects/Code/Python/photorand/research/photorand-validation/data/dark-20261208/temporal24-default-symbols.bin",
+    "4"
+  ],
+  "returncode": 0,
+  "seconds": 2.0649855920000846,
+  "revision": "87c104d0ed4cbc96103e7b8b38d6f2c7e0a6b289",
+  "input_sha256": "25dc3d9a80561ce7460464cac3b1d60b6b51d349e83400088680215cd65473fa",
+  "symbols": 143640,
+  "undersized_for_90B": true,
+  "log_sha256": "89029f073b1b7105c0f0bdfd45bd46d3c8c3806412028686cd6a1dc3f41123fc",
+  "limitation": "Below one million symbols; exploratory output only, not an admissible source entropy estimate. Uncalibrated source/restart model. A zero exit status is not an IID test pass or certification."
+}

@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-08T12:57:43.066881+00:00",
+  "status": "Post-hoc explanatory follow-up after the seven-model run; not an independent holdout confirmation. Motivated by the gap between joint nibble and separate-bit statistics.",
+  "split": "Reuse frozen chronological train/validation/test partitions from protocol.json; no source files or production extractor changes.",
+  "models": [
+    "global",
+    "lower_bits",
+    "lower_bits_and_previous_nibble"
+  ],
+  "fit": "Global/lower-bit tables use all training frames; previous-frame contexts start at index1. Beta(0.5,0.5) smoothing per context. No test adaptation.",
+  "selection": "Lowest validation binary log loss, separately per bit. Report selected test accuracy/loss and all candidate results.",
+  "side_information": "Predict bit i after disclosing only bits0..i-1 of the current nibble; previous-nibble model also knows the previous frame at that position. This evaluates dependence within the nibble, not prediction of an undisclosed whole nibble from its own target bits.",
+  "joint": "Enumerate all16 candidate nibbles and multiply the selected binary conditional distributions. Check normalization, then score the undisclosed whole nibble separately. Sum realized binary losses equals joint negative log likelihood.",
+  "interpretation": "Empirical conditional prediction and cross-entropy, not a min-entropy lower bound or physical attribution."
+}

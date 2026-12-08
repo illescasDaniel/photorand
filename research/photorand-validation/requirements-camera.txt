@@ -1,0 +1,4 @@
+# Optional USB acquisition only; validated on Python 3.11.18, Linux x86_64.
+# The tested manylinux wheel bundles libgphoto2 2.5.34.
+# Keep this separate from production and analysis dependencies.
+gphoto2==2.6.4

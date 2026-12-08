@@ -1,0 +1,17 @@
+[
+  {
+    "name": "empty",
+    "bytes": 0,
+    "result": "ValueError"
+  },
+  {
+    "name": "truncated_arw",
+    "bytes": 4096,
+    "result": "ValueError"
+  },
+  {
+    "name": "fake_raw",
+    "bytes": 2100,
+    "result": "ValueError"
+  }
+]

@@ -1,36 +1,40 @@
+from .._validation import float_bounds, integer_range, scale_unit_float
 from ..logger import logger
-from ..low_level.generate import generate_true_random_number
+from ..low_level.assess import read_assessed_source
 
 
 class PhotoRandSeed:
 	"""
-	True Random Number Generator (TRNG) interface.
+	Deterministic 64-byte SHA3-512 digest of the whole RAW frame.
 
-	This class extracts physical entropy (photon and thermal noise) from a RAW image file
-	to create a pure, unbiased 64-byte seed. It serves as the primary source of true
-	entropy for cryptographic operations.
+	It is as unpredictable as the frame is private and noisy; pass health_reference
+	to measure that against a second shot. The same source gives the same digest;
+	conversions do not gather new randomness. Do not use a public source as a secret.
 	"""
 
-	def __init__(self, image_path: str):
+	def __init__(self, image_path: str, health_reference: str | None = None):
 		"""
-		Initialize the TRNG by ingesting a RAW image and extracting entropy.
+		Initialize the camera digest from a decoded RAW image.
 
 		Args:
-			image_path (str): Path to the RAW image file.
+			image_path (str): Path to the RAW image file. The whole frame is hashed.
+			health_reference (str | None): Optional second shot taken at the same
+				settings. When given, the source is refused unless enough pixels
+				differ between the two; the result is kept in assessment.health.
 		"""
-		logger.info(f"[PhotoRandSeed] Extracting TRNG entropy from: {image_path}")
+		logger.info(f"[PhotoRandSeed] Computing camera digest from: {image_path}")
 
 		# Reuse existing lower-level functions
-		self._raw_seed = generate_true_random_number(image_path)
+		self._raw_seed, self.assessment = read_assessed_source(image_path, health_reference)
 
 		logger.info("[PhotoRandSeed] Successfully generated 64-byte seed.")
 
 	def to_bytes(self) -> bytes:
 		"""
-		Returns the pure 64-byte seed.
+		Return the fixed 64-byte camera digest.
 
 		Returns:
-			bytes: The 64-byte TRNG seed.
+			bytes: The 64-byte camera digest.
 		"""
 		return self._raw_seed
 
@@ -54,19 +58,11 @@ class PhotoRandSeed:
 
 	def to_int_range(self, min_val: int, max_val: int) -> int:
 		"""
-		Safely bounds the TRNG entropy using rejection sampling.
+		Map the fixed digest using rejection before modulo reduction.
 
-		Because this is a pure TRNG with a strict 64-byte (512-bit) entropy limit,
-		it cannot "redraw" a number if the initial sample falls into the modulo
-		rejection zone. To preserve absolute cryptographic purity, no pseudo-random
-		fallbacks are used. Instead, in the astronomically unlikely event of a
-		rejection, a RuntimeError is raised.
-
-		The mathematical hard limit for absolute fairness is calculated as:
-		Limit = 2^512 - (2^512 mod range_size)
-
-		(Note: 2^512 is approximately 1.34 x 10^154. Rejection only occurs if
-		the sampled integer falls within the final incomplete modulo remainder).
+		Uniformity is conditional on a uniform 512-bit digest and acceptance;
+		neither premise is a physical-source guarantee. The digest cannot redraw.
+		Rejection can approach one half for very large representable ranges.
 
 		Args:
 			min_val (int): The lower bound (inclusive).
@@ -77,11 +73,11 @@ class PhotoRandSeed:
 
 		Raises:
 			ValueError: If max_val is less than min_val.
-			RuntimeError: If the physical entropy falls into the rejection zone.
+			RuntimeError: If the fixed digest falls into the rejection zone.
 		"""
-		range_size = max_val - min_val + 1
-		if range_size <= 0:
-			raise ValueError("max_val must be greater than or equal to min_val")
+		range_size = integer_range(min_val, max_val)
+		if range_size > 1 << 512:
+			raise ValueError("range cannot exceed the 512-bit digest representation")
 
 		large_int = self.to_int()
 
@@ -91,14 +87,13 @@ class PhotoRandSeed:
 		if large_int < limit:
 			return min_val + (large_int % range_size)
 		raise RuntimeError(
-			f"TRNG Exhaustion: The physical entropy from the image fell into the "
-			f"rejection zone (value >= {limit}). To maintain strict TRNG purity, "
-			f"no PRNG fallback was used. Please extract a seed from a new image."
+			f"The fixed camera digest is in the rejection zone (value >= {limit}). "
+			f"Repeating this conversion cannot redraw a value."
 		)
 
 	def to_bool(self) -> bool:
 		"""
-		Converts the exact pure TRNG seed into a single boolean value.
+		Convert one bit of the fixed digest into a boolean.
 
 		Returns:
 			bool: True or False.
@@ -107,7 +102,7 @@ class PhotoRandSeed:
 
 	def to_float(self) -> float:
 		"""
-		Converts the TRNG seed into a floating point number between 0.0 (inclusive) and 1.0 (exclusive).
+		Converts the fixed digest into a floating point number between 0.0 (inclusive) and 1.0 (exclusive).
 
 		Returns:
 			float: Random float in [0.0, 1.0).
@@ -116,11 +111,11 @@ class PhotoRandSeed:
 		val = int.from_bytes(self._raw_seed[:7], byteorder="big") >> 3
 
 		# Divide by 2^53 for exact, zero-rounding-error floating point math
-		return val * (2.0 ** -53)
+		return val * (2.0**-53)
 
 	def to_float_range(self, min_val: float, max_val: float) -> float:
 		"""
-		Converts the TRNG seed into a floating point number within [min_val, max_val) (half-open).
+		Converts the fixed digest into a floating point number within [min_val, max_val) (half-open).
 
 		Args:
 			min_val (float): Lower bound (inclusive).
@@ -132,8 +127,7 @@ class PhotoRandSeed:
 		Raises:
 			ValueError: If max_val is less than min_val.
 		"""
-		if max_val < min_val:
-			raise ValueError("max_val must be greater than or equal to min_val")
-
-		factor = self.to_float()
-		return min_val + (factor * (max_val - min_val))
+		lower, upper = float_bounds(min_val, max_val)
+		if lower == upper:
+			return lower
+		return scale_unit_float(self.to_float(), lower, upper)

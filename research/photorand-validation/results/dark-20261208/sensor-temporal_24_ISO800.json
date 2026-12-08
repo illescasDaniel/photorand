@@ -1,0 +1,196 @@
+{
+  "module": "temporal_24",
+  "iso": "800",
+  "shutterspeed": "1/60",
+  "frames": 24,
+  "shape": [
+    4024,
+    6048
+  ],
+  "percentiles": [
+    0,
+    1,
+    25,
+    50,
+    75,
+    99,
+    99.9,
+    100
+  ],
+  "mean_percentiles": [
+    0.0,
+    511.0,
+    511.91666666666663,
+    512.1666666666666,
+    512.4166666666667,
+    513.2499999999999,
+    514.875,
+    954.9583333333334
+  ],
+  "variance_percentiles": [
+    0.0,
+    0.956521739130428,
+    1.7391304347826115,
+    2.2318840579710386,
+    2.927536231884059,
+    30.78079710144916,
+    127.23913043478268,
+    883.9112318840586
+  ],
+  "observed_constant_pixels": 171,
+  "brightest_temporal_mean_positions": [
+    {
+      "row": 2952,
+      "column": 6039,
+      "temporal_mean_raw_code": 954.9583333333334,
+      "temporal_variance_raw_codes2": 532.5634057971016
+    },
+    {
+      "row": 1744,
+      "column": 6033,
+      "temporal_mean_raw_code": 563.6250000000001,
+      "temporal_variance_raw_codes2": 75.72282608695642
+    },
+    {
+      "row": 1835,
+      "column": 1332,
+      "temporal_mean_raw_code": 555.6250000000001,
+      "temporal_variance_raw_codes2": 24.853260869565243
+    },
+    {
+      "row": 3756,
+      "column": 1069,
+      "temporal_mean_raw_code": 549.2916666666666,
+      "temporal_variance_raw_codes2": 34.389492753623166
+    },
+    {
+      "row": 979,
+      "column": 6032,
+      "temporal_mean_raw_code": 546.2083333333334,
+      "temporal_variance_raw_codes2": 52.43297101449266
+    },
+    {
+      "row": 3511,
+      "column": 660,
+      "temporal_mean_raw_code": 545.5833333333334,
+      "temporal_variance_raw_codes2": 27.905797101449252
+    },
+    {
+      "row": 3652,
+      "column": 5129,
+      "temporal_mean_raw_code": 542.9166666666667,
+      "temporal_variance_raw_codes2": 59.90579710144926
+    },
+    {
+      "row": 3190,
+      "column": 365,
+      "temporal_mean_raw_code": 542.0416666666667,
+      "temporal_variance_raw_codes2": 42.30253623188388
+    },
+    {
+      "row": 3415,
+      "column": 1848,
+      "temporal_mean_raw_code": 541.9583333333333,
+      "temporal_variance_raw_codes2": 31.954710144927493
+    },
+    {
+      "row": 3891,
+      "column": 2689,
+      "temporal_mean_raw_code": 540.8333333333334,
+      "temporal_variance_raw_codes2": 32.05797101449266
+    },
+    {
+      "row": 2935,
+      "column": 455,
+      "temporal_mean_raw_code": 539.9166666666667,
+      "temporal_variance_raw_codes2": 70.5144927536226
+    },
+    {
+      "row": 2355,
+      "column": 5441,
+      "temporal_mean_raw_code": 539.1666666666666,
+      "temporal_variance_raw_codes2": 61.53623188405817
+    },
+    {
+      "row": 3523,
+      "column": 1388,
+      "temporal_mean_raw_code": 537.7916666666667,
+      "temporal_variance_raw_codes2": 53.302536231884105
+    },
+    {
+      "row": 3883,
+      "column": 2683,
+      "temporal_mean_raw_code": 537.25,
+      "temporal_variance_raw_codes2": 24.195652173913018
+    },
+    {
+      "row": 2028,
+      "column": 2974,
+      "temporal_mean_raw_code": 537.2083333333334,
+      "temporal_variance_raw_codes2": 33.737318840579626
+    },
+    {
+      "row": 2126,
+      "column": 3516,
+      "temporal_mean_raw_code": 537.1249999999999,
+      "temporal_variance_raw_codes2": 34.72282608695649
+    },
+    {
+      "row": 3297,
+      "column": 3395,
+      "temporal_mean_raw_code": 537.0416666666667,
+      "temporal_variance_raw_codes2": 56.91123188405775
+    },
+    {
+      "row": 2552,
+      "column": 5545,
+      "temporal_mean_raw_code": 536.7916666666666,
+      "temporal_variance_raw_codes2": 62.86775362318829
+    },
+    {
+      "row": 3911,
+      "column": 3569,
+      "temporal_mean_raw_code": 536.6666666666667,
+      "temporal_variance_raw_codes2": 32.666666666666664
+    },
+    {
+      "row": 2668,
+      "column": 1842,
+      "temporal_mean_raw_code": 536.6666666666666,
+      "temporal_variance_raw_codes2": 31.53623188405787
+    }
+  ],
+  "phase_variance_medians": {
+    "00": 2.3025362318840474,
+    "01": 2.2826086956521734,
+    "10": 2.2608695652174355,
+    "11": 2.079710144927526
+  },
+  "source_hashes": [
+    "17c77fefda0d8fa50a904854c59eacadc68cd2b5a49904dfc13ba34158b961f5",
+    "b92f9e925250f3853c9904495cf9f6b91bf694a6eda51aa6c818a05183b61b76",
+    "7c4b573cce468cc7a7a1b366f109077768e1993010fc7c6f0d20e2a94cb0917d",
+    "724dd51e7eff38c83abe0f4c9766e01a1c17c3be8a21db02a0da4ace591bfd83",
+    "bcb32bea7f72dc35243ed8107cd70a5c2ef7c2e61cc5e6d29d8e8c9afc5e81b4",
+    "30ab572b5d02a581682d86131078a8eecafc54d08aacfb6bd715b2441891d30f",
+    "fc73c9817249d8bd362ecae4d8412f99dc22d0dbfdba248e7831bc9ddd589592",
+    "c254d1d61dd233d4514feeeba6c9eb8ae012589555cea682b133c9abad11bec9",
+    "f9d3cf589c215f2d2b8fb8a4b6c9d7e3098804288b1202b752867c18406de77e",
+    "d0c795cc6d2f5fd357a5a9ff0372326d94a041a30344fc4ec94367487ef4c6a7",
+    "1c2ac968354e7b306bd84a8d5c7303604e93ad3531ca7a69811d46d0b9b0fa4e",
+    "7553ca941b7cb4f2a7c319fa9c6bf43fe730a85e699b97469f1bd2447cb24b9e",
+    "07729b152d7a7fc7a2dcd82cdfc09207fb50f168d83879ecc42c42bafb0435b0",
+    "5b9c4daa83013d75295ca34f2b152d69aa6a875c9fd8d5382812b00f650df032",
+    "5c00691680bd21b72ceed4d33a9319ab6b60d518bd5a4727a9061109e5399e7f",
+    "ddde6f525353ae885d50f1377d4332ca57aeaafa13781f77a061a74e84204cc2",
+    "f8710f1d05efb969ebe2f47b2ca1cab975f8940687282ce0793d787f3abc6fce",
+    "f72bff86cfb03c5d60143d0b4a7275a7e95951e419b22c47c526f2e98460b870",
+    "f38df1bf4975c95f7448cef032dfb94bf0ffb3f85b4cf2e5f645253f61109deb",
+    "e2c10b39e46e401b5edaa52ff2ca83e15efa4256c85d1b90725017b24eba034a",
+    "f8d28a4c31455f93bab9762e114fc42604befbd846c479ceb4b4acc2899ca591",
+    "5d7b8ee05af2a0f8146b2fb321896af903a4ecc58e42d846bca80fd00e16b880",
+    "a554345c4317870fa45ce2a6a0e3aa51a7cfe5eecfd4f956e54c7af511367110",
+    "a6b080d43b497e14275090fd6eb5b886100fa4a429282009f79b8a336619213f"
+  ],
+  "note": "Decoded RAW-code units, not calibrated electrons or direct ADC output. Persistent bright positions are candidates, not identified hardware defects. Pixels/timepoints are not assumed independent; sensor temperature unknown."
+}

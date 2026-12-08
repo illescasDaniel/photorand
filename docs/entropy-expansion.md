@@ -1,39 +1,36 @@
-# The CSPRNG Mechanism: Entropy Expansion
+# Random generation contracts
 
-This document explains how the physical seed generated via [`photorand`'s extraction process](entropy-extraction.md) is expanded into a continuous, high-volume stream of cryptographically secure random data.
+Version 2 separates OS-backed values from reproducible camera-only expansion. The [historical report](../research/photorand-validation/IMPLEMENTATION_REVIEW.md) describes the version-1 counter, salt, replay and fork defects; those results have not been rewritten.
 
-## The Need for Expansion
+## Secure default
 
-While direct physical extraction produces high-quality true randomness, harvesting large volumes (megabytes or gigabytes) directly from a camera sensor is slow and computationally expensive.
+For the 64-byte camera context C, fixed at construction, and request length n:
 
-To solve this, we use a **CSPRNG** (Cryptographically Secure Pseudo-Random Number Generator). The CSPRNG takes a small, high-entropy "seed" from the photorand and expands it into an effectively infinite stream of bytes that is computationally indistinguishable from true randomness.
-
-## The Expansion Engine: ChaCha20
-
-This project uses the **ChaCha20** stream cipher as its expansion core.
-
-### Why ChaCha20?
-*   **Security**: ChaCha20 is a modern, high-security cipher designed by Daniel J. Bernstein. It is widely used in protocols like TLS 1.3 and SSH.
-*   **Performance**: It is exceptionally fast in software implementations and does not require specialized hardware acceleration (like AES-NI) to be efficient.
-*   **No State Leakage**: Unlike some older PRNGs, a CSPRNG based on a modern stream cipher ensures that even if part of the output is compromised, it is computationally impossible to determine past or future outputs.
-
-## Implementation Details (`low_level/csprng.py`)
-
-1.  **Seeding**: The 64-byte output from the photorand is used to initialize the cipher.
-    *   The first **32 bytes** (256 bits) are used as the **Key**.
-    *   The next **16 bytes** (128 bits) are used as the **Nonce** (Initialization Vector).
-2.  **Keystream Generation**: To generate random bytes, we encrypt a stream of null bytes (`0x00`).
-3.  **Result**: The resulting "encrypted" output is a pure keystream of cryptographically secure pseudo-random bytes.
-
-## Usage in the CLI
-
-When you run the `generate` command:
-```bash
-python -m photorand generate <image_path> [options]
+```text
+mask = SHAKE256(b"PhotoRand/v2/secure-mask\0" || uint64_be(len(C)) || C).digest(n)
+fresh = os.urandom(n)
+output = fresh XOR mask
 ```
-The tool first runs the photorand process to get a fresh 64-byte seed and then uses this seed to drive the ChaCha20 expander to provide as much data as requested.
 
-## Security Properties
+Mask computation precedes OS acquisition. Each nonempty byte call obtains exactly n fresh OS bytes; empty calls return empty. Mask or OS errors, wrong lengths and wrong types fail closed. No clock/PID input, cached secret seed, cipher state or fallback is used. Known-mask XOR preserves the independent OS security assumption; it does not establish camera entropy or repair a compromised OS. Secure split/whole requests need not produce matching prefixes.
 
-*   **Prediction Resistance**: Given any amount of output from the generator, an adversary with unlimited time but limited classical computing power cannot predict the next bit better than a coin flip (50/50).
-*   **Backtracking Resistance**: If the internal state of the generator is compromised at a certain point, previous outputs remain secure.
+## Deterministic research mode
+
+```text
+material = SHAKE256(b"PhotoRand/v2/deterministic-chacha20\0" || uint64_be(len(C)) || C).digest(44)
+key = material[:32]
+nonce = material[32:44]
+cipher_parameter = uint32_le(0) || nonce
+```
+
+All 64 digest bytes affect derivation. `cryptography>=50.0.2` supplies the IETF 32-bit counter / 96-bit nonce contract. The initial counter is zero, with 64-byte blocks and a maximum 2**32 * 64 bytes. A lock serializes byte reads; rejected conversion candidates consume bytes too. Forked objects reject before acquiring an inherited lock. Counter exhaustion, an over-budget request or backend error disables the instance. No state export/restore or erasure promise is provided. A new instance from the same source intentionally restarts the stream.
+
+```python
+from photorand import DeterministicPhotoRandEngine
+research = DeterministicPhotoRandEngine("capture.ARW")  # unsafe for secrets
+sample = research.next_bytes(1024)
+```
+
+Integer mapping uses exact rejection rather than modulo bias, with at most 128 attempts; a failure emits no candidate. Strings map unique alphabet positions. These statements assume uniform input and successful acceptance. Unit tests use controlled candidates and published/reference vectors, not output appearance as a secrecy argument. Floats use 53 bits in [0,1), finite scaling and upper-endpoint clamping; arbitrary real/representable floats are not promised equiprobable.
+
+For bounds, compatibility and removed salt arguments, see [migration](migration-v2.md). Use Python [secrets](https://docs.python.org/3/library/secrets.html) when a camera interface is unnecessary.

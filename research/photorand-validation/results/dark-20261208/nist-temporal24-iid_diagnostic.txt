@@ -1,0 +1,13 @@
+
+*** Warning: data contains less than 1000000 samples ***
+
+Calculating baseline statistics...
+H_original: 2.024241
+H_bitstring: 0.790098
+min(H_original, 4 X H_bitstring): 2.024241
+** Passed chi square tests
+
+** Passed length of longest repeated substring test
+
+** Failed IID permutation tests
+

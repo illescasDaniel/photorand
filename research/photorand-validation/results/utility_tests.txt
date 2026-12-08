@@ -1,0 +1,12 @@
+
+research/photorand-validation/tests/test_metrics.py::test_constant_zero_entropy_undefined_correlation PASSED [ 11%]
+research/photorand-validation/tests/test_metrics.py::test_predictable_uniform_sequence_has_high_marginal_zero_conditional_entropy PASSED [ 22%]
+research/photorand-validation/tests/test_metrics.py::test_independent_exhaustive_pair_mi PASSED [ 33%]
+research/photorand-validation/tests/test_metrics.py::test_hist_and_sample_count PASSED [ 44%]
+research/photorand-validation/tests/test_metrics.py::test_empty_rejected PASSED [ 55%]
+research/photorand-validation/tests/test_metrics.py::test_linear_raw_preserves_component_order_and_spatial_axes PASSED [ 66%]
+research/photorand-validation/tests/test_metrics.py::test_diagnostic_crop_respects_component_sample_cap PASSED [ 77%]
+research/photorand-validation/tests/test_metrics.py::test_output_statistics_short_sequence_pairs_corresponding_lags PASSED [ 88%]
+research/photorand-validation/tests/test_metrics.py::test_output_statistics_rejects_empty_sequence PASSED [100%]
+
+============================== 9 passed in 0.51s ===============================

@@ -1,0 +1,12 @@
+{
+  "strides": [1,2,4,8,16,32,64,128,256],
+  "lsb_counts": [1,2,3,4,5,6,7,8],
+  "diagnostic_prefix_max": 262144,
+  "diagnostic_note": "All symbols used for marginal frequency estimates. Expensive correlation, MI, compression and run diagnostics use first 262144 row-major symbols, or a top-left rectangular crop with <=262144 symbols for 2D diagnostics. This is a fixed exploratory subset, not a random independent sample.",
+  "stream_bytes": 16777216,
+  "health_rct_cutoff": 32,
+  "health_apt_window": 512,
+  "health_apt_cutoff": 100,
+  "health_note": "Exploratory thresholds for 4-bit symbols only; not calibrated for any validated source minentropy or false-alarm target and not NIST compliance.",
+  "selection_note": "All four repository RAWs plus a deterministic NAS metadata-stratified batch; final selected manifest and exact selection rationale stored in results/selection.json. No selecting on entropy outcome."
+}

@@ -8,14 +8,17 @@ from ..logger import logger
 
 def ingest_raw_image(image_path: str) -> np.ndarray:
 	"""
-	Reads a RAW image file and extracts the unprocessed, pure sensor data.
+	Read the LibRaw-decoded full RAW array, including sensor margins.
+
+	Camera processing, compression and decoder reconstruction may precede this
+	interface. No entropy assessment or postprocess() call is performed here.
 	Supports .ARW, .CR2, .NEF, .DNG, and most other RAW formats.
 
 	Args:
 		image_path (str): The path to the RAW file.
 
 	Returns:
-		np.ndarray: A 2D array representing the raw light values hitting the sensor.
+		np.ndarray: Decoded values, possibly multi-component for some RAW formats.
 	"""
 	logger.info(f"[ingest] Reading raw sensor data from: {image_path}")
 
@@ -27,11 +30,11 @@ def ingest_raw_image(image_path: str) -> np.ndarray:
 	try:
 		# We use a context manager (with) to ensure the file is safely closed after reading
 		with rawpy.imread(image_path) as raw:
-			# 'raw.raw_image' grabs the 2D array BEFORE any color processing or denoising.
+			# This precedes postprocess(), not necessarily camera/decoder processing.
 			# We use .copy() so the data persists in memory after the file closes.
 			raw_sensor_data = raw.raw_image.copy()
 	except Exception as e:
-		raise ValueError(f"Not a valid RAW image file or unsupported format: {image_path} ({e})")
+		raise ValueError(f"Not a valid RAW image file or unsupported format: {image_path} ({e})") from e
 
 	logger.info(f"[ingest] Extracted sensor grid of shape: {raw_sensor_data.shape}")
 

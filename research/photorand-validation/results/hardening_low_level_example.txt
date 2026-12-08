@@ -1,0 +1,16 @@
+--- Low Level Example ---
+Using image: /home/daniel/Projects/Code/Python/photorand/tests/data/DSC02111.ARW
+
+[1/4] Ingesting RAW image sensor data...
+      - Shape: (4024, 6048)
+      - Type: uint16
+
+[2/4] Sampling low bits (LSB extraction)...
+      - Harvested: 5985 low-nibble symbols
+
+[3/4] Blending entropy with SHA3-512...
+      - Generated Seed (hex): 67e42e200e2b2f3d1af99023bfa093897cbe4bd6f4cc1306d492848ef35b26f0ecc67c4e5e13f42a46b439ec2df3d832552a9e25bca9e761f94d17e532957480
+      - Seed length: 64 bytes
+
+[4/4] Expanding seed using ChaCha20 CSPRNG...
+      - 32 Random Bytes (hex): e90744f765b71bee11e6f19c166bdf78bf400927144d172af64416993cb846e8

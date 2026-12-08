@@ -1,0 +1,84 @@
+-- The CXX compiler identification is GNU 16.2.1
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- JsonCpp Version: 1.10.0
+-- Looking for memset_s
+-- Looking for memset_s - not found
+-- Looking for C++ include clocale
+-- Looking for C++ include clocale - found
+-- Looking for localeconv
+-- Looking for localeconv - found
+-- Looking for C++ include sys/types.h
+-- Looking for C++ include sys/types.h - found
+-- Looking for C++ include stdint.h
+-- Looking for C++ include stdint.h - found
+-- Looking for C++ include stddef.h
+-- Looking for C++ include stddef.h - found
+-- Check size of lconv
+-- Check size of lconv - done
+-- Performing Test HAVE_DECIMAL_POINT
+-- Performing Test HAVE_DECIMAL_POINT - Success
+-- Configuring done (1.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp-build
+[ 14%] Building CXX object src/lib_json/CMakeFiles/jsoncpp_object.dir/json_reader.cpp.o
+[ 28%] Building CXX object src/lib_json/CMakeFiles/jsoncpp_static.dir/json_reader.cpp.o
+[ 42%] Building CXX object src/lib_json/CMakeFiles/jsoncpp_static.dir/json_value.cpp.o
+[ 57%] Building CXX object src/lib_json/CMakeFiles/jsoncpp_object.dir/json_value.cpp.o
+In file included from /usr/include/c++/16/bits/exception_ptr.h:41,
+                 from /usr/include/c++/16/exception:182,
+                 from /usr/include/c++/16/ios:43,
+                 from /usr/include/c++/16/istream:42,
+                 from /usr/include/c++/16/sstream:42,
+                 from /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/include/json/assertions.h:10,
+                 from /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:7:
+In function ‘constexpr void std::swap(_Tp&, _Tp&) [with _Tp = Json::Value::ValueHolder]’,
+    inlined from ‘void Json::Value::swapPayload(Json::Value&)’ at /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:512:12,
+    inlined from ‘void Json::Value::swap(Json::Value&)’ at /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:521:14,
+    inlined from ‘Json::Value::Value(Json::Value&&)’ at /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:492:7:
+/usr/include/c++/16/bits/move.h:238:11: warning: ‘*(Json::Value::ValueHolder*)this’ is used uninitialized [-Wuninitialized]
+  238 |       _Tp __tmp = _GLIBCXX_MOVE(__a);
+      |           ^~~~~
+In file included from /usr/include/c++/16/bits/exception_ptr.h:41,
+                 from /usr/include/c++/16/exception:182,
+                 from /usr/include/c++/16/ios:43,
+                 from /usr/include/c++/16/istream:42,
+                 from /usr/include/c++/16/sstream:42,
+                 from /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/include/json/assertions.h:10,
+                 from /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:7:
+In function ‘constexpr void std::swap(_Tp&, _Tp&) [with _Tp = Json::Value::ValueHolder]’,
+    inlined from ‘void Json::Value::swapPayload(Json::Value&)’ at /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:512:12,
+    inlined from ‘void Json::Value::swap(Json::Value&)’ at /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:521:14,
+    inlined from ‘Json::Value::Value(Json::Value&&)’ at /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/jsoncpp/src/lib_json/json_value.cpp:492:7:
+/usr/include/c++/16/bits/move.h:238:11: warning: ‘*(Json::Value::ValueHolder*)this’ is used uninitialized [-Wuninitialized]
+  238 |       _Tp __tmp = _GLIBCXX_MOVE(__a);
+      |           ^~~~~
+[ 71%] Building CXX object src/lib_json/CMakeFiles/jsoncpp_static.dir/json_writer.cpp.o
+[ 85%] Building CXX object src/lib_json/CMakeFiles/jsoncpp_object.dir/json_writer.cpp.o
+[100%] Linking CXX static library ../../lib/libjsoncpp.a
+[100%] Built target jsoncpp_static
+[100%] Built target jsoncpp_object
+-- Install configuration: "Release"
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/pkgconfig/jsoncpp.pc
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/cmake/jsoncpp/jsoncpp-targets.cmake
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/cmake/jsoncpp/jsoncpp-targets-release.cmake
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/cmake/jsoncpp/jsoncppConfigVersion.cmake
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/cmake/jsoncpp/jsoncppConfig.cmake
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/cmake/jsoncpp/jsoncpp-namespaced-targets.cmake
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/libjsoncpp.a
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/objects-Release/jsoncpp_object/json_reader.cpp.o
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/objects-Release/jsoncpp_object/json_value.cpp.o
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/objects-Release/jsoncpp_object/json_writer.cpp.o
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/allocator.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/assertions.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/config.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/forwards.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/json.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/json_features.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/reader.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/value.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/version.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/json/writer.h

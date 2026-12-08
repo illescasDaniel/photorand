@@ -1,0 +1,37 @@
+{
+  "created_utc": "2026-12-08T13:02:51.851570+00:00",
+  "status": "Exploratory candidate for future independent validation, chosen after reviewing these results including test results. Not a validated source, positive entropy budget, production change or capture authorization.",
+  "candidate": {
+    "decoded_storage": "rawpy.raw_image, full 2D uint16 Bayer array including margins",
+    "row_stride": 64,
+    "column_stride": 64,
+    "origin": [
+      0,
+      0
+    ],
+    "lsb_count": 1,
+    "packing": "one 0/1 sample per byte, same row-major position order as current default",
+    "conditioning": "SHA3-512 for comparison only; output length is not an entropy claim"
+  },
+  "controls": [
+    {
+      "lsb_count": 2,
+      "same_grid": true
+    },
+    {
+      "lsb_count": 4,
+      "same_grid": true,
+      "current_production_profile": true
+    }
+  ],
+  "conditions_to_verify": [
+    "Uncompressed RAW",
+    "Long Exposure NR Off",
+    "High ISO NR Off",
+    "Single Shot, fixed manual settings, no BULB",
+    "Actual EXIF BitsPerSample14 and matching decoded Bayer layout"
+  ],
+  "reason": "Lowest bit showed much less marginal bias than higher planes at low ISO; using one bit avoids counting the measured within-nibble redundancy. This does not establish independence, secrecy, robustness across scenes or optimum yield. Stride/parity remain fixed controls, not validated optima.",
+  "next_validation": "Use separately budgeted fresh matched dark/lit data and independent sessions, keeping all three profiles and original results. No future winning rule chosen using its own test outcomes.",
+  "security": "No positive camera-only entropy allowance; secure v2 still requires fresh OS randomness. Exact RAW disclosure makes all camera-derived values known."
+}

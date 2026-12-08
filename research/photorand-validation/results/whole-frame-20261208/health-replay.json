@@ -1,0 +1,159 @@
+{
+  "compressed_dark_ISO800_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.6477050806930902,
+    "estimated_bits": 18315464.339067385,
+    "credited_bits": 1831.5464339067385,
+    "constant_low_bits": [
+      0
+    ],
+    "seconds": 0.4127627649977512
+  },
+  "early_session_ISO800_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.8109813342169206,
+    "estimated_bits": 29245948.084727626,
+    "credited_bits": 2924.5948084727625,
+    "constant_low_bits": [],
+    "seconds": 0.2753146920003928
+  },
+  "essential_dark_ISO100_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.7159444539771951,
+    "estimated_bits": 22095153.004900016,
+    "credited_bits": 2209.5153004900017,
+    "constant_low_bits": [],
+    "seconds": 0.2794047480019799
+  },
+  "essential_dark_ISO3200_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.9453813248156563,
+    "estimated_bits": 51040628.03037012,
+    "credited_bits": 5104.062803037013,
+    "constant_low_bits": [],
+    "seconds": 0.2804669190009008
+  },
+  "essential_dark_ISO800_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.8121223880263393,
+    "estimated_bits": 29352247.260535922,
+    "credited_bits": 2935.2247260535923,
+    "constant_low_bits": [],
+    "seconds": 0.27811828999983845
+  },
+  "exposure_dark_ISO100_T1": {
+    "accepted": true,
+    "differing_fraction": 0.7151991325854398,
+    "estimated_bits": 22049150.077442557,
+    "credited_bits": 2204.9150077442555,
+    "constant_low_bits": [],
+    "seconds": 0.25299743700088584
+  },
+  "exposure_dark_ISO100_T1-1000": {
+    "accepted": true,
+    "differing_fraction": 0.7201994711624433,
+    "estimated_bits": 22360116.224441882,
+    "credited_bits": 2236.011622444188,
+    "constant_low_bits": [],
+    "seconds": 0.2560825330001535
+  },
+  "exposure_dark_ISO100_T1-30": {
+    "accepted": true,
+    "differing_fraction": 0.7183492135809482,
+    "estimated_bits": 22244407.540349882,
+    "credited_bits": 2224.440754034988,
+    "constant_low_bits": [],
+    "seconds": 0.25221229000089807
+  },
+  "exposure_dark_ISO100_T10": {
+    "accepted": true,
+    "differing_fraction": 0.7163478290311044,
+    "estimated_bits": 22120100.59531657,
+    "credited_bits": 2212.010059531657,
+    "constant_low_bits": [],
+    "seconds": 0.25170448000062606
+  },
+  "exposure_dark_ISO800_T1": {
+    "accepted": true,
+    "differing_fraction": 0.8379698248998075,
+    "estimated_bits": 31950611.181428775,
+    "credited_bits": 3195.0611181428776,
+    "constant_low_bits": [],
+    "seconds": 0.2532984839999699
+  },
+  "exposure_dark_ISO800_T1-1000": {
+    "accepted": true,
+    "differing_fraction": 0.8127346618043064,
+    "estimated_bits": 29409552.396838963,
+    "credited_bits": 2940.9552396838963,
+    "constant_low_bits": [],
+    "seconds": 0.264253222001571
+  },
+  "exposure_dark_ISO800_T1-30": {
+    "accepted": true,
+    "differing_fraction": 0.8091898345377471,
+    "estimated_bits": 29080341.987832695,
+    "credited_bits": 2908.0341987832694,
+    "constant_low_bits": [],
+    "seconds": 0.26183663299889304
+  },
+  "exposure_dark_ISO800_T10": {
+    "accepted": true,
+    "differing_fraction": 0.8957925726066879,
+    "estimated_bits": 39699613.96498122,
+    "credited_bits": 3969.961396498122,
+    "constant_low_bits": [],
+    "seconds": 0.2542578880020301
+  },
+  "iso_extension_ISO12800_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.9844146924011486,
+    "estimated_bits": 73056109.32987978,
+    "credited_bits": 7305.610932987977,
+    "constant_low_bits": [],
+    "seconds": 0.2546973770004115
+  },
+  "iso_extension_ISO25600_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.9916131517771677,
+    "estimated_bits": 83934645.62232412,
+    "credited_bits": 8393.464562232413,
+    "constant_low_bits": [],
+    "seconds": 0.25942148299873224
+  },
+  "iso_extension_ISO51200_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.995520593370991,
+    "estimated_bits": 94945030.08403511,
+    "credited_bits": 9494.503008403512,
+    "constant_low_bits": [],
+    "seconds": 0.2533359939989168
+  },
+  "iso_extension_ISO6400_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.9709395331055992,
+    "estimated_bits": 62118126.17356691,
+    "credited_bits": 6211.812617356691,
+    "constant_low_bits": [],
+    "seconds": 0.255943946998741
+  },
+  "nr_on_10s_ISO800_T10": {
+    "accepted": true,
+    "differing_fraction": 0.7620615181266897,
+    "estimated_bits": 25205251.84383178,
+    "credited_bits": 2520.525184383178,
+    "constant_low_bits": [
+      0,
+      1
+    ],
+    "seconds": 0.2551468579986249
+  },
+  "temporal_24_ISO800_T1-60": {
+    "accepted": true,
+    "differing_fraction": 0.8140060924137713,
+    "estimated_bits": 29529151.538216423,
+    "credited_bits": 2952.9151538216424,
+    "constant_low_bits": [],
+    "seconds": 0.2552789369983657
+  }
+}

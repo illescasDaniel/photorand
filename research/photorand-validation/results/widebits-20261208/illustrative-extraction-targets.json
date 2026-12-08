@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "output_bits": 256,
+      "requested_statistical_distance": "2^-64",
+      "assumed_block_conditional_min_entropy_bits_at_least": 384,
+      "bound_log2_distance": -65.0
+    },
+    {
+      "output_bits": 256,
+      "requested_statistical_distance": "2^-128",
+      "assumed_block_conditional_min_entropy_bits_at_least": 512,
+      "bound_log2_distance": -129.0
+    },
+    {
+      "output_bits": 256,
+      "requested_statistical_distance": "2^-256",
+      "assumed_block_conditional_min_entropy_bits_at_least": 768,
+      "bound_log2_distance": -257.0
+    }
+  ],
+  "assumptions": "Hypothetical established block conditional min-entropy bound and independently uniform public seed for a two-universal hash family. Not implemented SHA3 output guarantees or measured camera budgets. Statistical distance is not the same as output length or claimed key strength."
+}

@@ -1,0 +1,13 @@
+stateDiagram-v2
+    [*] --> SourceAssessment
+    SourceAssessment --> Rejected: F2 or F3
+    SourceAssessment --> SecureReady: secure class
+    SecureReady --> SecureReady: validated call obtains fresh OS bytes
+    SecureReady --> FailedRequest: F1 or F4
+    FailedRequest --> SecureReady: later explicit retry with OS available
+    SourceAssessment --> DeterministicReady: explicit experimental class
+    DeterministicReady --> DeterministicReady: consume bounded stream
+    DeterministicReady --> Unusable: F5 fork or exhaustion
+    SourceAssessment --> Rejected: F6 unsupported deterministic backend
+    Rejected --> [*]
+    Unusable --> [*]

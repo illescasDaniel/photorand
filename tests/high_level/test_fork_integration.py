@@ -1,0 +1,71 @@
+"""POSIX integration: real fork with an inherited held lock and fresh OS adapter."""
+
+import hashlib
+import os
+import select
+import signal
+
+import pytest
+
+from photorand import PhotoRandEngine, PhotoRandSeed
+from photorand.contracts import StreamError
+from photorand.low_level.csprng import DeterministicStream
+
+
+pytestmark = pytest.mark.skipif(not hasattr(os, "fork"), reason="POSIX fork integration")
+
+
+class FixedSeed(PhotoRandSeed):
+	def __init__(self) -> None:
+		self._raw_seed = bytes(range(64))
+
+
+def receive_child(pid: int, read_fd: int) -> bytes:
+	try:
+		ready, _, _ = select.select([read_fd], [], [], 5)
+		if not ready:
+			os.kill(pid, signal.SIGKILL)
+			os.waitpid(pid, 0)
+			raise AssertionError("fork child hung, possibly on inherited lock")
+		data = os.read(read_fd, 1024)
+		_, status = os.waitpid(pid, 0)
+		assert os.waitstatus_to_exitcode(status) == 0
+		return data
+	finally:
+		os.close(read_fd)
+
+
+def test_real_fork_refuses_inherited_held_deterministic_lock():
+	stream = DeterministicStream(bytes(range(64)))
+	lock = stream._lock  # pyright: ignore[reportPrivateUsage]  # Deliberately inherit a held adapter lock.
+	lock.acquire()
+	read_fd, write_fd = os.pipe()
+	pid = os.fork()
+	if pid == 0:
+		os.close(read_fd)
+		try:
+			stream.read(1)
+			exit_code = 1
+		except StreamError:
+			os.write(write_fd, b"refused")
+			exit_code = 0
+		os._exit(exit_code)
+	lock.release()
+	os.close(write_fd)
+	assert receive_child(pid, read_fd) == b"refused"
+
+
+def test_secure_fork_calls_os_adapter_in_child(monkeypatch: pytest.MonkeyPatch):
+	seed = FixedSeed()
+	engine = PhotoRandEngine(seed)
+	monkeypatch.setattr("photorand.high_level.engine.os.urandom", lambda n: os.getpid().to_bytes(n, "big"))
+	read_fd, write_fd = os.pipe()
+	pid = os.fork()
+	if pid == 0:
+		os.close(read_fd)
+		os.write(write_fd, engine.next_bytes(8))
+		os._exit(0)
+	os.close(write_fd)
+	mask = hashlib.shake_256(b"PhotoRand/v2/secure-mask\0" + (64).to_bytes(8, "big") + seed.to_bytes()).digest(8)
+	expected = bytes(a ^ b for a, b in zip(mask, pid.to_bytes(8, "big"), strict=True))
+	assert receive_child(pid, read_fd) == expected

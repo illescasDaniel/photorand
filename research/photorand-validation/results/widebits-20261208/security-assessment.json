@@ -1,0 +1,1349 @@
+{
+  "utc": "2026-12-08T15:22:28.703108+00:00",
+  "script_sha256": "f73b4e0a42bfa9b88a8e9bd7eeb8969348b0f1239cadb41c96ee51be30827c0e",
+  "known_raw_digest_replays": [
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0001",
+      "raw_sha256": "124020118ac564bdc5da233d873b8b7f0d785d171471de30bf4f7d1e124f1ab7",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0002",
+      "raw_sha256": "3c208952c6170d3937a4e2e40ec62a5d88d6e73a95d78cbba4c7de3315ffc593",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0003",
+      "raw_sha256": "90b112bc3d0a9442289653ea07b459a800786d773d88fa57504b01a959cc7f05",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0004",
+      "raw_sha256": "331ce8a5e92a65202804c8139e8ea60b96e63c3d9e48e9adb1fb71c22632e436",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0005",
+      "raw_sha256": "0b5d801a16ebbe25f66643bf62e1d34a127d15aac0381acbd577a79d7a311585",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0006",
+      "raw_sha256": "f9a3fbd41d8a74d1645a2c85967bee3b0b82fe21c6287e52dd8947fa2ea03718",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0007",
+      "raw_sha256": "d39eefdf97c0eb72e9935e8aba016c37807cc0e103b9e9e9bb5a28347bbe9570",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0008",
+      "raw_sha256": "7f9a985b0b42e6b9f9f94487b0c761966007db09e0a1af03d9faad38e186a7a8",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0009",
+      "raw_sha256": "bf5add1121c9379cd187bd85fdab37b3c5340b46cfd67cf22b89cad6dff00e0c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0010",
+      "raw_sha256": "a12a64b3bb6f6c607d4d82889d073ac14bbf2e618b47a277f56e2b6d89512f40",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0011",
+      "raw_sha256": "e19a7f57e0dcad3dd0e3ef30ca1c3fc1a15992cfd31026a88f866cfb00d67504",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0012",
+      "raw_sha256": "ebcab09a07db3e10db9c13d73ca0427150623ec6c07d66d4502de1d1d9c90da2",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0013",
+      "raw_sha256": "991a53ae5364adc94e859943b59d6d7f8ef120dd8325977c891d98c6e4f250fe",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0014",
+      "raw_sha256": "b796ea69a67a6c9cab8617d03f49ec19d36292c5950d6149ca659221db15cb48",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0015",
+      "raw_sha256": "3841d0df8a5cafb57be03e73eb2c9cb7150e5edf3395d36902357f410445ddf6",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0016",
+      "raw_sha256": "a765333b6c7b90c3a60d6741a73565f72604864b8fe47975df7acca4b9ef78b4",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0001",
+      "raw_sha256": "2531604c0bf4e4a99f33ecddc3d4fd17255d13a72257c48dbde9542efa91d9f7",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0002",
+      "raw_sha256": "f419ddc66b81aaed7e3e6d0dee265226e4d22eacaaf7970a8ae0fee9685f80d2",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0003",
+      "raw_sha256": "95f3eee55f602cff65eb25c4895cb326268292312b0d512f41fdb6a79b4fd605",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0004",
+      "raw_sha256": "b92ce43b02c24ff2a708378930753371759be91c9abc73a9cd694ac0c42a3544",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0005",
+      "raw_sha256": "7f746c1cde144aab2f6af5830de1c321e6d5e89175580788883bab1c24698909",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0006",
+      "raw_sha256": "737fe5f3fb8b434567b9e678c871e2d18746cf6d08e694b6fa9c106f98c92941",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0007",
+      "raw_sha256": "0757dc108c3a047ec0e669415954b1f86fffdcae8997fa1d0c4bddfdb7aaadc3",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0008",
+      "raw_sha256": "62438675c5d53b16710b30c74a7f2dde9b46b6325fed511363ad289eca2b6477",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0001",
+      "raw_sha256": "82f29e80fa602828a7663dafd4b7174928348d6c99fd2af4389456bf76b05cbc",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0002",
+      "raw_sha256": "5a136211a7bd6db87ec7c6c470b7136325e5b6eca88bf3fce2c92104b527aa0c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0003",
+      "raw_sha256": "747406ce778e5998852af9b2ae9c3d7f4275261983901e60b8a9952f7c302b71",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0004",
+      "raw_sha256": "e1eea42a393783348afecd03463e71825d2a180e5422cf0ab78f1cbfaa13ee92",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0005",
+      "raw_sha256": "ca3d95bdf3e35819ca2088f92a7ba0f168f3d3380c883ad3e542c6dca1926286",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0006",
+      "raw_sha256": "97f0787eb2542ade7bc7daf38141caba85d0006f4aabe3beb672d0c7763a41b5",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0007",
+      "raw_sha256": "32ab7bb371b1aad72fe9376b8d421fc9a184745eea191857e23784226efaeb6b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B02_F0008",
+      "raw_sha256": "99f213b9cb30baf4ed25ad969e42a18f8e8e556ea833d2ce429236dfd2a998e4",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0001",
+      "raw_sha256": "b5c54e5fa9e35b87124ea6c44c271fd1132016f002d9707ab74d78cb7e9e9292",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0002",
+      "raw_sha256": "ef6b97b81193984b76d37868c4d94eebac19b232d618628abff27e105adbee62",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0003",
+      "raw_sha256": "915cbef99008801cd660f31890bf4d6466c3e79ee4a81340f15993710ab0958e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0004",
+      "raw_sha256": "18fed793e14f5714605350d17f651c73300b5343fdcb265484e9f08fb9bec535",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0005",
+      "raw_sha256": "ca4f98873bc495cc2ffb2119fa89e65c7d6877ecf4c88187b65844af3e6c15c8",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0006",
+      "raw_sha256": "6f20758544663b41c11e8021574ef78e66cfe37f842a6b947a87666760877e2e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0007",
+      "raw_sha256": "05b7cfd9c5af70d1ac55eb9e2a4832970a343cc5bf42d29522ec353a98c3fc46",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0008",
+      "raw_sha256": "c04457b42a18773260f91626551b5791966aab4b4b6dad029963251e376e408c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0001",
+      "raw_sha256": "30cea4e3e9e0abdb2d5820d822f9d7d5a96837e9f0011759cffcd7a70d76d1e1",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0002",
+      "raw_sha256": "000a39b47075f9710df55edfe7843365643a1304f2b3c3b3fb83376dee262990",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0003",
+      "raw_sha256": "8003a0376ea34ee222f18f8bcbde0c98cfa758e5b7e41f89d3ad03e579a09a24",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0004",
+      "raw_sha256": "ad7e22c6fab793551667488bc907d382c36002087a87613c3ed14cb3b0c69104",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0005",
+      "raw_sha256": "19e135e206e1c0ee9b6491ec703753b6e12317f8ebb6088d48246cb42e794336",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0006",
+      "raw_sha256": "790c52301ece850def51b777f0d7440992378f3ba7692b287188659f0a0840b3",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0007",
+      "raw_sha256": "3e7a7f32a1ad422c53febf6f361494e211d4b2cf64b5235aa61308e8400efc09",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B02_F0008",
+      "raw_sha256": "af31ff006e96ff8719b3e3de8b2982e3476fdc1b771f538d63c8c858aafbc17f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0001",
+      "raw_sha256": "7466b4af9dabf7e59dc8152a6d19cfd692533b23c20ab4e273398c1a044d6100",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0002",
+      "raw_sha256": "dfccc005fe98c3828d3ab85518c0d144553fb8e2fb8c2a8fde255acf812b1f39",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0003",
+      "raw_sha256": "c34b526f49e1e1c09e0a510cb59a511fa9d80d9fd948d4a41298770ee5142a42",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0004",
+      "raw_sha256": "ed15a26e767700321d9aee169fca2a447fadaec6432064e9b16ffcb7207127be",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0005",
+      "raw_sha256": "c71cc15acb77d62bd5b33f85fb8d37e789efd7b965d1114ccaf8a9a1a136e147",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0006",
+      "raw_sha256": "a1ca20e7c36e19b2e4ab724e111ea4430de3dce3c74a1ba1f0d97dee825af87d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0007",
+      "raw_sha256": "ec87c3be8c6ff4444aac960b749c24064034612dabc289208718e4b3cf15d194",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0008",
+      "raw_sha256": "095a315cb9c658fb0bc5e94f00865cd4a0fce9d898df4d6451e7923331ddc32d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0001",
+      "raw_sha256": "49f756dca0434d0271d7e72f8f02f862811f4b583b7e7c55a75f1bd0515ab92a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0002",
+      "raw_sha256": "91ce2aca8c7f0624ed7179197eeda067e78b1497a9e7871235afa2e818ca3f1c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0003",
+      "raw_sha256": "d2e0a8925eacb27e6f17cde5c0542bd48be6c4ccb187066fb9c2700bb6cffabf",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0004",
+      "raw_sha256": "170386bdce40752197c01e5aacb965a41729037fd7d1d24643f375ee0110e942",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0005",
+      "raw_sha256": "2bde934f7ec0fe59e246be6c36c8a55af04b5f45b452729670b8a642fc8817e0",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0006",
+      "raw_sha256": "d1fbead44373cf2e3db7184f4dca9817dc7c3669d9a463d97e69426546969a47",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0007",
+      "raw_sha256": "5cac32a9529ce26308fa6a88b653874452dca3ca6980e6678eaae4006db8a31b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B02_F0008",
+      "raw_sha256": "389b90eab572167eacf3bb3fff14defd9afe320fbcaa23a2d5567ff448fb74f3",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0001",
+      "raw_sha256": "00a98478af0880d7bb92abdba17e27547cab9bc11945dfa4dcacd9af62ef91a3",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0002",
+      "raw_sha256": "c07e63fd64f128ded3c4e94364679283ecfa44b134274222789ec4fcef3c8f2a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0003",
+      "raw_sha256": "64d21bd2cc39ad9e6318ec6dcf050482de47827a084b96b685c6befb660fafc2",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0004",
+      "raw_sha256": "aa5412e942b6ff8a4c35c8398ebdd4ff4704a78214bcbe68cc49c286a5fd1d43",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0005",
+      "raw_sha256": "2a6729551fe59606a866ef6e54a9664a5e652d7f7fdf70fe3c3dfadccf15dd00",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0006",
+      "raw_sha256": "b96b487b8e5941ca64cbe6b2b56698306cb3ed849a09956d3aac8af00c738dfc",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0007",
+      "raw_sha256": "5fb9013bf7c5f35220bbae8bca2f1a4246332b3aecb0f3682af6f96d34131fda",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0008",
+      "raw_sha256": "c5cad9118053e401abc3cbf4a2eda41a40f89d8f27f2768c942bf09175cf1088",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0001",
+      "raw_sha256": "e8b08467cd184e1d2ecdb0d4de3195f33ab425d106806eecfcddcafa83066870",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0002",
+      "raw_sha256": "636f05ea2237f4f275d8ac7d09fcfbe4d7fe93564fe83ee3723974679f0b1455",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0003",
+      "raw_sha256": "cb09418a301dfab2b682dc37c433e0ed240363bcdaa8357245360db7d78264e8",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0004",
+      "raw_sha256": "0b4f2f883f0fbf4d1a09bbc853090ea27c16a5f75c9eb3d97fbf10e074c72e35",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0005",
+      "raw_sha256": "8ada1767b236eb42c0931e8795a6a39e2deebdced8e127e4935b3bb0f6ef36ca",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0006",
+      "raw_sha256": "b7eb86a625bb6e08d44710e155ed058a4e2edfdfd9b7972575c65d8b4591a13c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0007",
+      "raw_sha256": "e0f4740b0694b054489841f0d30939d4693f18b2d2f32a08dc4ec43d641b6db8",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B02_F0008",
+      "raw_sha256": "4d71a21e8089aeff7dacdb856dbbc204ae8dca5dad9f27155c06170c91a10e02",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0001",
+      "raw_sha256": "afe66cb9cf78635c1926642ad9ce7b8f827c60d911085c4466f6bab9fe4d2a56",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0002",
+      "raw_sha256": "5e1bebf823ea59ded4ca5cb2f052761af2e5f2100c4a52b0a2c5c300f7135ccf",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0003",
+      "raw_sha256": "61d44c4f0aade1c45d1f5e35c8c2784986b48f9a31b62d375d23717522f7a5c5",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0004",
+      "raw_sha256": "332e7dd539c085ffbc501f6fa1603b9c8c8ac98a88cfe6363b3326ef8ed63767",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0005",
+      "raw_sha256": "4ff1cf584572c14a7a83250fb40a381b991cf5c21b6b3a3457d567bf423f9c51",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0006",
+      "raw_sha256": "ab35680fe51fc2917d1f17230ef215f436f272c9cd3255ae8126c320fef411c8",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0007",
+      "raw_sha256": "0e38daf1c101965162d0dd3dbdc0273a7ac2c0b6513045ddce809334ce9867c1",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0008",
+      "raw_sha256": "829260b34d75ea5aed5de33578db5571341d822c68f112e7b8a0c5f5f0e07026",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0001",
+      "raw_sha256": "98320f4a5897f40d5a252ec33cd42b7d466c59359794e6561486e10ec8e47db8",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0002",
+      "raw_sha256": "e57d45fcc6aae50183d6b0f715061fefdf162d44069cb12bdedfd4c3cf0e9b27",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0003",
+      "raw_sha256": "a212b126c94d3e0198964ff349c236fbb0c1cfeef4fdcb85a3e0a5c2b2353215",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0004",
+      "raw_sha256": "7e82510a85587541207dc5db1cf2efb6ac8082d4e3245abde6707452969a50b9",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0005",
+      "raw_sha256": "bb36203f8f7bac3ab7737b6003f9bb2e21d791df9a382c6b03a7e07ae4db4b7f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0006",
+      "raw_sha256": "83d7764273042fc0832ed4710f277331d2389a6ae82ff19c55b9b8bb8e082518",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0007",
+      "raw_sha256": "ab408dbc4452e044239274ec16e6b4ce811372bf5010a069b97a884e3a648662",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B02_F0008",
+      "raw_sha256": "075dea36797f57c5b7a56f2faa93f13230b76805d33086dd6a35e6e423cff7a7",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0001",
+      "raw_sha256": "19dceb180b7edba1b6e39463883f9eda25b4bb47557918bcdb1f521b37b8a996",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0002",
+      "raw_sha256": "f51a5a37f52c85e48abec0cc6b2b46cbdae41d91ba0ac161495039b11dcecc4e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0003",
+      "raw_sha256": "962bb58dc76da199102ffb46b5e98206fa312c7a70eca820f65870d86c6a2aad",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0004",
+      "raw_sha256": "2d9f7cec68c758f280325b8aac3fe9a0d94fe4bca1fc5ee0ebc97bfd9218961b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0005",
+      "raw_sha256": "6892116bf21a24f0c9e868db7a5e4074eecfda80bab93a65ea67345d027425e6",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0006",
+      "raw_sha256": "77bafcc8800c5ebf065d0863a5efaed39387302ca5cf5e8fac74e8fee3659a75",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0007",
+      "raw_sha256": "9660c6524580a22fe3a356b3c8617a0b9f1d9ff5ce580a363fbefbb9fbced5d4",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0008",
+      "raw_sha256": "3fa3635b89899c42412bd9b5f01c0bbe3f0e6af043c9f05344ce82934713b722",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0001",
+      "raw_sha256": "69aa91fabf6373c90f949be1bb1aa3793c7adf821acdc4d92c68730637f5971d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0002",
+      "raw_sha256": "3345adb949e5bdc6eadf69c755fc9628588e4e0b9e1452237debcb4c19ea0682",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0003",
+      "raw_sha256": "1421398eab358c4817ef3f9a51e90a11e09d29a84791ffdfdeae9a58d20c41a6",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0004",
+      "raw_sha256": "ee599003c405aa8ee23040ec69166ae0935da583de9744566952c411b4fd2991",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0005",
+      "raw_sha256": "ab3aee0eddabcf09d82e17d901f4cc0f73f8684558fe81c3de093409a87bfe5d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0006",
+      "raw_sha256": "06b7c214b321f0e380abe2cf512fbc44612b0b0386e084b3abc81fcbb10de1cd",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0007",
+      "raw_sha256": "fc0f8ea2b553732cd357a8f8d98d7dee53b1577c7097e8d98d08f57a9cdc0451",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B02_F0008",
+      "raw_sha256": "8f45777f48278fc635fd4d3f059a2792063eaae3471b5c69e448b5e4057b455c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0001",
+      "raw_sha256": "95ef7b7061fd806862c4697e1b0734ab24fecc4d96876e5f584ff8a2e1a15e60",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0002",
+      "raw_sha256": "dc90ec439bb8a19d5c36b34cb3cb20dd902cf7174240483f6f561f9f9a847df0",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0003",
+      "raw_sha256": "339315c05d728cf0d161ca8cdbacf5ee14191eb5a57087e5fa763516f56c265f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0004",
+      "raw_sha256": "5dcaab09c930d0571d64c7485b50080f826002771a8f80b3f3ef4ac77f6c2c2b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0005",
+      "raw_sha256": "fef2e8eec6174f86f0d525bedaed7697b4477ed0afa0af2bdfbc4dd5c979afb4",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0006",
+      "raw_sha256": "5274883daf9402dd41b201a34a4c09a13cb7aa9fd0d14bd8ef380700fbd2936c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0007",
+      "raw_sha256": "67dc9d9cda9645940d0b9dfcd8d4c0c9c1fc3f4f5a8dd2ef204474b8b94407cc",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0008",
+      "raw_sha256": "eca6c10d374b42f70c2296860942026f3e9342a572ce2445826a12541a6cd942",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0001",
+      "raw_sha256": "80c716918ff59f8112411cd814c9d237c494914eb70999769ed98f99bde740ec",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0002",
+      "raw_sha256": "eb6da57fe6c0953f138ed688ea8e3761304e1107daefe3ee2ae283c9801b131b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0003",
+      "raw_sha256": "c04ead8d07f2648ab2278f047d79d40b60c322a21ca53e13322450bf19593d70",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0004",
+      "raw_sha256": "ccdf3bfb37e064a446131d939a85e9755a8ca4a6fd4f29dcf6893f2c0a0c9c5f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0005",
+      "raw_sha256": "728dd3d89ae29f42b708fb4e233863c5a1c4ece209bb9af886c473125c19d611",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0006",
+      "raw_sha256": "667d0b992c5d6e479d9977d803460613463bfc7f6343d2a80e881baf98c96e2f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0007",
+      "raw_sha256": "b6f7b5ec8d88b3027626f6fd4c0967b97a2e365681fb6d30fbb14ba475692d14",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B02_F0008",
+      "raw_sha256": "a5b45e3cf2e7e711f6139fdba2cc71a44ea93519cae1c555b0aca3732c14d803",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0001",
+      "raw_sha256": "0c9ba9f7348da06a86a0cffabe2ff8c66a72612ecb86d2a50cef6d4befa87c86",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0002",
+      "raw_sha256": "e862681fcc5a70f40313f8983e083c8a1980b883c14892e03821d384772190a4",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0003",
+      "raw_sha256": "5455df4603576c230002f2c3e3c43b26323c64683729479f9b0801583eacad51",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0004",
+      "raw_sha256": "b204e0714054e71e5f6296d64c10f9dcfd81b8b3e108f98a31082a0b29e0e580",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0005",
+      "raw_sha256": "3d1fbff7493e76989887c63485f8c333666e54d63619055b8ec7476f0c9c718d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0006",
+      "raw_sha256": "aa70509f4ea7a72675e5ff5f7ad310813892858a31c61769217ad8be7a03b354",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0007",
+      "raw_sha256": "331067c7f3f3660f4137914ba68412ebdf0692ecb61fb00d6b5684a43b55211a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0008",
+      "raw_sha256": "6b9dc21cc9e3153a84caab1e1b26661a61394da8e867db95e303e9b4949719f2",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0001",
+      "raw_sha256": "f19b4f01f7cdc52ee9c3061b46de393845400b4fcac7644e2c9c6ffeffab128c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0002",
+      "raw_sha256": "19460fefdf85915e8fd40b24011f506e2cc2c30a28a1187fe10d4ad876523bba",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0003",
+      "raw_sha256": "a0e2cd2fb9fdf162064c60e2120ce08fe2dea7521760ad0f19ac730af4039c6c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0004",
+      "raw_sha256": "bc212fd4ae6174a68c9587410b8d257b04c7e24428f1910f177013b235b7607f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0005",
+      "raw_sha256": "46212c67096af6832e558a18ae56bc83dd12181ccfe7ce8742bb89aeeb9ec89e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0006",
+      "raw_sha256": "3bb434fac95ad514d72424b17eb16b337a344fed80d406488aa5ec1acddfb3b2",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0007",
+      "raw_sha256": "f76fda97b28f7a8a6f900ba628150d85aa25770f08f9ab213b35f8f5c5708b4b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0008",
+      "raw_sha256": "ec181f67c83a8350344b9e5c04892714653da249bd07ca669d81ec185638e43d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0001",
+      "raw_sha256": "0da8ee9a15053b0c034faf6d98a9d8c47afd06ca7035a10e87458ac28a4b3435",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0002",
+      "raw_sha256": "1199e3e9e9d99822e97a66ca52a318bd5a59e67c738b835286f1b3c0dbfe3819",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0003",
+      "raw_sha256": "e8da194afaed546d63edecd966bd50ea9b5d23dc73b82b2439ff3c3b79a0b84e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0004",
+      "raw_sha256": "cab3044fea552d729246a829cee6652559afd02001a3f3c019ec0e93fa63eb05",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0005",
+      "raw_sha256": "105a1f255b36f19632976de20aed2c74805b36a87dd3c6f7895889f80abe73e1",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0006",
+      "raw_sha256": "a10fd9cc381d4178572a9a88c3cf6614c2659053ba06e233ee6431bfc5d1e33d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0007",
+      "raw_sha256": "f95c1b1456f92e8f0289c39db3f4c299c236f187bdc166925194dc8dbec8ed48",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0008",
+      "raw_sha256": "3f6ac791cc28c7f438f3a8ec9e265cc29f1a40139141fe96555e7f1ca44bae97",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0001",
+      "raw_sha256": "ec8f8f785d969c62ec60d1e06fb252aebba9f80a38301f21b55ffe9dfa0480ed",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0002",
+      "raw_sha256": "3d34c6e7bcb5814209ef9d890adf47abd49d80d706f181089cba19754b018122",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0003",
+      "raw_sha256": "f17f5d2110a8aa75d2808b8d4351a97f45e5b1a846bdc34023179f2b9c2d6cb0",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0004",
+      "raw_sha256": "a725a831e810a6f814ea46a9a93f96427475a2a7e28cae0bb10ea0feedd1f81b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0005",
+      "raw_sha256": "a393706c30e3497f41bbe55ee219bd80f7fc1d484210de40784c52cc24aa84de",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0006",
+      "raw_sha256": "4bed3c7d272a8303acabd423e221c43d62f37b7e06bc1e6e167477af8c888ac9",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0007",
+      "raw_sha256": "13d215495eba6190965c55bf60acd38b0ebe90ebc2fca38604f47c71b9433fbc",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0008",
+      "raw_sha256": "b9763e6756a13afe84e7b108074b8810e729aaf62473ea7c673c6e83cba6aa79",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0001",
+      "raw_sha256": "e09756ee34b98d8b569551cf04323a5c945488dc85c7d64eb00dfb07119ab05f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0002",
+      "raw_sha256": "e7968e36be4c0fde45ca875690379464b59449860746ca623739ea7019c49a42",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0003",
+      "raw_sha256": "37ba4fe421010e64a189c7009e6b2851c6d211c4863794e3f07439197c78fcba",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0004",
+      "raw_sha256": "96b1d6a1407075bfc17dca372735158891accc46aef731c1027676feea6c64ca",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0005",
+      "raw_sha256": "b63fc0ef4d1af70d2c1b69f2c873584aa8231e4b19334df8cd91fd1901b1685c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0006",
+      "raw_sha256": "8ff44ad6639acb32f37bd1045ec2f06ed353490d3002c1964e8411c605cc1fdc",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0007",
+      "raw_sha256": "dbb1eb72bb2a157d638c455cf61c0dd36a338de3a9a0da017bc5f126bdc8277d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0008",
+      "raw_sha256": "d52ed596f89c02139f1f061a1799528e8cba741fed30b38dfca32ee9a73cb347",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0001",
+      "raw_sha256": "f16e1d3b42b56ca23abe4cbc0b37a1e85f3867cd79b1d8a2e45934ca8cb52e07",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0002",
+      "raw_sha256": "6c6a5fe784c550109939aabeb6d15e79787745e1e64dc51d135fc91599a65b4f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0003",
+      "raw_sha256": "c91162d28a2e806ad9bf69a9ee3167f162a5c1c9b3712a1be2e7487ac7774638",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0004",
+      "raw_sha256": "590c85a14e1982b6c7bcb6a2feca00f646057b760dae8d829aa1b65bd9b8d253",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0005",
+      "raw_sha256": "ec7226b8f25d46d35ed6f7cc3c4020d504bc5f7df2f1fb624a50cd9c6d4cdfab",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0006",
+      "raw_sha256": "0fc622fd26d2538c6aeaf82bed16dad090ead6ee283d728e9aba735ce41b7a9f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0007",
+      "raw_sha256": "92eeac449e58163513d89fa1633e835db03ed3ef701377252d1aeef585ca0122",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0008",
+      "raw_sha256": "0f3b9055ce09155a56ad852582acee732b521f789a100c2baa570871d437dc6a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0001",
+      "raw_sha256": "b69c4902e662228cbf6ff79eac1c70db26669db8106f6233f31c00002f614233",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0002",
+      "raw_sha256": "75fccd931d7298bdce853bf42964ab5e53ad756257a65c1a14654da01055ed3a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0003",
+      "raw_sha256": "64252554409ab141bd3ab36282ac0e2df5b227077c3e53342a4536db62368c0a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0004",
+      "raw_sha256": "eaeb4e823871068407e7bc20fe35b06a8359efa3e3fcdc8f11857a6854c47e7b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B02_F0005",
+      "raw_sha256": "0bc03f36f1e93871a630e066aadba7cb287680d1ade2fea7545d1dcc92c6c73e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0001",
+      "raw_sha256": "66dc61d3f93bfd8511ccf687dd34b7b958c11c6cff742ec9d8c052b6a2c7b950",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0002",
+      "raw_sha256": "098f14051dc51e80cbd72b989047b9b1e115b1547b35dd106ca071a38d077e51",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0003",
+      "raw_sha256": "c97dff68b13701b16ef7e5d72e11c842e00755ee0391e39d83d476b29ddd1f3e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0004",
+      "raw_sha256": "5f02484f44882b350753b1e4904ab8520a51d8d5050005e0f13726234dd7e1f8",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0005",
+      "raw_sha256": "e0998ca9fe8fe583aac2e1750319edbf4064f1a3cb8ed68302bf372147e8b6fa",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0006",
+      "raw_sha256": "d7bda8918d6514e9600f1d416cb67c2c5664e4686c385d7ed447d093de3d6215",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0007",
+      "raw_sha256": "e78f35c42ee3ae36395f0d59dd17646ef6388df28f6e2964bb09fd456ad3726c",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0008",
+      "raw_sha256": "ddf5c43db4bdda075bcce6d59a6cb8fcaba9c04115bb5fd094de11b570edf59a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0001",
+      "raw_sha256": "b0b29f2e82ae7d9f6ff119c2c99eb23edaa56c06829aacc91996ca92f1185b74",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0002",
+      "raw_sha256": "0fa0a78160548bc14f56cc0d7c2273d3a18f6106f3aa4fcbc3f9aafa56d15769",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0003",
+      "raw_sha256": "925fbd3cf8c76f0fc83ff4144e5832b634d2663a2d454a7fd7064fa79633a0c9",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0004",
+      "raw_sha256": "9a76d30f6c18a9fa5c9fb39dfbe32dae37f3476cc013159c9a9fa349ff085aff",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0005",
+      "raw_sha256": "a920aca448bc02c21ceb22f885d7635f42b763c4ab113096d89d741219712e6e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0006",
+      "raw_sha256": "8fa8cfdd0cb213a749fc7105304a89cca86cba7349f20ce7a7e57f6b28c200ab",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0007",
+      "raw_sha256": "9e7fd06ed3e420607891afa6aba2cb16fe51f39cd9d429dfa21e054b9861de6a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0008",
+      "raw_sha256": "37f374b48e66785aad88c28ada5fc86f9d9d73561267a35774f9c4260492e8eb",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0001",
+      "raw_sha256": "17c77fefda0d8fa50a904854c59eacadc68cd2b5a49904dfc13ba34158b961f5",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0002",
+      "raw_sha256": "b92f9e925250f3853c9904495cf9f6b91bf694a6eda51aa6c818a05183b61b76",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0003",
+      "raw_sha256": "7c4b573cce468cc7a7a1b366f109077768e1993010fc7c6f0d20e2a94cb0917d",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0004",
+      "raw_sha256": "724dd51e7eff38c83abe0f4c9766e01a1c17c3be8a21db02a0da4ace591bfd83",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0005",
+      "raw_sha256": "bcb32bea7f72dc35243ed8107cd70a5c2ef7c2e61cc5e6d29d8e8c9afc5e81b4",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0006",
+      "raw_sha256": "30ab572b5d02a581682d86131078a8eecafc54d08aacfb6bd715b2441891d30f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0007",
+      "raw_sha256": "fc73c9817249d8bd362ecae4d8412f99dc22d0dbfdba248e7831bc9ddd589592",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0008",
+      "raw_sha256": "c254d1d61dd233d4514feeeba6c9eb8ae012589555cea682b133c9abad11bec9",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0009",
+      "raw_sha256": "f9d3cf589c215f2d2b8fb8a4b6c9d7e3098804288b1202b752867c18406de77e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0010",
+      "raw_sha256": "d0c795cc6d2f5fd357a5a9ff0372326d94a041a30344fc4ec94367487ef4c6a7",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0011",
+      "raw_sha256": "1c2ac968354e7b306bd84a8d5c7303604e93ad3531ca7a69811d46d0b9b0fa4e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0012",
+      "raw_sha256": "7553ca941b7cb4f2a7c319fa9c6bf43fe730a85e699b97469f1bd2447cb24b9e",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0013",
+      "raw_sha256": "07729b152d7a7fc7a2dcd82cdfc09207fb50f168d83879ecc42c42bafb0435b0",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0014",
+      "raw_sha256": "5b9c4daa83013d75295ca34f2b152d69aa6a875c9fd8d5382812b00f650df032",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0015",
+      "raw_sha256": "5c00691680bd21b72ceed4d33a9319ab6b60d518bd5a4727a9061109e5399e7f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0016",
+      "raw_sha256": "ddde6f525353ae885d50f1377d4332ca57aeaafa13781f77a061a74e84204cc2",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0017",
+      "raw_sha256": "f8710f1d05efb969ebe2f47b2ca1cab975f8940687282ce0793d787f3abc6fce",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0018",
+      "raw_sha256": "f72bff86cfb03c5d60143d0b4a7275a7e95951e419b22c47c526f2e98460b870",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0019",
+      "raw_sha256": "f38df1bf4975c95f7448cef032dfb94bf0ffb3f85b4cf2e5f645253f61109deb",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0020",
+      "raw_sha256": "e2c10b39e46e401b5edaa52ff2ca83e15efa4256c85d1b90725017b24eba034a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0021",
+      "raw_sha256": "f8d28a4c31455f93bab9762e114fc42604befbd846c479ceb4b4acc2899ca591",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0022",
+      "raw_sha256": "5d7b8ee05af2a0f8146b2fb321896af903a4ecc58e42d846bca80fd00e16b880",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0023",
+      "raw_sha256": "a554345c4317870fa45ce2a6a0e3aa51a7cfe5eecfd4f956e54c7af511367110",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0024",
+      "raw_sha256": "a6b080d43b497e14275090fd6eb5b886100fa4a429282009f79b8a336619213f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0001",
+      "raw_sha256": "cdb3dd03c3995e055043eece7cde452dc6b8e8d4916028e82654a0d703428aef",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0002",
+      "raw_sha256": "0a55eaadf2e61d37e9715b17c2d8c7a1d4324fb9d0f41f7ef9c4707bdc02fb66",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0003",
+      "raw_sha256": "663a3c800d2b54a75ad36b07a203ea1689fc6509c147cc605608703d0cb08154",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0004",
+      "raw_sha256": "3e89c3d0068756db4c56277125617e53d60d52185a15f1aa858cdcbeee16dd66",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0005",
+      "raw_sha256": "c30d0bc3b4380d3cb5b8ca338aefe76a65d26efdee5ac901bea741a9e1c5a3f5",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0006",
+      "raw_sha256": "b1ba8448d143cadd3cb6880fea888231177d3f446f51d879889fe68b975a1dd7",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0007",
+      "raw_sha256": "ee2591685908191cb1ee92bf110d27c3d6329f2de59deb0b380637774f695f8f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0008",
+      "raw_sha256": "72477c193d6838979ac628e38c544f8759b793f84067d0f0728f679df0cd7fd6",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0001",
+      "raw_sha256": "ae78de1b61d4b7da92f8936e7738f08241df8409845116ece592ca984ea54313",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0002",
+      "raw_sha256": "7b20c77b9b5d9e9a04c5ffd38311d000eb9b72768efcfec930c303613df070d6",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0003",
+      "raw_sha256": "2bc1d4fc607fbaebdbb5c53a94c6b0be52a88225d50fedded574c567da2f7607",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0004",
+      "raw_sha256": "24f082bd595198256f6dfdf6d81766ea2bddfb1a48ef9d7c635cf1dabc3f888b",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0005",
+      "raw_sha256": "70ff38963fb7100deafce287b54f2fb9b477508e2d9e61216e3c7e70e5521b9a",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0006",
+      "raw_sha256": "1304de2678c959dbd07fdc94969fa2e5c49a5eb487fae3725a88e8cd89295b0f",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0007",
+      "raw_sha256": "8269df34d3cd302082731485817680fa5f102d7b0e241f21ce67e208dab71373",
+      "exact_production_digest_reproduced": true
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0008",
+      "raw_sha256": "2225773bde497c205569e12ab70602016c36bea794e6d8caa5d12d6a35b7fd51",
+      "exact_production_digest_reproduced": true
+    }
+  ],
+  "independent_high_level_replays": [
+    {
+      "id": "early_session_ISO800_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "5d3c9160842d99157c9af6c88b6c1175cd419b6985a48fc9e35bc0c5697e9eb4"
+    },
+    {
+      "id": "essential_dark_ISO800_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "1fd3e991f614722d67d49142f3270ce4172cea8650af1209e5b0657f90f986f7"
+    },
+    {
+      "id": "essential_dark_ISO100_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "6259c98fbaadc1999683209aac92000db19cdad94f88c8c83d77de4666bbfe82"
+    },
+    {
+      "id": "essential_dark_ISO3200_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "8e1058f6cf5701eb6a3a9608f08c19aa97e165e3b14bc91c5bfb26bb799729eb"
+    },
+    {
+      "id": "iso_extension_ISO51200_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "d7894c5025596275c85ccb52808ae9c25a623a11e88c892db6a38b1662b8161f"
+    },
+    {
+      "id": "iso_extension_ISO6400_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "5d3cea4637c3ee7463c820475417a56eae60a7553e1a1b17a4e214ba1f9bfad1"
+    },
+    {
+      "id": "iso_extension_ISO12800_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "00d1924916bb04d670e531feeadafb5d3a555b12b7d23a1d33b6bc15d7b4f664"
+    },
+    {
+      "id": "iso_extension_ISO25600_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "294020850d262966618fbd1eb9a57a852fc0779c45efd841477ffcfb46f8b2e7"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-30_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "a3b68cba90c0ffd7f73b88944ae35af036ea06d613d26251d480807e51a7bc03"
+    },
+    {
+      "id": "exposure_dark_ISO800_T1_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "325056180769fa4855ec4c80d50fc10ac855f127a66288739bef9e3a5017cc02"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1-1000_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "66142c809822daf5a2c25c2ac4d568a721561d8ac79dc6f3841eef5a2aa6edcb"
+    },
+    {
+      "id": "exposure_dark_ISO100_T1_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "676ceb907d5ded1007e16dfdfdd026edbe73084cc96aa42fb0422bf3f6698b7a"
+    },
+    {
+      "id": "exposure_dark_ISO100_T10_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "6a31b886c10b8f462667be0e8a1b92de095ef4af9f6e390b9451c608107a5e68"
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-30_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "5cafd20e7d23b58afd2b4d8edd0c1da1190bedd89ff9db8abcef616e1851cd9c"
+    },
+    {
+      "id": "exposure_dark_ISO800_T1-1000_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "2e0ee4aa5cbc08a1eadf778f0f830cf2e5c8f992c9797873fce8f7b6059afac3"
+    },
+    {
+      "id": "exposure_dark_ISO800_T10_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "582092b796b1fe67f6244ddde8969e93ec53fe260c9db58d43767f40740f839b"
+    },
+    {
+      "id": "temporal_24_ISO800_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "51bc79bf060c47515ab6ea62a62bf7234a2b3542a7c7e49a6bb2760d9420028b"
+    },
+    {
+      "id": "compressed_dark_ISO800_T1-60_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "2c4e8c767446a8326b188cd4e1779c76d9f03b96d14ab9cbf26a821767758457"
+    },
+    {
+      "id": "nr_on_10s_ISO800_T10_B01_F0001",
+      "separate_ingestions_match": true,
+      "deterministic_stream_1024_bytes_replayed": true,
+      "stream_sha256": "cedc772cf79cb25912a9dbbdce796937987b9429cd9dc74dbc7060d6eb5ccd16"
+    }
+  ],
+  "security_target": {
+    "output_bits": 256,
+    "illustrative_statistical_distance_at_most": "2^-64",
+    "conservative_required_block_conditional_min_entropy_bits": 384,
+    "mechanism_assumed": "Independently uniformly chosen public seed for a two-universal hash family; bound delta <= 0.5 * 2^((m-k)/2). This is an illustrative extraction theorem, not the existing fixed SHA3 mechanism.",
+    "actual_camera_block_lower_bound": "unestablished",
+    "actual_camera_only_output_allowance": "no positive allowance justified"
+  },
+  "decisions": [
+    {
+      "scenario": "Exact RAW or sampled pool known to adversary",
+      "decision": "reject camera-only secrecy",
+      "reason": "Deterministic samples/digest/stream are reproducible; conditional source entropy given the exact input is zero."
+    },
+    {
+      "scenario": "Attacker supplies or chooses RAW",
+      "decision": "reject camera-only guarantee",
+      "reason": "Can choose a known accepted source; source acceptance and uniqueness do not authenticate fresh physical entropy."
+    },
+    {
+      "scenario": "Private RAW from honest camera; scene/settings/history known",
+      "decision": "unresolved; no standalone security claim supported",
+      "reason": "No validated conservative block conditional min-entropy bound, independent physical validation, measured thermal history or full restart evidence."
+    },
+    {
+      "scenario": "Fresh OS-backed PhotoRandEngine",
+      "decision": "separate conditional computational argument",
+      "reason": "Security remains dependent on trustworthy fresh OS randomness and the reviewed implementation; no camera entropy credit or improvement over a healthy OS claimed."
+    }
+  ],
+  "requirements_for_positive_camera_only_case": [
+    "Fix honest-device, secrecy, side-information and acquisition assumptions; define the emitted source and physical restart.",
+    "Characterize gain, quantization, clipping, drift, noise contributions and dependence; establish a conservative block conditional min-entropy bound.",
+    "Independently validate that model across lit/dark data, sessions and supported modes; use adequate sequential/restart data where claiming90B conformance.",
+    "Use a justified conditioner/extractor output length, independent extractor seed assumptions where applicable, source health checks and explicit failure behavior.",
+    "Have the source model, implementation and extraction argument independently reviewed."
+  ],
+  "limits": [
+    "No claim of zero physical camera entropy: the positive lower bound is unestablished.",
+    "More extracted bits and statistical testing cannot resolve unrestricted adversarial side information.",
+    "No camera, NAS writes, photos, deletions, production changes, publishing or commits in this phase."
+  ]
+}

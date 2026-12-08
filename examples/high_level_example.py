@@ -1,6 +1,8 @@
+"""OS-backed generation plus explicitly reproducible research output."""
+
 import os
 
-from photorand import PhotoRandEngine, PhotoRandSeed
+from photorand import DeterministicPhotoRandEngine, PhotoRandEngine, PhotoRandSeed
 
 
 def main():
@@ -15,14 +17,14 @@ def main():
 	print("--- High Level Example ---")
 	print(f"Using image: {image_path}\n")
 
-	# 1. Using PhotoRandSeed (The TRNG interface)
-	print("Step 1: Creating PhotoRandSeed (TRNG)...")
+	# 1. Using PhotoRandSeed (deterministic camera digest)
+	print("Step 1: Creating PhotoRandSeed (camera digest)...")
 	pr_seed = PhotoRandSeed(image_path)
 	print(f"      - Hex Seed: {pr_seed.to_hex_string()[:64]}...")
 	print(f"      - Random Integer [1-100]: {pr_seed.to_int_range(1, 100)}")
 
-	# 2. Using PhotoRandEngine (The CSPRNG engine)
-	print("\nStep 2: Initializing PhotoRandEngine (CSPRNG)...")
+	# 2. Using PhotoRandEngine (OS-backed random values)
+	print("\nStep 2: Initializing PhotoRandEngine (OS-backed)...")
 	# You can pass the seed object or just the image path
 	engine = PhotoRandEngine(pr_seed)
 
@@ -35,15 +37,16 @@ def main():
 
 	# 3. Deterministic Mode
 	print("\nStep 4: Deterministic Mode (Reproducible sequence)...")
-	engine_det1 = PhotoRandEngine(image_path, salt=False)
+	engine_det1 = DeterministicPhotoRandEngine(image_path)
 	seq1 = [engine_det1.next_int_range(0, 1000) for _ in range(5)]
 
-	engine_det2 = PhotoRandEngine(image_path, salt=False)
+	engine_det2 = DeterministicPhotoRandEngine(image_path)
 	seq2 = [engine_det2.next_int_range(0, 1000) for _ in range(5)]
 
 	print(f"      - Sequence 1: {seq1}")
 	print(f"      - Sequence 2: {seq2}")
 	print(f"      - Matches? {'Yes' if seq1 == seq2 else 'No'}")
+
 
 if __name__ == "__main__":
 	main()

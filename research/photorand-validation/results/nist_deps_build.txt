@@ -1,0 +1,78 @@
+CMake Warning (deprecated) at CMakeLists.txt:2 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+to suppress it.
+
+-- The C compiler identification is GNU 16.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test HAVE_GCC_WALL
+-- Performing Test HAVE_GCC_WALL - Success
+-- Performing Test HAVE_GCC_FOMIT_FRAME_POINTER
+-- Performing Test HAVE_GCC_FOMIT_FRAME_POINTER - Success
+-- Looking for inttypes.h
+-- Looking for inttypes.h - found
+-- Looking for memory.h
+-- Looking for memory.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stdlib.h
+-- Looking for stdlib.h - found
+-- Looking for string.h
+-- Looking for string.h - found
+-- Looking for strings.h
+-- Looking for strings.h - found
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Performing Test HAVE_INLINE
+-- Performing Test HAVE_INLINE - Success
+-- Performing Test HAVE___INLINE
+-- Performing Test HAVE___INLINE - Success
+-- Performing Test HAVE___INLINE__
+-- Performing Test HAVE___INLINE__ - Success
+-- Performing Test HAVE___DECLSPEC_DLLEXPORT_
+-- Performing Test HAVE___DECLSPEC_DLLEXPORT_ - Failed
+-- Performing Test HAVE___DECLSPEC_DLLIMPORT_
+-- Performing Test HAVE___DECLSPEC_DLLIMPORT_ - Failed
+-- Check size of uint8_t
+-- Check size of uint8_t - done
+-- Check size of int32_t
+-- Check size of int32_t - done
+-- Looking for PRId32
+-- Looking for PRId32 - found
+-- Check size of int64_t
+-- Check size of int64_t - done
+-- Looking for PRId64
+-- Looking for PRId64 - found
+-- Configuring done (2.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/libdivsufsort-build
+[ 20%] Building C object lib/CMakeFiles/divsufsort.dir/divsufsort.c.o
+[ 20%] Building C object lib/CMakeFiles/divsufsort64.dir/divsufsort.c.o
+[ 30%] Building C object lib/CMakeFiles/divsufsort.dir/sssort.c.o
+[ 40%] Building C object lib/CMakeFiles/divsufsort64.dir/sssort.c.o
+[ 50%] Building C object lib/CMakeFiles/divsufsort.dir/trsort.c.o
+[ 60%] Building C object lib/CMakeFiles/divsufsort64.dir/trsort.c.o
+[ 70%] Building C object lib/CMakeFiles/divsufsort.dir/utils.c.o
+[ 80%] Building C object lib/CMakeFiles/divsufsort64.dir/utils.c.o
+[ 90%] Linking C static library libdivsufsort.a
+[100%] Linking C static library libdivsufsort64.a
+[100%] Built target divsufsort
+[100%] Built target divsufsort64
+-- Install configuration: "Release"
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/pkgconfig/libdivsufsort.pc
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/pkgconfig/libdivsufsort64.pc
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/divsufsort.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/include/divsufsort64.h
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/libdivsufsort.a
+-- Installing: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/nist-deps/lib/libdivsufsort64.a

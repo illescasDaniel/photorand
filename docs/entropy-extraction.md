@@ -1,38 +1,50 @@
-# The `photorand` Mechanism: Physical Entropy Extraction
+# Camera frame extraction
 
-This document outlines the scientific and technical architecture of `photorand`. It details how the system leverages raw camera sensor data to extract physical entropy, functioning as a True Random Number Generator (TRNG).
+PhotoRand hashes the **whole decoded RAW frame** with SHA3-512: every pixel, at full bit depth. An optional two-shot health check measures how much the frame differs from a second shot and refuses sources that change too little. The claim is an entropy budget under stated assumptions, not a certification and not "true randomness".
 
-## Overview
+The full method, measurements, assumptions and open work are in [whole-frame-entropy.md](whole-frame-entropy.md).
 
-The photorand extracts physical entropy from raw camera sensor data. Unlike typical pseudo-random number generators (PRNGs) that rely on mathematical algorithms starting from a seed, this photorand leverages the inherent physical noise present in digital image sensors.
+## What the code does
 
-## Entropy Source: Raw Sensor Noise
+1. `rawpy.imread` delegates decoding to LibRaw. `raw.raw_image.copy()` keeps the decoded full array, including margins. PhotoRand does not call `postprocess()`; camera processing, compression and decoder reconstruction can already have changed the values.
+2. `whole_frame_pool` serializes the array: a header binding the profile `photorand/raw-full-frame-v2`, integer type and shape, then every value little-endian in C order. No stride, no bit mask.
+3. SHA3-512 hashes that into a 64-byte digest. Hashing concentrates the uncertainty already in the frame; it does not create any.
+4. With a health reference (`PhotoRandSeed(path, health_reference=other)` or `--health-reference other.ARW`), `compare_frames` counts the pixels that differ between the two shots. The source is refused when fewer than 30% differ or the credited bits fall below 512. Only the primary frame is hashed; the reference is recorded in `assessment.health`.
 
-Digital image sensors (CMOS/CCD) are subject to various forms of physical noise, even when no light is present or when capturing a static scene. Key sources of this noise include:
+High-level `PhotoRandSeed` accepts flat uint16 two-dimensional 2×2 RGBG Bayer data and rejects other layouts, constant frames, invalid visible rectangles and oversized or changing files. It retains source SHA256, dimensions, CFA, black/white levels, decoder versions, the clipped fraction and constant low-bit planes. `assessment.repeated_in(previous)` compares fingerprints without persistent sidecars.
 
-*   **Shot Noise**: Random fluctuations in the number of photons hitting the sensor.
-*   **Read Noise**: Electronic noise introduced during the digitization of the analog signal.
-*   **Thermal Noise (Dark Current)**: Noise caused by the thermal agitation of electrons within the sensor.
+## Why the whole frame
 
-By reading the **RAW** data (before any processing like denoising, demosaicing, or compression), we can isolate these tiny, unpredictable fluctuations.
+A dark pixel reads roughly "black level ± noise". Cutting out four low bits splits that small number across bit planes, so the upper bits of the nibble follow from the lower ones: the [predictability study](../research/photorand-validation/PREDICTABILITY_REPORT.md) predicted bit 3 at 97%. That is an artifact of slicing, not a sensor weakness. The old stride-64 grid also discarded all but 5,985 of 24.3 million pixels, leaving too little data to assess. Hashing complete values keeps the noise wherever it falls.
 
-## Implementation Details
+## Entropy budget
 
-### 1. Data Ingestion (`low_level/ingest.py`)
-We use the `rawpy` library to access the unprocessed sensor grid. This ensures we are working with the "pure" values captured by the hardware, which contain the most entropy.
+Measured on the Sony a7C lens-cap frames (first eight per condition, consecutive shots at identical settings, all 24,337,152 pixels) by [whole_frame_entropy.py](../research/photorand-validation/scripts/whole_frame_entropy.py); results in [summary.json](../research/photorand-validation/results/whole-frame-20261208/summary.json).
 
-### 2. Sampling and Isolation (`low_level/sample.py`)
-To extract the most random components and reduce spatial correlation (where neighboring pixels might share similar noise characteristics), we perform two steps:
+| Mode | Pixels that change between two shots | Estimated bits per frame | Credited after ÷10,000 |
+|---|---:|---:|---:|
+| ISO 100, 1/60 s | 71.9% | 22.1 M | 2,210 |
+| ISO 800, 1/60 s | 81.2% | 29.3 M | 2,930 |
+| ISO 3200, 1/60 s | 94.5% | 51.0 M | 5,098 |
+| ISO 51200, 1/60 s | 99.5% | 92.2 M | 9,217 |
+| Compressed RAW, ISO 800 | 64.8% | 18.3 M | 1,832 |
+| Long-exposure NR on, 10 s, ISO 800 | 75.0% | 24.3 M | 2,434 |
 
-*   **Grid Sampling**: We sample pixels at a fixed stride (e.g., every 64th pixel). This spreads the sampling across the entire sensor surface.
-*   **LSB Extraction**: We isolate the 4 **Least Significant Bits (LSBs)** of each sampled pixel value. The higher-order bits represent the actual image content (which is predictable), while the LSBs are dominated by the physical noise floor.
+The estimate works like this. If a share `c` of pixels repeats exactly between two shots, each pixel has on average at least `-log2(c)` bits of collision entropy, and min-entropy is always at least half of that. Summing over pixels gives the estimate. Dividing by 10,000 absorbs dependence between pixels and modelling error. SHA3-512 needs 512 bits of input uncertainty; the worst measured mode keeps more than three times that after the discount.
 
-### 3. Entropy Conditioning (`low_level/hash.py`)
-The raw "lsb-pool" extracted from the sensor might still have small statistical biases. To produce a perfectly uniform output, we pass the extracted bytes through a **cryptographic hash function**.
+The assumptions, and what the data says about each:
 
-*   **Algorithm**: SHA3-512
-*   **Purpose**: SHA3-512 acts as an "entropy blender." It compresses the large pool of harvested noise into a 64-byte (512-bit) digest. The avalanche effect of the hash ensures that any small amount of entropy in the input is distributed uniformly across the entire output block.
+- **Pixels are nearly independent.** Noise correlation between neighbouring pixels is at most 0.14; a linear predictor using all eight neighbours explains at most 2.4% of a pixel's noise. Row banding is at most 1.2% of the variance.
+- **Frames are independent in time.** Correlations between successive frame differences are −0.53 to −0.48 and within 0.005 of zero for disjoint ones; independent frames give −0.5 and 0.
+- **The frame is private.** Anyone holding the RAW file reproduces the digest exactly. The photograph is the secret.
+- **The noise is physical.** No data can exclude deterministic pseudo-noise added by firmware; this rests on sensor physics.
 
-## Conclusion
+## Limits
 
-The result is a 64-byte "seed" of true randomness, rooted in the physical reality of the camera sensor's environment. This seed is highly secure and suitable for use in cryptographic applications or as a source for a CSPRNG.
+- One camera body, one session, one temperature. Other cameras, phones and operating conditions are unmeasured; the health check is the per-capture guard.
+- The health check cannot tell sensor noise from a changed scene. Two different photographs pass it. It detects dead, replayed and synthetic sources; the per-pixel estimate is capped at 4 bits so a changed scene earns no more than the noisiest measured mode.
+- Without a health reference no entropy is credited, and the assessment says so.
+- The thresholds are not calibrated NIST SP 800-90B health tests, and the earlier undersized NIST runs on the legacy sampler remain as recorded.
+- `PhotoRandEngine` still XORs fresh OS randomness into every output. Camera entropy is defence in depth there, not a replacement.
+
+`sample_entropy_grid` (stride 64, four low bits, profile `photorand/raw-full-grid64-lsb4-v1`) remains as a legacy research function. Digests from that profile are not reproduced by the current default.

@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-08T15:25:27.282563+00:00",
+  "groups": 19,
+  "frames": 237,
+  "score_rows": 3458,
+  "source_file_count_unchanged": 244,
+  "known_raw_digest_replays": 237,
+  "independent_stream_replays": 19,
+  "synthetic_replays": 3,
+  "unchanged_production_source_config_hashes": 55,
+  "code_sha256": {
+    "scripts/predict_widebits.py": "1aa8b703b07d50af229e63deb74723a0c01331e6e43585d8731c136ca836e754",
+    "scripts/check_camera_security.py": "f73b4e0a42bfa9b88a8e9bd7eeb8969348b0f1239cadb41c96ee51be30827c0e",
+    "scripts/finish_widebits.py": "dffd1056d6e1214e38c7997e53e4d32bfd18a6cdbdccb85291ad44d341a165c4",
+    "scripts/predict_samples.py": "30a3ac625f5cccf0c4f5580ce656267a0e38cd57c22268b20f87c700be2cbda6"
+  },
+  "test_sha256": "6a27118118719644c1db0bf7f0616459e3423e3ef981c79cd16e96cddeed1883",
+  "issues": []
+}

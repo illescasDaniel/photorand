@@ -1,0 +1,23 @@
+{
+  "selected_paths": 16,
+  "unique_source_sha256": 15,
+  "camera_models": [
+    "Canon EOS 600D",
+    "Canon EOS M200",
+    "ILCE-7C",
+    "Pixel 10a",
+    "iPhone 14 Pro",
+    "iPhone 7 Plus"
+  ],
+  "metric_rows": 1416,
+  "full_grid_rows": 1152,
+  "production_api_proof_rows": 16,
+  "duplicate_source_groups": [
+    [
+      "frame_03",
+      "frame_10"
+    ]
+  ],
+  "failures": [],
+  "note": "Counts are path-level; duplicate copies are not independent captures."
+}

@@ -1,0 +1,12 @@
+{
+  "records": 6012,
+  "camera_model_counts": {
+    "ILCE-7C": 4592,
+    "Canon EOS 600D": 784,
+    "iPhone 7 Plus": 5,
+    "Canon EOS M200": 562,
+    "iPhone 14 Pro": 58,
+    "Pixel 10a": 11
+  },
+  "note": "EXIF values retained by IFD group. Preview bitdepth/compression must not be used as sensor values. Temperature only when explicit tag exists. Scene type unknown absent acquisition records."
+}

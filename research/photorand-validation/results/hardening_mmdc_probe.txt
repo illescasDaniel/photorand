@@ -1,0 +1,12 @@
+Generating single mermaid chart
+
+Error: Could not find Chrome (ver. 131.0.6778.204). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome-headless-shell`) or
+ 2. your cache path is incorrectly configured (which is: /home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (file:///home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/npm/_npx/ad2f3e9e879ac2d0/node_modules/puppeteer-core/lib/esm/puppeteer/node/BrowserLauncher.js:266:27)
+    at ChromeLauncher.computeLaunchArguments (file:///home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/npm/_npx/ad2f3e9e879ac2d0/node_modules/puppeteer-core/lib/esm/puppeteer/node/ChromeLauncher.js:85:24)
+    at async ChromeLauncher.launch (file:///home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/npm/_npx/ad2f3e9e879ac2d0/node_modules/puppeteer-core/lib/esm/puppeteer/node/BrowserLauncher.js:45:28)
+    at async run (file:///home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/npm/_npx/ad2f3e9e879ac2d0/node_modules/@mermaid-js/mermaid-cli/src/index.js:500:17)
+    at async cli (file:///home/daniel/Projects/Code/Python/photorand/research/photorand-validation/cache/npm/_npx/ad2f3e9e879ac2d0/node_modules/@mermaid-js/mermaid-cli/src/index.js:202:3)
+

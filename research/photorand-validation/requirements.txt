@@ -1,0 +1,6 @@
+rawpy==0.28.0
+numpy==2.5.5
+cryptography==51.0.1
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.2.0

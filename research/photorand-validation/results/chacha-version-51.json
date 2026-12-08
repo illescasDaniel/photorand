@@ -1,0 +1,19 @@
+{
+  "python": "3.15.1",
+  "cryptography": "51.0.1",
+  "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+  "input_type": "synthetic_known_public_seed",
+  "counter_boundary_seed_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1fffffffff112233445566778899aabbcc00000000000000000000000000000000",
+  "last_32bit_counter_block_hex": "faba13f5e4442acdf853f7794d227b0152d361084840924be547a07e92c6ce92031b9b2f578366e178562954182871dbbac664e42583f22ffefed699ccc362e2",
+  "after_last_32bit_block": {
+    "outcome": "ValueError",
+    "message": "Exceeded the maximum number of bytes that can be encrypted with ChaCha20 for this nonce. The 32-bit counter portion of the nonce would overflow."
+  },
+  "request_65bytes_at_last_32bit_counter": {
+    "outcome": "ValueError",
+    "message": "Exceeded the maximum number of bytes that can be encrypted with ChaCha20 for this nonce. The 32-bit counter portion of the nonce would overflow."
+  },
+  "ordinary_seed_stream_128_hex": "c7936a8709bb1e3c3c923bf0a1d065c51d0ef90d51a13b9e47f0b60327a2a11a251fa5f8199b8f5c7a8c3a7b11703d47447bc7865ccbde0dd826de4261d6b0ab6f7754f2a5809d3e0b0a5cb928c67762318d66bb8cb362d2c095841d07557b1bc4c72a4f6c6dacce05823e45872a1e2b14e356dad596c2194264eed11f1f9a7c",
+  "ignored_tail_demonstration": true,
+  "source_hash": "dd9c8941b9e3f15b3ca21528da75984ea416edf3cd7efec84c2478d22a6844a7"
+}

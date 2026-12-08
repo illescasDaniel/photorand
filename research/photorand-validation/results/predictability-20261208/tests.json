@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-08T12:55:57.959973+00:00",
+  "command": ".venv/bin/python -m pytest research/photorand-validation/tests/test_predict_samples.py -q",
+  "exit_code": 0,
+  "tests_passed": 8,
+  "seconds_reported_by_pytest": 0.36,
+  "test_sha256": "327cf4d8151841b2b315ec36289d947fe3e3c2f13e5989b9b0cb418ae43175a6",
+  "tests": [
+    "test_splits_are_chronological_disjoint_and_cover_all_frames",
+    "test_histogram_tree_learns_rule_and_returns_smoothed_probabilities",
+    "test_constant_tree_is_valid_leaf",
+    "test_held_out_values_do_not_change_fitted_feature_statistics",
+    "test_current_target_and_future_prefix_do_not_leak_into_features",
+    "test_scores_match_independent_arithmetic",
+    "test_constant_source_and_cycling_source_are_predicted",
+    "test_selection_uses_validation_loss_only"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-08T12:09:46.672656+00:00",
+  "unchanged_v2_source_configuration_hashes": 55,
+  "research_code_and_dependency_hashes": 11,
+  "resolved_local_documentation_links": 62,
+  "study_histograms_and_bit_fraction_checks": 237,
+  "figures": 8,
+  "notes": "File/metadata/budget/restoration checks are in audit.json; research test execution logs are retained separately. No new camera operations."
+}

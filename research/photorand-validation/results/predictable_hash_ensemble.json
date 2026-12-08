@@ -1,0 +1,13 @@
+{
+  "bytes": 1048576,
+  "sha256": "7e401c4a235a160f182394e5be3e86456534efd91ae603cdc491190c6e769619",
+  "bit_one_fraction": 0.49993598461151123,
+  "monobit_p": 0.7107740323698328,
+  "byte_chisquare": 240.3525390625,
+  "byte_chisquare_p": 0.7362356274406016,
+  "runs_prefix_bytes": 1048576,
+  "runs": 4193086,
+  "runs_p": 0.4003351008618913,
+  "byte_lag1_corr_prefix": 0.000479126967962194,
+  "note": "Known sequential counter input, concatenation of 16384 deterministic64-byte hashes. Zero secrecy relative to adversary knowing construction. Exploratory Python tests; three p-values, no statistical battery or security certification; runs uses first1MiB."
+}

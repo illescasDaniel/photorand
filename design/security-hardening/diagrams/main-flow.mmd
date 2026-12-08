@@ -1,0 +1,56 @@
+sequenceDiagram
+    autonumber
+    actor U as Python caller or CLI
+    participant API as PhotoRand API
+    participant RAW as rawpy and source assessment
+    participant MASK as Camera mask
+    participant OS as os.urandom
+    participant DET as Deterministic engine
+    participant OUT as Exclusive CLI output
+    U->>API: source and requested output operation
+    alt F1 invalid argument or resource limit
+        API-->>U: ValueError or TypeError before expensive work
+    else valid request
+        API->>RAW: decode and retain representation metadata
+        alt F2 missing malformed or unsupported source
+            RAW-->>U: source error without output
+        else decoded supported source
+            RAW->>RAW: compute profile and gross failure diagnostics
+            alt F3 constant or unusable sampled source
+                RAW-->>U: source assessment error without output
+            else assessed context available
+                RAW-->>API: versioned camera digest and assessment
+                alt secure default
+                    API->>MASK: compute public mask for requested length
+                    alt F4 mask or OS bytes unavailable or wrong length
+                        API->>OS: request fresh bytes when mask succeeds
+                        OS-->>U: generation error with no fallback
+                    else both inputs complete
+                        API->>OS: request fresh bytes
+                        OS-->>API: fresh OS output
+                        API->>API: XOR with camera mask
+                    end
+                else explicit deterministic class
+                    API->>DET: request bounded stream bytes
+                    alt F5 forked object or exhausted stream budget
+                        DET-->>U: explicit error before state advances
+                    else F6 unsupported cipher backend contract
+                        DET-->>U: backend error with no fallback
+                    else deterministic operation valid
+                        DET-->>API: replayable experimental bytes
+                    end
+                end
+                opt CLI output file requested after successful generation
+                    API->>OUT: create new file with owner permissions
+                    alt F7 destination exists or races with another writer
+                        OUT-->>U: refuse without changing existing contents
+                    else F8 filesystem write failure
+                        OUT-->>U: error with possible partial new file
+                    else write succeeds
+                        OUT-->>U: completed output file
+                    end
+                end
+                API-->>U: bytes or converted values on success only
+            end
+        end
+    end
