@@ -1,0 +1,10 @@
+Calculating baseline statistics...
+H_original: 7.351620
+H_bitstring: 0.995055
+min(H_original, 8 X H_bitstring): 7.351620
+** Passed chi square tests
+
+** Passed length of longest repeated substring test
+
+** Failed IID permutation tests
+
