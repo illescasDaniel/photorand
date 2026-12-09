@@ -4,9 +4,9 @@ Updated: 2026-12-09. Released as 2.0.0 (tag `v2.0.0` on `main`). This file recor
 
 ## Authorization and scope
 
-The user approved the [security design](design/security-hardening/DESIGN.md) and explicitly delegated all subsequent SDD decisions: “all approved, be independent.” The spec/architecture are recorded in [SPEC.md](specs/security-hardening/SPEC.md) and [ARCHITECTURE.md](specs/security-hardening/ARCHITECTURE.md). No further manual stage approvals are required. Standing restrictions on /mnt, publishing and source data still apply.
+The user approved the [security design](design/security-hardening/DESIGN.md) and explicitly delegated all subsequent SDD decisions: “all approved, be independent.” The spec/architecture are recorded in [SPEC.md](specs/security-hardening/SPEC.md) and [ARCHITECTURE.md](specs/security-hardening/ARCHITECTURE.md). No further manual stage approvals are required. Restrictions on /mnt and the private source data applied throughout; publishing was authorized separately for the 2.0.0 release.
 
-The OS-backed implementation is present. Six local full gates pass (178 tests,92% coverage each); the [independent re-grade](research/photorand-validation/V2_CODE_REVIEW.md) records PASS with no findings. This is not a physical-camera entropy proof, certification or permission to replace OS randomness. Historical [REPORT.md](research/photorand-validation/REPORT.md) and its negative results remain frozen v1 evidence.
+The OS-backed implementation is present. At the time six local full gates passed (178 tests, 92% coverage each; the suite now has 204); the [independent re-grade](research/photorand-validation/V2_CODE_REVIEW.md) records PASS with no findings. This is not a physical-camera entropy proof, certification or permission to replace OS randomness. Historical [REPORT.md](research/photorand-validation/REPORT.md) and its negative results remain frozen v1 evidence.
 
 ## Report remediation
 
