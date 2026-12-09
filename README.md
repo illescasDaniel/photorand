@@ -7,6 +7,8 @@ PhotoRand hashes a whole RAW photograph into a 64-byte digest and mixes it with 
 
 Version 1 called itself a "True Random Number Generator". Our own measurements did not support that claim, so version 2 changes both the extractor and the claim. It now states how much entropy one camera's frames contain, how that was measured, and where the argument stops.
 
+![PhotoRand v2: whole RAW frame hashed with SHA3-512, then mixed with fresh OS bytes and a per-read nonce by SHAKE256](https://raw.githubusercontent.com/illescasDaniel/photorand/main/docs/figures/architecture-v2.webp)
+
 | Interface | Behavior | Security boundary |
 |---|---|---|
 | `PhotoRandEngine` | SHAKE256 of the camera digest, 32 fresh `os.urandom` bytes and a per-read nonce, on every read | Never weaker than the OS generator. Stays unpredictable if the OS bytes fail while the RAW stays private (camera side credited only after a passed `health_reference` check) |
