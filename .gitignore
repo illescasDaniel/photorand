@@ -221,3 +221,6 @@ __marimo__/
 .quality/
 .quality-gate.lock
 .testmondata*
+
+# Agent project memory (kept locally, not published)
+memory/
