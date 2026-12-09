@@ -5,7 +5,7 @@ summary: Short operational summary of whole-frame SHA3-512 extraction, the two-s
 type: reference
 status: current
 updated: 2026-12-09
-verified: 2026-12-08 b734618
+verified: 2026-12-09 4c59fd3
 covers: [src/photorand/low_level/sample.py, src/photorand/low_level/assess.py, src/photorand/low_level/ingest.py, src/photorand/high_level/seed.py]
 related: []
 supersedes:
