@@ -1,0 +1,25 @@
+{
+  "streams": [
+    {
+      "name": "exact_residual",
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 8,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/exact_residual.bin",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.7,
+          "min_entropy_per_symbol": 2.722767,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/exact_residual_ea_non_iid.txt"
+        },
+        "ea_iid": {
+          "returncode": 0,
+          "seconds": 146.5,
+          "min_entropy_per_symbol": 4.038388,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/exact_residual_ea_iid.txt"
+        }
+      }
+    }
+  ]
+}

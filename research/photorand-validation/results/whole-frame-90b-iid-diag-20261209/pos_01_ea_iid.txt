@@ -1,0 +1,11 @@
+igamc: UNDERFLOW
+Calculating baseline statistics...
+H_original: 1.458857
+H_bitstring: 0.631577
+min(H_original, 6 X H_bitstring): 1.458857
+** Failed chi square tests
+
+** Passed length of longest repeated substring test
+
+** Failed IID permutation tests
+

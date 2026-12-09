@@ -1,0 +1,68 @@
+{
+  "streams": [
+    {
+      "name": "frames1-8_rows2000-2250",
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 6,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/robust_frames1-8_rows2000-2250.bin",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.6,
+          "min_entropy_per_symbol": 0.322171,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/robust_frames1-8_rows2000-2250_ea_non_iid.txt"
+        }
+      }
+    },
+    {
+      "name": "frames1-8_rows500-750",
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 6,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/robust_frames1-8_rows500-750.bin",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.6,
+          "min_entropy_per_symbol": 0.32154,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/robust_frames1-8_rows500-750_ea_non_iid.txt"
+        }
+      }
+    },
+    {
+      "name": "frames1-8_rows3500-3750",
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 6,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/robust_frames1-8_rows3500-3750.bin",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.7,
+          "min_entropy_per_symbol": 0.320847,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/robust_frames1-8_rows3500-3750_ea_non_iid.txt"
+        }
+      }
+    },
+    {
+      "name": "frames9-16_rows2000-2250",
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 6,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/robust_frames9-16_rows2000-2250.bin",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.6,
+          "min_entropy_per_symbol": 0.324131,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/robust_frames9-16_rows2000-2250_ea_non_iid.txt"
+        }
+      }
+    }
+  ]
+}

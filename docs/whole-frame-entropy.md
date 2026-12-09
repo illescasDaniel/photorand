@@ -175,11 +175,35 @@ Reading the table:
 
 - **The bitstring step sets the ISO 100 figure.** The 90B non-IID value is the smaller of the literal estimate and a bitstring estimate times the symbol width. At ISO 100 the bitstring Compression estimate binds, at about 6 × 0.054.
 - **Control.** The ISO 100, 1/60 s values with pixels shuffled (same distribution, no spatial order) give 0.330. The low figure therefore comes from the bitstring step on a 33-value alphabet, not from pixel order. Shuffled literal H_original is 1.501 against 1.467 for real data, about 2% and in line with the dependence cost in 6.2.
-- **IID track not used.** All 19 IID runs fail the permutation tests on the real streams; the shuffled control passes. The permutation test shuffles the sequence many times and checks whether the estimate changes. A failure means the order of the values carries information. Here that is pixel-order structure, consistent with the row banding in 6.2. The IID numbers are therefore not reported.
+- **IID track not used.** All 19 IID runs fail the permutation tests on the real streams; the shuffled control passes. The permutation test shuffles the sequence many times and checks whether the estimate changes. A failure means the order of the values carries information. Here that is pixel-order structure, explained in 6.5. The IID numbers are therefore not reported.
 - **Ranking differs by method.** Under the collision bound compressed RAW is the weakest mode. Under the 90B non-IID estimate ISO 100 is the weakest.
 - **Per frame.** Every condition clears 512 bits. The lowest is ISO 100, 1 s at 0.319 bits per pixel, about 777 bits per frame after the discount, which also clears the 576 bits in assumption 6. Four ISO 100 conditions (1/1000 s to 1 s) fall below the 1,800 bits claimed from section 6.1, and ISO 800, 10 s is at about 1,800.
 
 Limits: one frame and one 250-row region per condition; spatial stream only; no per-pixel temporal stream; no restart test (which needs about 1,000 cold starts); no IID result is relied on. This is not a formal SP 800-90B validation. Runtimes were about 100 s per IID run and 8 s per non-IID run. Results for all 19 conditions: [whole-frame-90b-all-20261209](../research/photorand-validation/results/whole-frame-90b-all-20261209/). The earlier four-condition run is in [whole-frame-90b-20261208](../research/photorand-validation/results/whole-frame-90b-20261208/).
+
+### 6.5 Why the IID test fails
+
+The IID permutation test fails on all 19 dark conditions on the real streams and passes on a shuffled copy. So the order of the values carries information. We looked into what makes up that order, on ISO 100, 1/60 s (scripts `whole_frame_90b_iid_diag.py` and `whole_frame_90b_structure.py`; results in `whole-frame-90b-iid-diag-20261209` and `whole-frame-90b-structure-20261209`).
+
+Ruled out as the whole cause:
+
+- **Colour sites alone.** Each of the four 2×2 Bayer positions, taken alone, still fails the test.
+- **Integer rounding.** A residual without the integer floor, `8·frame₁ − total`, also fails.
+- **Row averages alone.** Removing each row's median still fails. This step is inconclusive for row banding, because median removal leaves row averages uneven.
+
+Found in the data:
+
+- **Local correlation two pixels apart.** Same-colour pixels two steps apart in a row correlate at r ≈ 0.12, and 0.11 after row averages are removed. Immediate neighbours correlate at about 0.01.
+- **Row banding.** Row averages spread about five times more than independent noise would give (0.097 against 0.018 on the stored stream).
+- **Colour sites differ.** Residual averages are about 0.42 at two sites and 0.17 at the other two.
+- **Non-identical pixels.** Each pixel's variance over the eight frames correlates 0.27 with the pixel directly below it. The pixels are not identically distributed, which the IID test assumes.
+- **Not drift.** Column and row averages are flat across the frame, within 0.05 counts.
+
+The source of the local correlation is not identified. It looks like in-camera raw processing or readout, but that is not shown. The failure is structural and does not by itself invalidate the non-IID estimate, which makes no independence assumption.
+
+**The 0.32 figure depends on bit packing.** The official non-IID value is the smaller of the literal estimate, 1.44 to 1.47 per pixel at ISO 100, and a bitstring estimate times six bits. The bitstring term depends on how values are packed into bits: most values sit between 12 and 18, so the top bits are nearly fixed and flip together at 16. The floor-free residual packs differently and gives 2.72 per 8-bit symbol. So 0.32 is a conservative figure, partly set by packing. Report the literal 1.44 to 1.47 alongside it.
+
+**Robustness and colour sites.** The non-IID figure holds at 0.321 to 0.322 on other row bands (rows 500–750 and 3500–3750) and 0.324 on the independent frames 9–16. The weakest single colour site gives 0.312 per pixel, about 759 bits per frame, still above the 576 that assumption 6 requires.
 
 ## 7. Assumptions and threat model
 

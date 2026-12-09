@@ -1,0 +1,154 @@
+{
+  "stats": [
+    {
+      "position": [
+        0,
+        0
+      ],
+      "n": 1000000,
+      "mean": 0.4161,
+      "std": 1.1529
+    },
+    {
+      "position": [
+        0,
+        1
+      ],
+      "n": 1000000,
+      "mean": 0.1693,
+      "std": 1.0986
+    },
+    {
+      "position": [
+        1,
+        0
+      ],
+      "n": 1000000,
+      "mean": 0.1682,
+      "std": 1.1011
+    },
+    {
+      "position": [
+        1,
+        1
+      ],
+      "n": 1000000,
+      "mean": 0.4168,
+      "std": 1.119
+    }
+  ],
+  "summary": {
+    "mean_spread": 0.2486,
+    "std_spread_relative": 0.0486
+  },
+  "streams": [
+    {
+      "name": "pos_00",
+      "position": [
+        0,
+        0
+      ],
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 5,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/pos_00.bin",
+      "sha256": "2aa9112d3178eabd381132239b33ee720a711e0f2763e93bc86a54d2aa43c241",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.1,
+          "min_entropy_per_symbol": 1.135356,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_00_ea_non_iid.txt"
+        },
+        "ea_iid": {
+          "returncode": 0,
+          "seconds": 156.4,
+          "min_entropy_per_symbol": 1.591172,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_00_ea_iid.txt"
+        }
+      }
+    },
+    {
+      "name": "pos_01",
+      "position": [
+        0,
+        1
+      ],
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 6,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/pos_01.bin",
+      "sha256": "c8be27a44b382ae5e8b42931b24ddf503eef1c1904eb47d4c54e7caf5a7ab30e",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.4,
+          "min_entropy_per_symbol": 0.311916,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_01_ea_non_iid.txt"
+        },
+        "ea_iid": {
+          "returncode": 0,
+          "seconds": 109.3,
+          "min_entropy_per_symbol": 1.458857,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_01_ea_iid.txt"
+        }
+      }
+    },
+    {
+      "name": "pos_10",
+      "position": [
+        1,
+        0
+      ],
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 6,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/pos_10.bin",
+      "sha256": "ccfdcaa7d70dcf92747756e03731609ecca2d6a3b3c7747c6f1c439056215680",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.7,
+          "min_entropy_per_symbol": 0.312509,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_10_ea_non_iid.txt"
+        },
+        "ea_iid": {
+          "returncode": 0,
+          "seconds": 110.9,
+          "min_entropy_per_symbol": 1.456739,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_10_ea_iid.txt"
+        }
+      }
+    },
+    {
+      "name": "pos_11",
+      "position": [
+        1,
+        1
+      ],
+      "samples": 1000000,
+      "mapping": "offset_by_min",
+      "lossless": true,
+      "bits_per_symbol": 5,
+      "file": "data/whole-frame-90b-iid-diag-20261209/data/pos_11.bin",
+      "sha256": "10fef5432699dfc6fee8fad02aa403f8f1c42eb2ea98524c42be871136dc28f0",
+      "assessment": {
+        "ea_non_iid": {
+          "returncode": 0,
+          "seconds": 7.2,
+          "min_entropy_per_symbol": 1.094301,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_11_ea_non_iid.txt"
+        },
+        "ea_iid": {
+          "returncode": 0,
+          "seconds": 170.5,
+          "min_entropy_per_symbol": 1.592412,
+          "log": "data/whole-frame-90b-iid-diag-20261209/results/pos_11_ea_iid.txt"
+        }
+      }
+    }
+  ]
+}
