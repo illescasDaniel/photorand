@@ -13,7 +13,7 @@ superseded_by:
 ---
 # Whole-frame camera entropy: method, evidence and limits
 
-Status: 2026-12-08, branch `develop`, PhotoRand 2.0.0 (unpublished). This is the reference document for the current extractor. It is written so that a new contributor, another agent or a paper draft can start from it without reading the earlier reports.
+Status: 2026-12-09, PhotoRand 2.0.0. This is the reference document for the current extractor. It is written so that a new contributor, another agent or a paper draft can start from it without reading the earlier reports.
 
 Short operational summary: [entropy-extraction.md](entropy-extraction.md). Earlier investigation, kept as historical evidence: [research/photorand-validation](../research/photorand-validation/SUMMARY.md).
 
@@ -21,11 +21,15 @@ Short operational summary: [entropy-extraction.md](entropy-extraction.md). Earli
 
 PhotoRand derives a 64-byte digest from one RAW photograph. The question was whether that digest can be defended as unpredictable.
 
-- **Claim.** A RAW frame from the measured camera, taken privately, contains at least 1,800 bits of min-entropy after a 10,000× safety discount, in every tested mode, by the collision bound (section 6.1). SHA3-512 of the whole frame therefore yields a 512-bit digest an attacker cannot predict, under the assumptions in section 6.
-- **NIST check.** The SP 800-90B non-IID estimate, run on all 19 conditions, gives at least about 777 bits per frame (ISO 100, 1 s). That is above 512 but below the 1,800 figure for four ISO 100 conditions (1/1000 s to 1 s). Compressed RAW, long-exposure NR and the ISO 800 and higher conditions come out at or above it. See section 6.4.
+- **Claim.** A RAW frame from the measured camera, taken privately, contains at least about 777 bits of min-entropy after a 10,000× safety discount, in every tested mode. That is the NIST SP 800-90B non-IID estimate for the weakest of 19 conditions (ISO 100, 1 s; section 6.4), and it is above the 576 bits (512 + 64) that a full-entropy 512-bit output needs. SHA3-512 of the whole frame therefore yields a 512-bit digest an attacker cannot predict, under the assumptions in section 7.
+- **Second method.** A collision bound from two consecutive shots (section 6.1) gives at least 1,832 bits per frame, with compressed RAW the weakest mode. It is higher than the 90B figure for four ISO 100 conditions (1/1000 s to 1 s) and lower for the rest. The two methods rank modes differently; the lower figure is the one quoted first. The shipped health check computes the collision bound.
 - **Method.** Compare two consecutive shots at identical settings. The share of pixels that repeat exactly bounds the collision entropy of the frame, which bounds its min-entropy.
 - **Change in direction.** Earlier work sampled one pixel in 4,096 and kept four low bits. That discarded almost all the data and created dependence between the kept bits. Hashing every pixel at full bit depth removes both problems.
 - **Not claimed.** "True" or quantum randomness, certification, or security when the RAW file is known to the attacker.
+
+![Credited bits per frame for all 19 conditions by both methods, every one above the 576 needed](figures/whole-frame-bits.png)
+
+Figure: both estimates per condition after the 10,000× discount, from `summary.json` and the 90B logs, drawn by `research/photorand-validation/scripts/plot_whole_frame_bits.py`.
 
 ## 2. What can and cannot be proven
 
@@ -177,7 +181,7 @@ Reading the table:
 - **Control.** The ISO 100, 1/60 s values with pixels shuffled (same distribution, no spatial order) give 0.330. The low figure therefore comes from the bitstring step on a 33-value alphabet, not from pixel order. Shuffled literal H_original is 1.501 against 1.467 for real data, about 2% and in line with the dependence cost in 6.2.
 - **IID track not used.** All 19 IID runs fail the permutation tests on the real streams; the shuffled control passes. The permutation test shuffles the sequence many times and checks whether the estimate changes. A failure means the order of the values carries information. Here that is pixel-order structure, explained in 6.5. The IID numbers are therefore not reported.
 - **Ranking differs by method.** Under the collision bound compressed RAW is the weakest mode. Under the 90B non-IID estimate ISO 100 is the weakest.
-- **Per frame.** Every condition clears 512 bits. The lowest is ISO 100, 1 s at 0.319 bits per pixel, about 777 bits per frame after the discount, which also clears the 576 bits in assumption 6. Four ISO 100 conditions (1/1000 s to 1 s) fall below the 1,800 bits claimed from section 6.1, and ISO 800, 10 s is at about 1,800.
+- **Per frame.** Every condition clears 512 bits. The lowest is ISO 100, 1 s at 0.319 bits per pixel, about 777 bits per frame after the discount, which also clears the 576 bits in assumption 6. Four ISO 100 conditions (1/1000 s to 1 s) come out below their collision-bound figures in section 6.1, and ISO 800, 10 s is about level with its figure there. This is why the headline in section 1 is 777 bits, not 1,832.
 
 Limits: one frame and one 250-row region per condition; spatial stream only; no per-pixel temporal stream; no restart test (which needs about 1,000 cold starts); no IID result is relied on. This is not a formal SP 800-90B validation. Runtimes were about 100 s per IID run and 8 s per non-IID run. Results for all 19 conditions: [whole-frame-90b-all-20261209](../research/photorand-validation/results/whole-frame-90b-all-20261209/). The earlier four-condition run is in [whole-frame-90b-20261208](../research/photorand-validation/results/whole-frame-90b-20261208/).
 
@@ -214,7 +218,7 @@ The claim holds against an attacker who knows the camera model, the settings, th
 3. **Pixels are approximately independent**, measured in section 6.2, with the 10,000× discount as margin.
 4. **Frames are independent in time**, measured in section 6.2.
 5. **The decoder is honest.** LibRaw returns the stored values. Camera-side processing before storage is part of the measured source.
-6. **SHA3-512 behaves as a good conditioner.** With at least 1,800 bits of input min-entropy against a 512-bit output, the usual requirement for a full-entropy output (input entropy of at least the output length plus 64 bits, as in NIST SP 800-90C) is met with margin. Under the 90B non-IID estimate, the lowest condition (ISO 100, 1 s, section 6.4) keeps about 777 bits, which still meets the 576-bit requirement (512 + 64).
+6. **SHA3-512 behaves as a good conditioner.** The usual requirement for a full-entropy output is input entropy of at least the output length plus 64 bits (NIST SP 800-90C), so 576 bits for SHA3-512. The lowest condition keeps about 777 bits under the 90B non-IID estimate (ISO 100, 1 s, section 6.4) and 1,832 under the collision bound (compressed RAW, section 6.1). Both meet it.
 
 ## 8. The construction
 
@@ -237,7 +241,7 @@ Constants live in `src/photorand/contracts.py`: `MIN_DIFFERING_FRACTION = 0.30`,
 Not in general. A healthy OS generator (`os.urandom`, `secrets`) is already computationally indistinguishable from uniform; no extra input makes it measurably better, and statistical tests cannot show a difference. The defensible claim is narrower:
 
 - **Never worse.** `PhotoRandEngine` always includes 32 fresh OS bytes, so with a public photo it is as strong as the OS.
-- **Survives an OS RNG failure.** If the OS bytes are predictable to the attacker for any reason (a broken or backdoored kernel generator, for example), a private RAW still contributes the bound of section 6 and output stays unpredictable. This needs a fresh, private photo that passed the two-shot health check; without `health_reference` nothing is measured or credited.
+- **Survives an OS RNG failure.** If the OS bytes are predictable to the attacker for any reason (a broken or backdoored kernel generator, for example), a private RAW still contributes the entropy measured in section 6 and output stays unpredictable. This needs a fresh, private photo that passed the two-shot health check; without `health_reference` nothing is measured or credited.
 - **Such failures are rare on current platforms.** Since Python 3.6 (PEP 524) `os.urandom` blocks on Linux until the kernel generator is seeded, which removes the early-boot case for Python. Historical incidents (weak keys from freshly booted headless devices; randomness reused after a virtual machine is reset to a snapshot) are why "hedging" with an extra secret input is studied at all. Against a VM reset the per-read nonce keeps outputs distinct, but whoever holds the snapshot also holds the digest.
 - **Not protected:** an attacker who controls the OS or the Python process, or who has the RAW file.
 

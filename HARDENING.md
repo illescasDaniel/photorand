@@ -1,6 +1,6 @@
 # Security hardening progress
 
-Updated: 2026-12-08. Branch: `codex/security-hardening`. Local package version 2.0.0; no commits, pushes or releases.
+Updated: 2026-12-09. Released as 2.0.0 (tag `v2.0.0` on `main`). This file records the hardening work as it happened. The current evidence is in [whole-frame-entropy.md](docs/whole-frame-entropy.md).
 
 ## Authorization and scope
 
@@ -40,12 +40,8 @@ Three design diagrams render with Mermaid 11.4.1 / CLI 11.4.2; offline SVGs are 
 - Completed: [saved-sample predictors](research/photorand-validation/PREDICTABILITY_REPORT.md),19 separate conditions,237 freshly verified grids,11 new analysis checks. Higher low-bit planes show strong within-nibble redundancy; failure to predict the lowest bit does not establish entropy. A one-LSB candidate is recorded for future independent validation, without new photos or production changes.
 - Completed: [eight-bit comparison and security replay](research/photorand-validation/CAMERA_SECURITY_ASSESSMENT.md), 19 conditions, 237 digest/19 stream replays, seven new checks; no new photos or production changes.
 - Physical-source claims still need a conservative block conditional entropy bound. The [source-model plan](research/photorand-validation/SOURCE_MODEL_PLAN.md) proposes a 24-photo feasibility pilot requiring a new budget, followed by separately justified calibration/validation. The [capture protocol](research/photorand-validation/CAPTURE_PROTOCOL.md) is a reference, not authorization for more photos; any future shooting needs a new agreed budget. Code hardening cannot establish camera entropy.
-- Remote CI/release remains a later explicitly authorized action; no hosted success is claimed.
+- Remote CI runs on GitHub Actions for every push to `develop` and `main` (Python 3.11 to 3.15) and passed for the 2.0.0 release.
 
 ## Whole-frame extractor (2026-12-08)
 
-The default extractor now hashes the whole RAW frame at full bit depth (profile `photorand/raw-full-frame-v2`), with an optional two-shot health check. This supersedes the "no positive bound" status above for the measured a7C dark modes: the [entropy budget](docs/entropy-extraction.md) credits 1,800–9,200 bits per frame after a 10,000× discount, under stated assumptions. The one-LSB candidate and the illuminated 24-photo pilot are no longer needed for this claim. Digests differ from the legacy profile. Local suite: 198 tests, 94% coverage on Python 3.15; the other interpreter gates have not been rerun since this change.
-
-## Constraints and monitoring
-
-All of /mnt is read-only. Work and caches stay in this repository. No commits/pushes/releases, proposal/submission text or website edits are authorized. Check usage every five minutes during active work; gracefully checkpoint/pause at 5% or less remaining in any window. Missing data is unknown, not zero.
+The default extractor now hashes the whole RAW frame at full bit depth (profile `photorand/raw-full-frame-v2`), with an optional two-shot health check. This supersedes the "no positive bound" status above for the measured a7C dark modes: after a 10,000× discount the weakest of 19 modes keeps about 777 bits per frame by the NIST SP 800-90B non-IID estimate and 1,832 by the collision bound, against 576 needed, under stated assumptions ([entropy budget](docs/entropy-extraction.md), [method](docs/whole-frame-entropy.md)). The one-LSB candidate and the illuminated 24-photo pilot are no longer needed for this claim. Digests differ from the legacy profile. The full gate runs in CI on Python 3.11 to 3.15.

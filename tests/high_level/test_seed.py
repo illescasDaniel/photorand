@@ -9,7 +9,7 @@ TEST_IMAGE = str(DATA_DIR / "DSC02111.ARW")
 
 
 class TestPhotoRandSeed:
-	"""Tests for the PhotoRandSeed (TRNG) class."""
+	"""Tests for the PhotoRandSeed camera-digest class."""
 
 	def test_init_and_to_bytes(self):
 		"""Verify that a seed can be initialized from an image and returns 64 bytes."""

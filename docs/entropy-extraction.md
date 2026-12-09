@@ -4,7 +4,7 @@ title: Camera frame extraction
 summary: Short operational summary of whole-frame SHA3-512 extraction, the two-shot health check and the per-mode entropy budget table
 type: reference
 status: current
-updated: 2026-12-08
+updated: 2026-12-09
 verified: 2026-12-08 b734618
 covers: [src/photorand/low_level/sample.py, src/photorand/low_level/assess.py, src/photorand/low_level/ingest.py, src/photorand/high_level/seed.py]
 related: []
@@ -13,7 +13,7 @@ superseded_by:
 ---
 # Camera frame extraction
 
-PhotoRand hashes the **whole decoded RAW frame** with SHA3-512: every pixel, at full bit depth. An optional two-shot health check measures how much the frame differs from a second shot and refuses sources that change too little. The claim is an entropy budget under stated assumptions, not a certification and not "true randomness".
+PhotoRand hashes the **whole decoded RAW frame** with SHA3-512: every pixel, at full bit depth. An optional two-shot health check measures how much the frame differs from a second shot and refuses sources that change too little. The claim is an entropy budget under stated assumptions, not a certification and not "true randomness". On the measured camera the weakest of 19 dark modes keeps about 777 bits per frame by the NIST SP 800-90B non-IID estimate, and 1,832 by the collision bound, after a 10,000× discount; 576 are needed.
 
 The full method, measurements, assumptions and open work are in [whole-frame-entropy.md](whole-frame-entropy.md).
 
@@ -43,7 +43,9 @@ Measured on the Sony a7C lens-cap frames (first eight per condition, consecutive
 | Compressed RAW, ISO 800 | 64.8% | 18.3 M | 1,832 |
 | Long-exposure NR on, 10 s, ISO 800 | 75.0% | 24.3 M | 2,434 |
 
-The estimate works like this. If a share `c` of pixels repeats exactly between two shots, each pixel has on average at least `-log2(c)` bits of collision entropy, and min-entropy is always at least half of that. Summing over pixels gives the estimate. Dividing by 10,000 absorbs dependence between pixels and modelling error. SHA3-512 needs 512 bits of input uncertainty; the worst measured mode keeps more than three times that after the discount.
+The estimate works like this. If a share `c` of pixels repeats exactly between two shots, each pixel has on average at least `-log2(c)` bits of collision entropy, and min-entropy is always at least half of that. Summing over pixels gives the estimate. Dividing by 10,000 absorbs dependence between pixels and modelling error. SHA3-512 needs 512 bits of input uncertainty, 576 with the usual 64-bit margin. By this method the worst measured mode keeps 1,832 bits after the discount.
+
+The NIST SP 800-90B non-IID estimate, run on all 19 conditions, is lower for four ISO 100 conditions: about 777 bits per frame at ISO 100, 1 s. That is the lowest figure from either method and the one to quote first ([whole-frame-entropy.md, section 6.4](whole-frame-entropy.md)). The health check credits the collision bound, so at ISO 100 it reports about 2,100 bits where the 90B estimate gives about 780.
 
 The assumptions, and what the data says about each:
 

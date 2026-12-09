@@ -4,7 +4,7 @@ title: Migrating from PhotoRand 1 to 2
 summary: v1 to v2 breaking changes: removed salt, new digest profile, deterministic engine, health reference, CLI output and limits
 type: how-to
 status: current
-updated: 2026-12-08
+updated: 2026-12-09
 verified:
 covers: [src/photorand/]
 related: []
@@ -13,7 +13,7 @@ superseded_by:
 ---
 # Migrating from PhotoRand 1 to 2
 
-Version 2.0.0 is a breaking change. It is on the `develop` branch and has not been published to PyPI.
+Version 2.0.0 is a breaking change: the same RAW gives a different digest, and the default engine is no longer reproducible.
 
 | v1 caller/assumption | v2 behavior |
 |---|---|

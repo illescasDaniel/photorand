@@ -1,23 +1,52 @@
 # photorand
 
 [![PyPI version](https://img.shields.io/pypi/v/photorand)](https://pypi.org/project/photorand/)
+[![Quality](https://github.com/illescasDaniel/photorand/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/illescasDaniel/photorand/actions/workflows/ci.yml)
 
-PhotoRand combines a camera-derived digest with fresh operating-system randomness, with a separate reproducible research mode. This checkout prepares **version 2.0.0**; it has not been published. The PyPI badge describes the published package, which may have different behavior.
+PhotoRand hashes a whole RAW photograph into a 64-byte digest and mixes it with fresh operating-system randomness on every read. A separate deterministic mode replays a photo's output for research.
+
+Version 1 called itself a "True Random Number Generator". Our own measurements did not support that claim, so version 2 changes both the extractor and the claim. It now states how much entropy one camera's frames contain, how that was measured, and where the argument stops.
 
 | Interface | Behavior | Security boundary |
 |---|---|---|
-| `PhotoRandEngine` | SHAKE256 of the camera digest, 32 fresh `os.urandom` bytes and a per-read nonce, on every read | Unpredictable while either the OS bytes or the RAW stays secret (camera side credited only with a passed `health_reference` check); equals OS security when the photo is public |
-| `DeterministicPhotoRandEngine` | Versioned camera-derived IETF ChaCha20 stream | Known input reproduces every byte; research only |
-| `PhotoRandSeed` | Assessed RAW → whole frame, full bit depth → SHA3-512; optional two-shot health check | Deterministic 64-byte digest; unpredictable only while the RAW stays private. See the [entropy budget](docs/entropy-extraction.md) |
+| `PhotoRandEngine` | SHAKE256 of the camera digest, 32 fresh `os.urandom` bytes and a per-read nonce, on every read | Never weaker than the OS generator. Stays unpredictable if the OS bytes fail while the RAW stays private (camera side credited only after a passed `health_reference` check) |
+| `DeterministicPhotoRandEngine` | Versioned camera-derived IETF ChaCha20 stream | Anyone with the RAW reproduces every byte; research only |
+| `PhotoRandSeed` | Assessed RAW → whole frame, full bit depth → SHA3-512; optional two-shot health check | Deterministic digest; unpredictable only while the RAW stays private |
 
-For ordinary keys, passwords and tokens without a camera, Python [`secrets`](https://docs.python.org/3/library/secrets.html) is simpler. PhotoRand does not claim to improve a healthy OS random source or repair a compromised OS/process. See [security guidance](SECURITY.md), the [whole-frame entropy analysis](docs/whole-frame-entropy.md) and the [docs index](docs/INDEX.md). The [original validation report](research/photorand-validation/REPORT.md) describes the legacy sampler and is kept as history.
+For ordinary keys, passwords and tokens, Python [`secrets`](https://docs.python.org/3/library/secrets.html) is simpler and enough. A healthy OS generator is not improved by a photograph. PhotoRand is defence in depth against an OS generator failure, and a worked example of measuring a physical entropy source.
+
+## Evidence
+
+![Credited bits per frame for 19 dark capture conditions, by two methods, all above 576](https://raw.githubusercontent.com/illescasDaniel/photorand/v2.0.0/docs/figures/whole-frame-bits.png)
+
+Measured on 237 lens-cap RAW frames from one Sony a7C, in 19 capture conditions (ISO 100 to 51200, 1/1000 s to 10 s, compressed RAW, long-exposure noise reduction):
+
+- Between two consecutive shots at identical settings, 65% to 99.5% of the 24.3 million pixels change.
+- After a 10,000× safety discount, the weakest condition keeps **about 777 bits per frame** by the NIST SP 800-90B non-IID estimate (ISO 100, 1 s), and **1,832 bits** by a collision bound from two shots (compressed RAW). A full-entropy SHA3-512 digest needs 576 (512 + 64).
+- Neighbouring pixels share at most 2.4% of their noise variance in a linear predictor, and frames behave as independent in time.
+
+What this does **not** establish: "true", quantum or certified randomness; a formal SP 800-90B validation; results for any other camera; security once the RAW file is known. The SP 800-90B IID test fails on every condition, and a correlation between same-colour pixels two apart (r ≈ 0.12) has no identified cause. Both are documented and covered by the discount, not explained away.
+
+| Read | For |
+|---|---|
+| [Whole-frame entropy: method, evidence and limits](https://github.com/illescasDaniel/photorand/blob/v2.0.0/docs/whole-frame-entropy.md) | The full argument, every table, assumptions and open work |
+| [Camera frame extraction](https://github.com/illescasDaniel/photorand/blob/v2.0.0/docs/entropy-extraction.md) | Short version: what the code does and the entropy budget |
+| [Output generation](https://github.com/illescasDaniel/photorand/blob/v2.0.0/docs/entropy-expansion.md) | The SHAKE256 combiner and the deterministic stream |
+| [Results](https://github.com/illescasDaniel/photorand/tree/v2.0.0/research/photorand-validation/results) | `whole-frame-20261208/summary.json`, `whole-frame-90b-all-20261209/` (raw NIST tool output) and `health-replay.json` |
+| [Analysis scripts](https://github.com/illescasDaniel/photorand/tree/v2.0.0/research/photorand-validation/scripts) | `whole_frame_entropy.py`, `whole_frame_90b.py`, `health_check_replay.py`, `plot_whole_frame_bits.py` |
+
+The RAW frames are private and not in the repository; the scripts, logs and summaries are. You can run the same measurement on your own camera with two shots at identical settings:
+
+```bash
+photorand extract hex --from first.ARW --health-reference second.ARW
+```
 
 ## Quick start
 
-Install this checkout in a virtual environment using Python 3.11 or newer:
+Requires Python 3.11 or newer.
 
 ```bash
-python -m pip install -e .
+python -m pip install "photorand>=2"
 ```
 
 ```python
@@ -36,7 +65,7 @@ research = DeterministicPhotoRandEngine(camera)  # reproducible; unsafe for secr
 replayable = research.next_bytes(128)
 ```
 
-The secure engine snapshots the digest before obtaining OS bytes; no OS key or keystream is retained on the instance. Its security argument is a hash combiner: an attacker must know both the OS bytes and the photograph to predict output ([details](docs/entropy-expansion.md)). It is not a certification. Output buffers and a live compromised Python process remain outside that guarantee.
+The secure engine snapshots the digest before obtaining OS bytes and keeps no OS key or keystream on the instance. To predict its output an attacker needs both the OS bytes and the photograph. Output buffers and a compromised Python process are outside that guarantee.
 
 ## CLI
 
@@ -51,40 +80,38 @@ photorand extract hex --from capture.ARW --health-reference second_shot.ARW
 photorand generate bytes --from capture.ARW --length 32 --deterministic
 ```
 
-`--deterministic` emits a research-mode warning. Generated `bytes` are hexadecimal text; `extract --binary --out new.bin` writes the complete 64-byte digest. `--out` refuses existing paths, including links, and creates owner-private files on POSIX. Write failure may leave a partial newly created file. `alpha` means ASCII letters; `ascii`/`all` mean 94 visible ASCII characters. `alphanumeric`, `numeric` and `hex` are also explicit choices.
+`--deterministic` prints a research-mode warning. Generated `bytes` are hexadecimal text; `extract --binary --out new.bin` writes the 64-byte digest. `--out` refuses existing paths, including links, and creates owner-private files on POSIX; a write failure may leave a partial new file. `alpha` means ASCII letters; `ascii` and `all` mean the 94 visible ASCII characters; `alphanumeric`, `numeric` and `hex` are also available.
 
 ## Requirements and limits
 
-High-level ingestion accepts flat unsigned 16-bit, two-dimensional 2×2 RGBG Bayer RAWs. Unknown/component/linear layouts, malformed files and constant frames are rejected. Every pixel of the full array, margins included, is hashed at full bit depth. `--health-reference` (or `health_reference=`) takes a second shot at the same settings and refuses the source unless at least 30% of pixels differ and the discounted estimate reaches 512 bits. Metadata, fingerprints, constant bit planes and clipping are retained as diagnostics. Explicit assessment comparisons can detect file reuse; there is no hidden registry or calibrated NIST health-test claim.
+Input must be a flat unsigned 16-bit, two-dimensional 2×2 RGBG Bayer RAW. Other layouts, malformed files and constant frames are rejected. Every pixel of the full array, margins included, is hashed at full bit depth.
 
-Limits: 16 MiB per byte draw, 4096 decimal digits/string characters/alphabet characters, 100000 batch or CLI items, 64 MiB conservative CLI serialized output, 512 MiB input files and 100 million decoded pixels. A complete RAW is still decoded in native code before dimensions can be checked; these checks do not sandbox hostile files. Applications handling untrusted uploads need separate process isolation and deployment limits.
+The health check (`--health-reference` or `health_reference=`) compares a second shot at the same settings. It refuses the source unless at least 30% of pixels differ and the discounted collision bound reaches 512 bits. It cannot tell sensor noise from a changed scene: two different photographs pass. Without a reference, nothing is credited and the assessment says so.
 
-The deterministic backend requires `cryptography>=50.0.2`, starts the IETF counter at zero, caps the stream at 256 GiB, serializes reads and rejects inherited instances after fork before taking their lock. This prevents accidental lifecycle misuse; it does not make camera-only output secret or provide state-compromise recovery. See [migration from v1](docs/migration-v2.md).
+Limits: 16 MiB per byte draw; 4,096 decimal digits, string characters or alphabet characters; 100,000 batch or CLI items; 64 MiB of CLI output; 512 MiB input files; 100 million decoded pixels. LibRaw decodes the file in native code before dimensions can be checked, so these limits do not sandbox hostile files.
 
-## Evaluation and tests
+The deterministic backend requires `cryptography>=50.0.2`, starts the IETF counter at zero, caps the stream at 256 GiB, serializes reads and rejects instances inherited across `fork`. See [security notes](https://github.com/illescasDaniel/photorand/blob/v2.0.0/SECURITY.md) and [migration from v1](https://github.com/illescasDaniel/photorand/blob/v2.0.0/docs/migration-v2.md): the same RAW gives a different digest in v2.
 
-The [baseline study](research/photorand-validation/SUMMARY.md) analyzed 15 unique RAWs across six models and demonstrated predictable sources, component padding, replay and unsupported security claims. Its unfavorable results remain unchanged. The [controlled Sony dark study](research/photorand-validation/DARK_CAPTURE_REPORT.md) adds237 study frames checked against the real extractor: compressed RAW has one constant sampled low bit and long-exposure NR has two in all eight tested frames per mode. Its controlled NIST sequence is undersized and fails IID permutation tests. No positive adversary-conditional camera entropy bound has been established; further physical work requires a calibrated model and separately budgeted captures.
+## Tests
 
-The whole-frame analysis of the same dark frames is the basis for the current extractor: between consecutive shots 65–99.5% of all 24.3 million pixels change, which leaves 1,800–9,200 credited bits per frame after a 10,000× safety discount, against 512 needed. The NIST SP 800-90B non-IID estimate across all 19 conditions is lower at dark ISO 100, about 777 bits per frame, which still clears 512 ([section 6.4](docs/whole-frame-entropy.md)). Assumptions and limits are in the [entropy budget](docs/entropy-extraction.md). The studies above and below describe the legacy stride-64 four-LSB sampler.
-
-The [saved-sample prediction study](research/photorand-validation/PREDICTABILITY_REPORT.md) measures temporal/spatial prediction and dependence between the four extracted bits. It identifies a one-LSB candidate for future independent testing, without changing production defaults or claiming a source entropy rate.
-
-The [camera security assessment](research/photorand-validation/CAMERA_SECURITY_ASSESSMENT.md) extends this to 1/2/4/6/8 bits. Extra bits can preserve variation at high ISO, but no positive camera-only secret-output allowance is established. Known RAWs reproduce the deterministic output; private-source claims need a physical source model. The [next experimental plan](research/photorand-validation/SOURCE_MODEL_PLAN.md) requires a separately agreed photo budget.
-
-Run the [quality gate](QUALITY.md) after installing development dependencies:
+204 tests cover OS failure, exact mixing, independent ChaCha20 vectors, the health check, source representation, fork and thread lifecycle, bounded conversions and non-destructive CLI output. CI runs the full gate (Ruff, strict basedpyright, dependency audit, package build, tests) on Python 3.11 to 3.15.
 
 ```bash
 python -m pip install -e '.[dev]'
 bash scripts/quality/checks.sh
 ```
 
-Tests cover OS failure, exact mixing, independent ChaCha vectors, source representation, fork/thread lifecycle, bounded conversions and non-destructive CLI output. Current work and remaining verification are tracked in [HARDENING.md](HARDENING.md). GitHub workflows are configured; no remote CI result is claimed before an authorized push.
+## History: what version 1 got wrong
+
+Version 1 sampled one pixel in every 64 × 64 block (5,985 of 24.3 million) and kept its four lowest bits. A dark pixel reads "black level ± about one unit", so those four bits are not four coins: the top one was predicted correctly 97% of the time. Compressed RAW fixes one low bit and long-exposure noise reduction fixes two. The NIST runs on that sample were undersized, and no entropy bound followed. It also claimed backtracking resistance it did not have: anyone with the photo could replay every output.
+
+The studies that found this are kept unchanged as history in [`research/photorand-validation`](https://github.com/illescasDaniel/photorand/tree/v2.0.0/research/photorand-validation), starting from the [summary](https://github.com/illescasDaniel/photorand/blob/v2.0.0/research/photorand-validation/SUMMARY.md). They describe the legacy sampler, not the current extractor.
 
 ## Project structure
 
-- `src/photorand/`: high-level engines, assessment and low-level research functions.
-- `docs/`: [camera extraction](docs/entropy-extraction.md), [generation contracts](docs/entropy-expansion.md) and [migration](docs/migration-v2.md).
-- `research/photorand-validation/`: reproducible historical scientific evidence, separate from current correctness tests.
-- `tests/`, `examples/`, `scripts/quality/`: regression/integration checks, executable demonstrations and local gates.
+- `src/photorand/`: engines, source assessment and low-level functions.
+- `docs/`: method and evidence, generation contracts, migration; [index](https://github.com/illescasDaniel/photorand/blob/v2.0.0/docs/INDEX.md).
+- `research/photorand-validation/`: analysis scripts, results and the historical v1 studies.
+- `tests/`, `examples/`, `scripts/quality/`: tests, runnable examples and the local quality gate.
 
-MIT license; see [LICENSE](LICENSE).
+MIT license; see [LICENSE](https://github.com/illescasDaniel/photorand/blob/v2.0.0/LICENSE).

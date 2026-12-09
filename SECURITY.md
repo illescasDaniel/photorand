@@ -1,6 +1,6 @@
 # Security status
 
-This version-2 checkout implements an OS-backed default and explicitly separate deterministic research mode. It is not a published release or a certified random bit generator. For application secrets without a camera, use Python `secrets` directly.
+PhotoRand 2.0.0 implements an OS-backed default and an explicitly separate deterministic research mode. It is not a certified random bit generator. For application secrets without a camera, use Python `secrets` directly.
 
 `PhotoRandEngine` hashes, on every read, the camera digest, 32 fresh `os.urandom` bytes and a unique per-read nonce with SHAKE256 ([exact derivation](docs/entropy-expansion.md)). Output stays unpredictable while either the OS bytes or the RAW photograph stay secret, modelling SHAKE256 as a random oracle. With a healthy OS this equals OS-only security; the photo adds protection only when the OS random source fails and the RAW file is private. There is no camera-only fallback. OS/mask errors or wrong result lengths/types fail without successful output. A later healthy call can retry independently.
 

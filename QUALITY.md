@@ -14,7 +14,7 @@ The gate checks Ruff lint/format (including security and bug rules), shell lint/
 
 Verification runs independent checks concurrently and preserves every failure status; pytest starts after they pass. A lock prevents overlapping gates. Tests use two workers and a 60-second per-test timeout. Local runs use testmon and failed-first ordering; CI always runs the full suite with coverage. The test process group has 900-second wall and 180-second output-stall limits, configurable through `LIB_PYTEST_WALL_SECONDS` and `LIB_PYTEST_STALL_SECONDS`.
 
-GitHub workflows configure Python 3.11–3.15 with LFS test fixtures, read-only repository permissions, commit-pinned actions, dependency audits, secret scanning and weekly Dependabot updates. These workflows have **not run on GitHub**; pushing has not been authorized. Dependencies remain version ranges rather than a reproducible lockfile. Local results describe the installed versions only, and the dependency audit is a point-in-time advisory check.
+GitHub workflows configure Python 3.11–3.15 with LFS test fixtures, read-only repository permissions, commit-pinned actions, dependency audits, secret scanning and weekly Dependabot updates. They run on every push to `develop` and `main`. Dependencies remain version ranges rather than a reproducible lockfile. Local results describe the installed versions only, and the dependency audit is a point-in-time advisory check.
 
 ## Version-2 checks on 2026-12-06
 

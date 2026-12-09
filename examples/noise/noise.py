@@ -14,16 +14,15 @@ def extract_noise_map(
 	patch_size: int = 256
 ) -> None:
 	"""
-	Isolates and amplifies the stochastic noise floor of a RAW sensor frame.
+	Saves a contrast-stretched 256x256 patch of the decoded RAW values.
 
-	This function bypasses standard image processing to visualize the
-	physical entropy (shot noise and thermal jitter) captured by the
-	hardware's pixel wells.
+	Illustration only. The patch is scaled by its own minimum and maximum and
+	rendered to 8 bits; it does not isolate noise sources, mask low bits or
+	measure entropy. For the measurements see docs/whole-frame-entropy.md.
 	"""
 	with rawpy.imread(raw_path) as raw:
 		# 1. Access the unprocessed Bayer pattern (the 'raw' values)
-		# We cast to float32 to perform high-precision amplification
-		# of the Least Significant Bits (LSBs).
+		# Cast to float32 for the min/max rescale below. All bits are kept.
 		raw_data: npt.NDArray[np.float32] = raw.raw_image.astype(np.float32)
 
 		# 2. Grab a patch from the center to avoid lens-edge artifacts (vignetting)
@@ -34,16 +33,14 @@ def extract_noise_map(
 		start_h: Final[int] = h // 2
 		start_w: Final[int] = w // 2
 
-		# We sample a localized grid to demonstrate the lack of spatial correlation
-		# in raw sensor noise.
+		# A contiguous patch, not a sample grid.
 		patch: npt.NDArray[np.float32] = raw_data[
 			start_h : start_h + patch_size,
 			start_w : start_w + patch_size
 		]
 
-		# 3. Amplify the physical chaos
-		# Subtract the minimum and scale to 0-255. This makes the invisible
-		# quantum fluctuations visible to the human eye.
+		# 3. Stretch the contrast: subtract the minimum and scale to 0-255.
+		# Each frame gets its own scale, so two outputs are not on a common scale.
 		patch_min: float = float(np.min(patch))
 		patch_max: float = float(np.max(patch))
 
@@ -54,13 +51,12 @@ def extract_noise_map(
 		else:
 			normalized_patch = np.zeros_like(patch)
 
-		# 4. Save as a grayscale 'Reality Map'
-		# The resulting PNG is a direct visualization of the entropy source
-		# used to seed the ChaCha20 expander.
+		# 4. Save as a grayscale PNG. PhotoRand hashes the full-precision frame,
+		# not this rendering.
 		imageio.imsave(output_path, normalized_patch.astype(np.uint8))
-		print(f"Physical entropy map saved to: {output_path}")
+		print(f"Normalized patch saved to: {output_path}")
 
-# Usage: Visualizing the 'Seed' of your TRNG
+# Usage: two consecutive frames of the same scene
 extract_noise_map('tests/data/DSC03088.ARW', 'examples/noise/entropy_visualized.png')
 extract_noise_map('tests/data/DSC03089.ARW', 'examples/noise/entropy_visualized_2.png')
 
@@ -70,11 +66,11 @@ def create_spectral_entropy_diff(
 	output_path: str
 ) -> None:
 	"""
-	Generates a multi-color spectral heatmap of the delta between two
-	entropy captures.
+	Colours the absolute difference between two rendered patches.
 
-	This visualizes the 'Stochastic Signature'—the unique, non-repeating
-	physical noise floor of the camera sensor.
+	Illustration only: the inputs are separately normalized 8-bit PNGs, so the
+	difference mixes noise with scaling. It shows that two frames differ, not
+	how much entropy they hold.
 	"""
 	# 1. Load the two noise maps
 	map_a: npt.NDArray[np.uint8] = iio.imread(path_a)
@@ -103,7 +99,7 @@ def create_spectral_entropy_diff(
 
 	# 6. Save the final Heatmap
 	iio.imwrite(output_path, rgb_output)
-	print(f"Spectral entropy heatmap saved to: {output_path}")
+	print(f"Difference heatmap saved to: {output_path}")
 
 # Usage
 create_spectral_entropy_diff(
