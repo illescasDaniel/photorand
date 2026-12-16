@@ -224,3 +224,7 @@ __marimo__/
 
 # Agent project memory (kept locally, not published)
 memory/
+
+# Private planning and proposal drafts (not published)
+PLAN.md
+*.local.md
